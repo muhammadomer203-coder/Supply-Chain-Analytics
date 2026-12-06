@@ -1,0 +1,6 @@
+"id","tag","supported_claim","source_locator"
+"E1","REAL","Company and ticker MFL","https://dps.psx.com.pk/company/MFL"
+"E2","REAL","Extreme Basmati Rice sold in 5 kg pack","https://estore.falakrice.com/collections/featured-products"
+"E3","REAL","Historical description of Karachi grading, sorting and packing operations","https://disclosures.ifc.org/project-detail/ESRS/31481/matco-rice ; production activity description"
+"E4","Course record","Same SKU as M1","MGT353 Forecasting M1 Executive Decision Memo, p.1"
+"E5","Course record","156 synthetic weeks averaging 5,691.0192 packs","M1 Validation Note, p.4"

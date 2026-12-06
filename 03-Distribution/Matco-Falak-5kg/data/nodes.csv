@@ -1,0 +1,17 @@
+node,city,type,lat,lon,capacity,status
+P0,Karachi,finishing plant,24.86,67.01,40500.0,assumed SKU capacity
+H0,Karachi,DC,24.86,67.01,42000.0,existing-style
+H1,Hyderabad,DC,25.4,68.36,8500.0,candidate
+H2,Sukkur,DC,27.71,68.86,10500.0,candidate
+H3,Multan,DC,30.2,71.47,12500.0,candidate
+H4,Lahore,DC,31.52,74.36,11000.0,candidate
+Z0,Karachi,zone,24.86,67.01,,synthetic distributor catchment
+Z1,Hyderabad,zone,25.4,68.36,,synthetic distributor catchment
+Z2,Sukkur,zone,27.71,68.86,,synthetic distributor catchment
+Z3,Quetta,zone,30.18,67.01,,synthetic distributor catchment
+Z4,Multan,zone,30.2,71.47,,synthetic distributor catchment
+Z5,Faisalabad,zone,31.42,73.08,,synthetic distributor catchment
+Z6,Lahore,zone,31.52,74.36,,synthetic distributor catchment
+Z7,Gujranwala,zone,32.16,74.19,,synthetic distributor catchment
+Z8,Rawalpindi,zone,33.6,73.05,,synthetic distributor catchment
+Z9,Peshawar,zone,34.01,71.58,,synthetic distributor catchment

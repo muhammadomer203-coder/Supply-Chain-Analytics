@@ -1,0 +1,5 @@
+22,698 unique order consignments across 36 months; all 360 zone-month totals reconcile.
+1 tonne / .005 tonnes per pack = 200 packs. First historical order: 37 packs × PKR 2.024/pack = PKR 74.888.
+Base location plan: PKR 41,087,368.86 / 25,218 packs = PKR 1,629.29/pack. All cost components reconcile.
+Hand optimum of constrained two-hub instance: first four packs cost 2 each, remaining six cost 5 each. Total 38; solver matches.
+All feasible allocations satisfy demand and DC capacity. Plant outage correctly infeasible. Excel cached base total verified. Desktop refresh and optional CBC rerun unverified.

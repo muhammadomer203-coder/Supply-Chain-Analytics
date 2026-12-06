@@ -1,0 +1,6 @@
+sku,node,service,lead_days,safety_packs,ROP_packs,annual_hold_rate,calibration
+FX5,H0,0.95,1,117,958,0.2,pooled network daily-equivalent SD proxy; conservative full-network buffer at each open DC
+FX5,H1,0.95,2,165,1847,0.2,pooled network daily-equivalent SD proxy; conservative full-network buffer at each open DC
+FX5,H2,0.95,2,165,1847,0.2,pooled network daily-equivalent SD proxy; conservative full-network buffer at each open DC
+FX5,H3,0.95,3,202,2724,0.2,pooled network daily-equivalent SD proxy; conservative full-network buffer at each open DC
+FX5,H4,0.95,4,234,3597,0.2,pooled network daily-equivalent SD proxy; conservative full-network buffer at each open DC

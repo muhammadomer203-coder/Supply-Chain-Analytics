@@ -1,0 +1,16 @@
+Parameter,Provenance,Low,Base,High,Unit,Rationale
+Road circuity,ASSUMED,1.15,1.28,1.45,ratio,Approximate highway detours from great-circle distance plus city access
+City access distance,ASSUMED,12,22,32,km,Local pickup and delivery allowance
+Trunk tariff,ASSUMED,0.0328,0.041,0.0492,PKR/pack-km,Consolidated line haul
+Delivery tariff,ASSUMED,0.0736,0.092,0.1104,PKR/pack-km,Pooled regional delivery
+Hubs fixed charges,ASSUMED,0.8,1,1.2,multiplier,See dc_costs for individual monthly rents
+Handling cost,ASSUMED,0.8,1,1.2,multiplier,Cross docking and warehouse handling
+Inventory annual carrying rate,ASSUMED,0.16,0.20,0.24,rate,Base copied from M2
+Zone demand,DERIVED,0.8,1,1.2,multiplier,M2 gross demand redistributed to ten synthetic zones
+Pack weight,REAL,5,5,5,kg,Verified Falak product pack; prior BOM
+Retail order history,SYNTHETIC,42,42,42,seed,Multinomial volume split with distinct order IDs and generated fulfilment outcomes
+Service limit,ASSUMED,4,4.9,6,days,Last leg from stock on hand
+Available rice per planning month,ASSUMED,164000,205000,246000,kg,Stress range for upstream plant material cover
+Printed bags per planning month,ASSUMED,33200,41500,49800,each,Stress range for upstream supply
+Direct-material unit value,DERIVED,1573.04,1573.04,1573.04,PKR/pack,Use exact calculation 5/0.98 times 300 plus 42/0.99
+

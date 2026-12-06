@@ -1,0 +1,6 @@
+constraint,value
+Plant packs/month,40180.0
+Maximum last-leg days,4.9
+Contract minimum local packs for discount,4500.0
+Local zone must use Karachi,1.0
+DC capacity includes pooled fleet dispatch slots,1.0

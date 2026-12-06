@@ -1,0 +1,1 @@
+let Totals=Table.Group(Q_Shipments,{"month","zone"},{{"actual_packs", each List.Sum([packs]), type number}}), Merge=Table.NestedJoin(Q_Demand,{"month","zone"},Totals,{"month","zone"},"S",JoinKind.LeftOuter), Output=Table.ExpandTableColumn(Merge,"S",{"actual_packs"}) in Output
