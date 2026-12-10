@@ -1,0 +1,13 @@
+supplier,name,category,sourcing_region,fx_share,terms_days,service_class,provenance
+S11,Rice Primary,RICE,local,0.0,30,Primary,SYNTHETIC
+S12,Rice Alternate,RICE,local,0.0,45,Alternate,SYNTHETIC
+S13,Rice Reserve,RICE,local,0.0,30,Reserve,SYNTHETIC
+S21,Bag Primary,BAG,local,0.0,30,Primary,SYNTHETIC
+S22,Bag Alternate,BAG,local,0.0,45,Alternate,SYNTHETIC
+S23,Bag Reserve,BAG,import-linked,0.35,30,Reserve,SYNTHETIC
+S31,Belt Primary,BELT,import-linked,0.8,30,Primary,SYNTHETIC
+S32,Belt Alternate,BELT,import-linked,0.8,45,Alternate,SYNTHETIC
+S33,Belt Reserve,BELT,import-linked,0.8,30,Reserve,SYNTHETIC
+S41,Seal Primary,SEAL,import-linked,0.8,30,Primary,SYNTHETIC
+S42,Seal Alternate,SEAL,import-linked,0.8,45,Alternate,SYNTHETIC
+S43,Seal Reserve,SEAL,import-linked,0.8,30,Reserve,SYNTHETIC

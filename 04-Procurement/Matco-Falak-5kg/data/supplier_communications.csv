@@ -1,0 +1,1764 @@
+communication,ncr,supplier,stage,event_date,narrative
+L00002-G0Nno,L00002-G0N,S11,notification,2023-10-16,Foreign matter above sample tolerance
+L00002-G0Nac,L00002-G0N,S11,acknowledgement,2023-10-17,Supplier logged complaint
+L00002-G0Nre,L00002-G0N,S11,response,2023-10-19,Containment and lot trace initiated
+L00035-G0Nno,L00035-G0N,S22,notification,2023-10-23,Seal strength below sample specification
+L00035-G0Nac,L00035-G0N,S22,acknowledgement,2023-10-24,Supplier logged complaint
+L00035-G0Nre,L00035-G0N,S22,response,2023-10-26,Containment and lot trace initiated
+L00036-G0Nno,L00036-G0N,S22,notification,2023-10-25,Seal strength below sample specification
+L00036-G0Nac,L00036-G0N,S22,acknowledgement,2023-10-26,Supplier logged complaint
+L00036-G0Nre,L00036-G0N,S22,response,2023-10-28,Containment and lot trace initiated
+L00036-G1Nno,L00036-G1N,S22,notification,2023-10-28,Seal strength below sample specification
+L00036-G1Nac,L00036-G1N,S22,acknowledgement,2023-10-29,Supplier logged complaint
+L00036-G1Nre,L00036-G1N,S22,response,2023-10-31,Containment and lot trace initiated
+L00058-G1Nno,L00058-G1N,S22,notification,2023-11-01,Seal strength below sample specification
+L00058-G1Nac,L00058-G1N,S22,acknowledgement,2023-11-02,Supplier logged complaint
+L00058-G1Nre,L00058-G1N,S22,response,2023-11-04,Containment and lot trace initiated
+L00076-G1Nno,L00076-G1N,S12,notification,2023-10-22,Foreign matter above sample tolerance
+L00076-G1Nac,L00076-G1N,S12,acknowledgement,2023-10-23,Supplier logged complaint
+L00076-G1Nre,L00076-G1N,S12,response,2023-10-25,Containment and lot trace initiated
+L00103-G0Nno,L00103-G0N,S12,notification,2023-10-24,Foreign matter above sample tolerance
+L00103-G0Nac,L00103-G0N,S12,acknowledgement,2023-10-25,Supplier logged complaint
+L00103-G0Nre,L00103-G0N,S12,response,2023-10-27,Containment and lot trace initiated
+L00108-G0Nno,L00108-G0N,S12,notification,2023-10-26,Foreign matter above sample tolerance
+L00108-G0Nac,L00108-G0N,S12,acknowledgement,2023-10-27,Supplier logged complaint
+L00108-G0Nre,L00108-G0N,S12,response,2023-10-29,Containment and lot trace initiated
+L00123-G0Nno,L00123-G0N,S12,notification,2023-10-29,Foreign matter above sample tolerance
+L00123-G0Nac,L00123-G0N,S12,acknowledgement,2023-10-30,Supplier logged complaint
+L00123-G0Nre,L00123-G0N,S12,response,2023-11-01,Containment and lot trace initiated
+L00139-G0Nno,L00139-G0N,S12,notification,2023-10-30,Foreign matter above sample tolerance
+L00139-G0Nac,L00139-G0N,S12,acknowledgement,2023-10-31,Supplier logged complaint
+L00139-G0Nre,L00139-G0N,S12,response,2023-11-02,Containment and lot trace initiated
+L00174-G0Nno,L00174-G0N,S22,notification,2023-11-07,Seal strength below sample specification
+L00174-G0Nac,L00174-G0N,S22,acknowledgement,2023-11-08,Supplier logged complaint
+L00174-G0Nre,L00174-G0N,S22,response,2023-11-10,Containment and lot trace initiated
+L00190-G0Nno,L00190-G0N,S22,notification,2023-11-09,Seal strength below sample specification
+L00190-G0Nac,L00190-G0N,S22,acknowledgement,2023-11-10,Supplier logged complaint
+L00190-G0Nre,L00190-G0N,S22,response,2023-11-12,Containment and lot trace initiated
+L00205-G1Nno,L00205-G1N,S11,notification,2023-11-10,Foreign matter above sample tolerance
+L00205-G1Nac,L00205-G1N,S11,acknowledgement,2023-11-11,Supplier logged complaint
+L00205-G1Nre,L00205-G1N,S11,response,2023-11-13,Containment and lot trace initiated
+L00224-G1Nno,L00224-G1N,S11,notification,2023-11-18,Foreign matter above sample tolerance
+L00224-G1Nac,L00224-G1N,S11,acknowledgement,2023-11-19,Supplier logged complaint
+L00224-G1Nre,L00224-G1N,S11,response,2023-11-21,Containment and lot trace initiated
+L00242-G0Nno,L00242-G0N,S11,notification,2023-11-13,Foreign matter above sample tolerance
+L00242-G0Nac,L00242-G0N,S11,acknowledgement,2023-11-14,Supplier logged complaint
+L00242-G0Nre,L00242-G0N,S11,response,2023-11-16,Containment and lot trace initiated
+L00246-G1Nno,L00246-G1N,S11,notification,2023-11-16,Foreign matter above sample tolerance
+L00246-G1Nac,L00246-G1N,S11,acknowledgement,2023-11-17,Supplier logged complaint
+L00246-G1Nre,L00246-G1N,S11,response,2023-11-19,Containment and lot trace initiated
+L00261-G0Nno,L00261-G0N,S22,notification,2023-11-20,Seal strength below sample specification
+L00261-G0Nac,L00261-G0N,S22,acknowledgement,2023-11-21,Supplier logged complaint
+L00261-G0Nre,L00261-G0N,S22,response,2023-11-23,Containment and lot trace initiated
+L00284-G0Nno,L00284-G0N,S22,notification,2023-11-26,Seal strength below sample specification
+L00284-G0Nac,L00284-G0N,S22,acknowledgement,2023-11-27,Supplier logged complaint
+L00284-G0Nre,L00284-G0N,S22,response,2023-11-29,Containment and lot trace initiated
+L00302-G0Nno,L00302-G0N,S11,notification,2023-11-14,Foreign matter above sample tolerance
+L00302-G0Nac,L00302-G0N,S11,acknowledgement,2023-11-15,Supplier logged complaint
+L00302-G0Nre,L00302-G0N,S11,response,2023-11-17,Containment and lot trace initiated
+L00354-G1Nno,L00354-G1N,S11,notification,2023-11-30,Foreign matter above sample tolerance
+L00354-G1Nac,L00354-G1N,S11,acknowledgement,2023-12-01,Supplier logged complaint
+L00354-G1Nre,L00354-G1N,S11,response,2023-12-03,Containment and lot trace initiated
+L00366-G0Nno,L00366-G0N,S12,notification,2023-11-22,Foreign matter above sample tolerance
+L00366-G0Nac,L00366-G0N,S12,acknowledgement,2023-11-23,Supplier logged complaint
+L00366-G0Nre,L00366-G0N,S12,response,2023-11-25,Containment and lot trace initiated
+L00381-G0Nno,L00381-G0N,S12,notification,2023-11-25,Foreign matter above sample tolerance
+L00381-G0Nac,L00381-G0N,S12,acknowledgement,2023-11-26,Supplier logged complaint
+L00381-G0Nre,L00381-G0N,S12,response,2023-11-28,Containment and lot trace initiated
+L00387-G0Nno,L00387-G0N,S12,notification,2023-11-26,Foreign matter above sample tolerance
+L00387-G0Nac,L00387-G0N,S12,acknowledgement,2023-11-27,Supplier logged complaint
+L00387-G0Nre,L00387-G0N,S12,response,2023-11-29,Containment and lot trace initiated
+L00392-G0Nno,L00392-G0N,S21,notification,2023-11-30,Seal strength below sample specification
+L00392-G0Nac,L00392-G0N,S21,acknowledgement,2023-12-01,Supplier logged complaint
+L00392-G0Nre,L00392-G0N,S21,response,2023-12-03,Containment and lot trace initiated
+L00394-G0Nno,L00394-G0N,S21,notification,2023-11-30,Seal strength below sample specification
+L00394-G0Nac,L00394-G0N,S21,acknowledgement,2023-12-01,Supplier logged complaint
+L00394-G0Nre,L00394-G0N,S21,response,2023-12-03,Containment and lot trace initiated
+L00400-G0Nno,L00400-G0N,S21,notification,2023-12-08,Seal strength below sample specification
+L00400-G0Nac,L00400-G0N,S21,acknowledgement,2023-12-09,Supplier logged complaint
+L00400-G0Nre,L00400-G0N,S21,response,2023-12-11,Containment and lot trace initiated
+L00448-G1Nno,L00448-G1N,S11,notification,2023-12-09,Foreign matter above sample tolerance
+L00448-G1Nac,L00448-G1N,S11,acknowledgement,2023-12-10,Supplier logged complaint
+L00448-G1Nre,L00448-G1N,S11,response,2023-12-12,Containment and lot trace initiated
+L00499-G0Nno,L00499-G0N,S11,notification,2023-12-11,Foreign matter above sample tolerance
+L00499-G0Nac,L00499-G0N,S11,acknowledgement,2023-12-12,Supplier logged complaint
+L00499-G0Nre,L00499-G0N,S11,response,2023-12-14,Containment and lot trace initiated
+L00508-G1Nno,L00508-G1N,S11,notification,2023-12-17,Foreign matter above sample tolerance
+L00508-G1Nac,L00508-G1N,S11,acknowledgement,2023-12-18,Supplier logged complaint
+L00508-G1Nre,L00508-G1N,S11,response,2023-12-20,Containment and lot trace initiated
+L00539-G0Nno,L00539-G0N,S21,notification,2023-12-19,Seal strength below sample specification
+L00539-G0Nac,L00539-G0N,S21,acknowledgement,2023-12-20,Supplier logged complaint
+L00539-G0Nre,L00539-G0N,S21,response,2023-12-22,Containment and lot trace initiated
+L00542-G1Nno,L00542-G1N,S21,notification,2023-12-23,Seal strength below sample specification
+L00542-G1Nac,L00542-G1N,S21,acknowledgement,2023-12-24,Supplier logged complaint
+L00542-G1Nre,L00542-G1N,S21,response,2023-12-26,Containment and lot trace initiated
+L00577-G0Nno,L00577-G0N,S12,notification,2023-12-27,Foreign matter above sample tolerance
+L00577-G0Nac,L00577-G0N,S12,acknowledgement,2023-12-28,Supplier logged complaint
+L00577-G0Nre,L00577-G0N,S12,response,2023-12-30,Containment and lot trace initiated
+L00628-G0Nno,L00628-G0N,S22,notification,2023-12-29,Seal strength below sample specification
+L00628-G0Nac,L00628-G0N,S22,acknowledgement,2023-12-30,Supplier logged complaint
+L00628-G0Nre,L00628-G0N,S22,response,2024-01-01,Containment and lot trace initiated
+L00634-G0Nno,L00634-G0N,S22,notification,2023-12-29,Seal strength below sample specification
+L00634-G0Nac,L00634-G0N,S22,acknowledgement,2023-12-30,Supplier logged complaint
+L00634-G0Nre,L00634-G0N,S22,response,2024-01-01,Containment and lot trace initiated
+L00636-G0Nno,L00636-G0N,S22,notification,2024-01-03,Seal strength below sample specification
+L00636-G0Nac,L00636-G0N,S22,acknowledgement,2024-01-04,Supplier logged complaint
+L00636-G0Nre,L00636-G0N,S22,response,2024-01-06,Containment and lot trace initiated
+L00654-G0Nno,L00654-G0N,S22,notification,2024-01-03,Seal strength below sample specification
+L00654-G0Nac,L00654-G0N,S22,acknowledgement,2024-01-04,Supplier logged complaint
+L00654-G0Nre,L00654-G0N,S22,response,2024-01-06,Containment and lot trace initiated
+L00669-G1Nno,L00669-G1N,S11,notification,2024-01-04,Foreign matter above sample tolerance
+L00669-G1Nac,L00669-G1N,S11,acknowledgement,2024-01-05,Supplier logged complaint
+L00669-G1Nre,L00669-G1N,S11,response,2024-01-07,Containment and lot trace initiated
+L00688-G0Nno,L00688-G0N,S12,notification,2023-12-31,Foreign matter above sample tolerance
+L00688-G0Nac,L00688-G0N,S12,acknowledgement,2024-01-01,Supplier logged complaint
+L00688-G0Nre,L00688-G0N,S12,response,2024-01-03,Containment and lot trace initiated
+L00718-G1Nno,L00718-G1N,S12,notification,2024-01-09,Foreign matter above sample tolerance
+L00718-G1Nac,L00718-G1N,S12,acknowledgement,2024-01-10,Supplier logged complaint
+L00718-G1Nre,L00718-G1N,S12,response,2024-01-12,Containment and lot trace initiated
+L00732-G1Nno,L00732-G1N,S21,notification,2024-01-22,Seal strength below sample specification
+L00732-G1Nac,L00732-G1N,S21,acknowledgement,2024-01-23,Supplier logged complaint
+L00732-G1Nre,L00732-G1N,S21,response,2024-01-25,Containment and lot trace initiated
+L00734-G0Nno,L00734-G0N,S21,notification,2024-01-13,Seal strength below sample specification
+L00734-G0Nac,L00734-G0N,S21,acknowledgement,2024-01-14,Supplier logged complaint
+L00734-G0Nre,L00734-G0N,S21,response,2024-01-16,Containment and lot trace initiated
+L00745-G0Nno,L00745-G0N,S21,notification,2024-01-15,Seal strength below sample specification
+L00745-G0Nac,L00745-G0N,S21,acknowledgement,2024-01-16,Supplier logged complaint
+L00745-G0Nre,L00745-G0N,S21,response,2024-01-18,Containment and lot trace initiated
+L00775-G0Nno,L00775-G0N,S11,notification,2024-01-09,Foreign matter above sample tolerance
+L00775-G0Nac,L00775-G0N,S11,acknowledgement,2024-01-10,Supplier logged complaint
+L00775-G0Nre,L00775-G0N,S11,response,2024-01-12,Containment and lot trace initiated
+L00791-G0Nno,L00791-G0N,S11,notification,2024-01-11,Foreign matter above sample tolerance
+L00791-G0Nac,L00791-G0N,S11,acknowledgement,2024-01-12,Supplier logged complaint
+L00791-G0Nre,L00791-G0N,S11,response,2024-01-14,Containment and lot trace initiated
+L00799-G0Nno,L00799-G0N,S11,notification,2024-01-10,Foreign matter above sample tolerance
+L00799-G0Nac,L00799-G0N,S11,acknowledgement,2024-01-11,Supplier logged complaint
+L00799-G0Nre,L00799-G0N,S11,response,2024-01-13,Containment and lot trace initiated
+L00823-G0Nno,L00823-G0N,S11,notification,2024-01-16,Foreign matter above sample tolerance
+L00823-G0Nac,L00823-G0N,S11,acknowledgement,2024-01-17,Supplier logged complaint
+L00823-G0Nre,L00823-G0N,S11,response,2024-01-19,Containment and lot trace initiated
+L00845-G0Nno,L00845-G0N,S11,notification,2024-01-20,Foreign matter above sample tolerance
+L00845-G0Nac,L00845-G0N,S11,acknowledgement,2024-01-21,Supplier logged complaint
+L00845-G0Nre,L00845-G0N,S11,response,2024-01-23,Containment and lot trace initiated
+L00848-G0Nno,L00848-G0N,S11,notification,2024-01-21,Foreign matter above sample tolerance
+L00848-G0Nac,L00848-G0N,S11,acknowledgement,2024-01-22,Supplier logged complaint
+L00848-G0Nre,L00848-G0N,S11,response,2024-01-24,Containment and lot trace initiated
+L00860-G0Nno,L00860-G0N,S21,notification,2024-01-25,Seal strength below sample specification
+L00860-G0Nac,L00860-G0N,S21,acknowledgement,2024-01-26,Supplier logged complaint
+L00860-G0Nre,L00860-G0N,S21,response,2024-01-28,Containment and lot trace initiated
+L00873-G1Nno,L00873-G1N,S21,notification,2024-01-30,Seal strength below sample specification
+L00873-G1Nac,L00873-G1N,S21,acknowledgement,2024-01-31,Supplier logged complaint
+L00873-G1Nre,L00873-G1N,S21,response,2024-02-02,Containment and lot trace initiated
+L00901-G0Nno,L00901-G0N,S11,notification,2024-01-27,Foreign matter above sample tolerance
+L00901-G0Nac,L00901-G0N,S11,acknowledgement,2024-01-28,Supplier logged complaint
+L00901-G0Nre,L00901-G0N,S11,response,2024-01-30,Containment and lot trace initiated
+L00909-G1Nno,L00909-G1N,S11,notification,2024-01-28,Foreign matter above sample tolerance
+L00909-G1Nac,L00909-G1N,S11,acknowledgement,2024-01-29,Supplier logged complaint
+L00909-G1Nre,L00909-G1N,S11,response,2024-01-31,Containment and lot trace initiated
+L00934-G0Nno,L00934-G0N,S11,notification,2024-01-25,Foreign matter above sample tolerance
+L00934-G0Nac,L00934-G0N,S11,acknowledgement,2024-01-26,Supplier logged complaint
+L00934-G0Nre,L00934-G0N,S11,response,2024-01-28,Containment and lot trace initiated
+L00936-G0Nno,L00936-G0N,S11,notification,2024-01-27,Foreign matter above sample tolerance
+L00936-G0Nac,L00936-G0N,S11,acknowledgement,2024-01-28,Supplier logged complaint
+L00936-G0Nre,L00936-G0N,S11,response,2024-01-30,Containment and lot trace initiated
+L00946-G0Nno,L00946-G0N,S11,notification,2024-01-29,Foreign matter above sample tolerance
+L00946-G0Nac,L00946-G0N,S11,acknowledgement,2024-01-30,Supplier logged complaint
+L00946-G0Nre,L00946-G0N,S11,response,2024-02-01,Containment and lot trace initiated
+L00966-G0Nno,L00966-G0N,S11,notification,2024-02-03,Foreign matter above sample tolerance
+L00966-G0Nac,L00966-G0N,S11,acknowledgement,2024-02-04,Supplier logged complaint
+L00966-G0Nre,L00966-G0N,S11,response,2024-02-06,Containment and lot trace initiated
+L00967-G0Nno,L00967-G0N,S11,notification,2024-02-04,Foreign matter above sample tolerance
+L00967-G0Nac,L00967-G0N,S11,acknowledgement,2024-02-05,Supplier logged complaint
+L00967-G0Nre,L00967-G0N,S11,response,2024-02-07,Containment and lot trace initiated
+L00977-G0Nno,L00977-G0N,S11,notification,2024-02-06,Foreign matter above sample tolerance
+L00977-G0Nac,L00977-G0N,S11,acknowledgement,2024-02-07,Supplier logged complaint
+L00977-G0Nre,L00977-G0N,S11,response,2024-02-09,Containment and lot trace initiated
+L00996-G0Nno,L00996-G0N,S21,notification,2024-02-18,Seal strength below sample specification
+L00996-G0Nac,L00996-G0N,S21,acknowledgement,2024-02-19,Supplier logged complaint
+L00996-G0Nre,L00996-G0N,S21,response,2024-02-21,Containment and lot trace initiated
+L01019-G0Nno,L01019-G0N,S11,notification,2024-02-03,Foreign matter above sample tolerance
+L01019-G0Nac,L01019-G0N,S11,acknowledgement,2024-02-04,Supplier logged complaint
+L01019-G0Nre,L01019-G0N,S11,response,2024-02-06,Containment and lot trace initiated
+L01023-G0Nno,L01023-G0N,S11,notification,2024-02-03,Foreign matter above sample tolerance
+L01023-G0Nac,L01023-G0N,S11,acknowledgement,2024-02-04,Supplier logged complaint
+L01023-G0Nre,L01023-G0N,S11,response,2024-02-06,Containment and lot trace initiated
+L01035-G0Nno,L01035-G0N,S11,notification,2024-02-06,Foreign matter above sample tolerance
+L01035-G0Nac,L01035-G0N,S11,acknowledgement,2024-02-07,Supplier logged complaint
+L01035-G0Nre,L01035-G0N,S11,response,2024-02-09,Containment and lot trace initiated
+L01075-G0Nno,L01075-G0N,S11,notification,2024-02-11,Foreign matter above sample tolerance
+L01075-G0Nac,L01075-G0N,S11,acknowledgement,2024-02-12,Supplier logged complaint
+L01075-G0Nre,L01075-G0N,S11,response,2024-02-14,Containment and lot trace initiated
+L01086-G0Nno,L01086-G0N,S21,notification,2024-02-18,Seal strength below sample specification
+L01086-G0Nac,L01086-G0N,S21,acknowledgement,2024-02-19,Supplier logged complaint
+L01086-G0Nre,L01086-G0N,S21,response,2024-02-21,Containment and lot trace initiated
+L01093-G0Nno,L01093-G0N,S21,notification,2024-02-19,Seal strength below sample specification
+L01093-G0Nac,L01093-G0N,S21,acknowledgement,2024-02-20,Supplier logged complaint
+L01093-G0Nre,L01093-G0N,S21,response,2024-02-22,Containment and lot trace initiated
+L01104-G0Nno,L01104-G0N,S21,notification,2024-02-28,Seal strength below sample specification
+L01104-G0Nac,L01104-G0N,S21,acknowledgement,2024-02-29,Supplier logged complaint
+L01104-G0Nre,L01104-G0N,S21,response,2024-03-02,Containment and lot trace initiated
+L01134-G0Nno,L01134-G0N,S11,notification,2024-02-22,Foreign matter above sample tolerance
+L01134-G0Nac,L01134-G0N,S11,acknowledgement,2024-02-23,Supplier logged complaint
+L01134-G0Nre,L01134-G0N,S11,response,2024-02-25,Containment and lot trace initiated
+L01180-G1Nno,L01180-G1N,S11,notification,2024-02-26,Foreign matter above sample tolerance
+L01180-G1Nac,L01180-G1N,S11,acknowledgement,2024-02-27,Supplier logged complaint
+L01180-G1Nre,L01180-G1N,S11,response,2024-02-29,Containment and lot trace initiated
+L01202-G0Nno,L01202-G0N,S11,notification,2024-02-26,Foreign matter above sample tolerance
+L01202-G0Nac,L01202-G0N,S11,acknowledgement,2024-02-27,Supplier logged complaint
+L01202-G0Nre,L01202-G0N,S11,response,2024-02-29,Containment and lot trace initiated
+L01209-G0Nno,L01209-G0N,S23,notification,2024-03-02,Seal strength below sample specification
+L01209-G0Nac,L01209-G0N,S23,acknowledgement,2024-03-03,Supplier logged complaint
+L01209-G0Nre,L01209-G0N,S23,response,2024-03-05,Containment and lot trace initiated
+L01213-G0Nno,L01213-G0N,S23,notification,2024-03-03,Seal strength below sample specification
+L01213-G0Nac,L01213-G0N,S23,acknowledgement,2024-03-04,Supplier logged complaint
+L01213-G0Nre,L01213-G0N,S23,response,2024-03-06,Containment and lot trace initiated
+L01227-G0Nno,L01227-G0N,S23,notification,2024-03-05,Seal strength below sample specification
+L01227-G0Nac,L01227-G0N,S23,acknowledgement,2024-03-06,Supplier logged complaint
+L01227-G0Nre,L01227-G0N,S23,response,2024-03-08,Containment and lot trace initiated
+L01250-G0Nno,L01250-G0N,S11,notification,2024-03-02,Foreign matter above sample tolerance
+L01250-G0Nac,L01250-G0N,S11,acknowledgement,2024-03-03,Supplier logged complaint
+L01250-G0Nre,L01250-G0N,S11,response,2024-03-05,Containment and lot trace initiated
+L01300-G0Nno,L01300-G0N,S11,notification,2024-03-04,Foreign matter above sample tolerance
+L01300-G0Nac,L01300-G0N,S11,acknowledgement,2024-03-05,Supplier logged complaint
+L01300-G0Nre,L01300-G0N,S11,response,2024-03-07,Containment and lot trace initiated
+L01362-G0Nno,L01362-G0N,S12,notification,2024-03-12,Foreign matter above sample tolerance
+L01362-G0Nac,L01362-G0N,S12,acknowledgement,2024-03-13,Supplier logged complaint
+L01362-G0Nre,L01362-G0N,S12,response,2024-03-15,Containment and lot trace initiated
+L01368-G0Nno,L01368-G0N,S12,notification,2024-03-16,Foreign matter above sample tolerance
+L01368-G0Nac,L01368-G0N,S12,acknowledgement,2024-03-17,Supplier logged complaint
+L01368-G0Nre,L01368-G0N,S12,response,2024-03-19,Containment and lot trace initiated
+L01380-G1Nno,L01380-G1N,S12,notification,2024-03-14,Foreign matter above sample tolerance
+L01380-G1Nac,L01380-G1N,S12,acknowledgement,2024-03-15,Supplier logged complaint
+L01380-G1Nre,L01380-G1N,S12,response,2024-03-17,Containment and lot trace initiated
+L01385-G0Nno,L01385-G0N,S12,notification,2024-03-15,Foreign matter above sample tolerance
+L01385-G0Nac,L01385-G0N,S12,acknowledgement,2024-03-16,Supplier logged complaint
+L01385-G0Nre,L01385-G0N,S12,response,2024-03-18,Containment and lot trace initiated
+L01403-G0Nno,L01403-G0N,S12,notification,2024-03-18,Foreign matter above sample tolerance
+L01403-G0Nac,L01403-G0N,S12,acknowledgement,2024-03-19,Supplier logged complaint
+L01403-G0Nre,L01403-G0N,S12,response,2024-03-21,Containment and lot trace initiated
+L01446-G0Nno,L01446-G0N,S21,notification,2024-03-22,Seal strength below sample specification
+L01446-G0Nac,L01446-G0N,S21,acknowledgement,2024-03-23,Supplier logged complaint
+L01446-G0Nre,L01446-G0N,S21,response,2024-03-25,Containment and lot trace initiated
+L01467-G0Nno,L01467-G0N,S21,notification,2024-03-28,Seal strength below sample specification
+L01467-G0Nac,L01467-G0N,S21,acknowledgement,2024-03-29,Supplier logged complaint
+L01467-G0Nre,L01467-G0N,S21,response,2024-03-31,Containment and lot trace initiated
+L01501-G0Nno,L01501-G0N,S11,notification,2024-03-25,Foreign matter above sample tolerance
+L01501-G0Nac,L01501-G0N,S11,acknowledgement,2024-03-26,Supplier logged complaint
+L01501-G0Nre,L01501-G0N,S11,response,2024-03-28,Containment and lot trace initiated
+L01509-G0Nno,L01509-G0N,S12,notification,2024-03-27,Foreign matter above sample tolerance
+L01509-G0Nac,L01509-G0N,S12,acknowledgement,2024-03-28,Supplier logged complaint
+L01509-G0Nre,L01509-G0N,S12,response,2024-03-30,Containment and lot trace initiated
+L01529-G0Nno,L01529-G0N,S12,notification,2024-03-28,Foreign matter above sample tolerance
+L01529-G0Nac,L01529-G0N,S12,acknowledgement,2024-03-29,Supplier logged complaint
+L01529-G0Nre,L01529-G0N,S12,response,2024-03-31,Containment and lot trace initiated
+L01539-G1Nno,L01539-G1N,S23,notification,2024-04-10,Seal strength below sample specification
+L01539-G1Nac,L01539-G1N,S23,acknowledgement,2024-04-11,Supplier logged complaint
+L01539-G1Nre,L01539-G1N,S23,response,2024-04-13,Containment and lot trace initiated
+L01542-G0Nno,L01542-G0N,S23,notification,2024-04-07,Seal strength below sample specification
+L01542-G0Nac,L01542-G0N,S23,acknowledgement,2024-04-08,Supplier logged complaint
+L01542-G0Nre,L01542-G0N,S23,response,2024-04-10,Containment and lot trace initiated
+L01548-G0Nno,L01548-G0N,S23,notification,2024-04-08,Seal strength below sample specification
+L01548-G0Nac,L01548-G0N,S23,acknowledgement,2024-04-09,Supplier logged complaint
+L01548-G0Nre,L01548-G0N,S23,response,2024-04-11,Containment and lot trace initiated
+L01560-G0Nno,L01560-G0N,S23,notification,2024-04-10,Seal strength below sample specification
+L01560-G0Nac,L01560-G0N,S23,acknowledgement,2024-04-11,Supplier logged complaint
+L01560-G0Nre,L01560-G0N,S23,response,2024-04-13,Containment and lot trace initiated
+L01581-G0Nno,L01581-G0N,S12,notification,2024-04-02,Foreign matter above sample tolerance
+L01581-G0Nac,L01581-G0N,S12,acknowledgement,2024-04-03,Supplier logged complaint
+L01581-G0Nre,L01581-G0N,S12,response,2024-04-05,Containment and lot trace initiated
+L01593-G0Nno,L01593-G0N,S12,notification,2024-04-06,Foreign matter above sample tolerance
+L01593-G0Nac,L01593-G0N,S12,acknowledgement,2024-04-07,Supplier logged complaint
+L01593-G0Nre,L01593-G0N,S12,response,2024-04-09,Containment and lot trace initiated
+L01596-G0Nno,L01596-G0N,S12,notification,2024-04-05,Foreign matter above sample tolerance
+L01596-G0Nac,L01596-G0N,S12,acknowledgement,2024-04-06,Supplier logged complaint
+L01596-G0Nre,L01596-G0N,S12,response,2024-04-08,Containment and lot trace initiated
+L01612-G0Nno,L01612-G0N,S11,notification,2024-04-06,Foreign matter above sample tolerance
+L01612-G0Nac,L01612-G0N,S11,acknowledgement,2024-04-07,Supplier logged complaint
+L01612-G0Nre,L01612-G0N,S11,response,2024-04-09,Containment and lot trace initiated
+L01635-G0Nno,L01635-G0N,S11,notification,2024-04-11,Foreign matter above sample tolerance
+L01635-G0Nac,L01635-G0N,S11,acknowledgement,2024-04-12,Supplier logged complaint
+L01635-G0Nre,L01635-G0N,S11,response,2024-04-14,Containment and lot trace initiated
+L01637-G0Nno,L01637-G0N,S13,notification,2024-04-09,Foreign matter above sample tolerance
+L01637-G0Nac,L01637-G0N,S13,acknowledgement,2024-04-10,Supplier logged complaint
+L01637-G0Nre,L01637-G0N,S13,response,2024-04-12,Containment and lot trace initiated
+L01640-G0Nno,L01640-G0N,S13,notification,2024-04-14,Foreign matter above sample tolerance
+L01640-G0Nac,L01640-G0N,S13,acknowledgement,2024-04-15,Supplier logged complaint
+L01640-G0Nre,L01640-G0N,S13,response,2024-04-17,Containment and lot trace initiated
+L01650-G0Nno,L01650-G0N,S13,notification,2024-04-14,Foreign matter above sample tolerance
+L01650-G0Nac,L01650-G0N,S13,acknowledgement,2024-04-15,Supplier logged complaint
+L01650-G0Nre,L01650-G0N,S13,response,2024-04-17,Containment and lot trace initiated
+L01659-G0Nno,L01659-G0N,S13,notification,2024-04-15,Foreign matter above sample tolerance
+L01659-G0Nac,L01659-G0N,S13,acknowledgement,2024-04-16,Supplier logged complaint
+L01659-G0Nre,L01659-G0N,S13,response,2024-04-18,Containment and lot trace initiated
+L01661-G0Nno,L01661-G0N,S13,notification,2024-04-16,Foreign matter above sample tolerance
+L01661-G0Nac,L01661-G0N,S13,acknowledgement,2024-04-17,Supplier logged complaint
+L01661-G0Nre,L01661-G0N,S13,response,2024-04-19,Containment and lot trace initiated
+L01670-G0Nno,L01670-G0N,S21,notification,2024-04-18,Seal strength below sample specification
+L01670-G0Nac,L01670-G0N,S21,acknowledgement,2024-04-19,Supplier logged complaint
+L01670-G0Nre,L01670-G0N,S21,response,2024-04-21,Containment and lot trace initiated
+L01674-G0Nno,L01674-G0N,S21,notification,2024-04-21,Seal strength below sample specification
+L01674-G0Nac,L01674-G0N,S21,acknowledgement,2024-04-22,Supplier logged complaint
+L01674-G0Nre,L01674-G0N,S21,response,2024-04-24,Containment and lot trace initiated
+L01686-G1Nno,L01686-G1N,S21,notification,2024-04-26,Seal strength below sample specification
+L01686-G1Nac,L01686-G1N,S21,acknowledgement,2024-04-27,Supplier logged complaint
+L01686-G1Nre,L01686-G1N,S21,response,2024-04-29,Containment and lot trace initiated
+L01688-G0Nno,L01688-G0N,S21,notification,2024-04-24,Seal strength below sample specification
+L01688-G0Nac,L01688-G0N,S21,acknowledgement,2024-04-25,Supplier logged complaint
+L01688-G0Nre,L01688-G0N,S21,response,2024-04-27,Containment and lot trace initiated
+L01705-G0Nno,L01705-G0N,S11,notification,2024-04-16,Foreign matter above sample tolerance
+L01705-G0Nac,L01705-G0N,S11,acknowledgement,2024-04-17,Supplier logged complaint
+L01705-G0Nre,L01705-G0N,S11,response,2024-04-19,Containment and lot trace initiated
+L01719-G0Nno,L01719-G0N,S11,notification,2024-04-18,Foreign matter above sample tolerance
+L01719-G0Nac,L01719-G0N,S11,acknowledgement,2024-04-19,Supplier logged complaint
+L01719-G0Nre,L01719-G0N,S11,response,2024-04-21,Containment and lot trace initiated
+L01773-G0Nno,L01773-G0N,S23,notification,2024-05-04,Seal strength below sample specification
+L01773-G0Nac,L01773-G0N,S23,acknowledgement,2024-05-05,Supplier logged complaint
+L01773-G0Nre,L01773-G0N,S23,response,2024-05-07,Containment and lot trace initiated
+L01776-G1Nno,L01776-G1N,S23,notification,2024-05-09,Seal strength below sample specification
+L01776-G1Nac,L01776-G1N,S23,acknowledgement,2024-05-10,Supplier logged complaint
+L01776-G1Nre,L01776-G1N,S23,response,2024-05-12,Containment and lot trace initiated
+L01779-G0Nno,L01779-G0N,S23,notification,2024-05-08,Seal strength below sample specification
+L01779-G0Nac,L01779-G0N,S23,acknowledgement,2024-05-09,Supplier logged complaint
+L01779-G0Nre,L01779-G0N,S23,response,2024-05-11,Containment and lot trace initiated
+L01788-G0Nno,L01788-G0N,S23,notification,2024-05-07,Seal strength below sample specification
+L01788-G0Nac,L01788-G0N,S23,acknowledgement,2024-05-08,Supplier logged complaint
+L01788-G0Nre,L01788-G0N,S23,response,2024-05-10,Containment and lot trace initiated
+L01789-G0Nno,L01789-G0N,S23,notification,2024-05-14,Seal strength below sample specification
+L01789-G0Nac,L01789-G0N,S23,acknowledgement,2024-05-15,Supplier logged complaint
+L01789-G0Nre,L01789-G0N,S23,response,2024-05-17,Containment and lot trace initiated
+L01795-G0Nno,L01795-G0N,S23,notification,2024-05-07,Seal strength below sample specification
+L01795-G0Nac,L01795-G0N,S23,acknowledgement,2024-05-08,Supplier logged complaint
+L01795-G0Nre,L01795-G0N,S23,response,2024-05-10,Containment and lot trace initiated
+L01810-G0Nno,L01810-G0N,S11,notification,2024-04-27,Foreign matter above sample tolerance
+L01810-G0Nac,L01810-G0N,S11,acknowledgement,2024-04-28,Supplier logged complaint
+L01810-G0Nre,L01810-G0N,S11,response,2024-04-30,Containment and lot trace initiated
+L01838-G0Nno,L01838-G0N,S13,notification,2024-04-28,Foreign matter above sample tolerance
+L01838-G0Nac,L01838-G0N,S13,acknowledgement,2024-04-29,Supplier logged complaint
+L01838-G0Nre,L01838-G0N,S13,response,2024-05-01,Containment and lot trace initiated
+L01842-G0Nno,L01842-G0N,S13,notification,2024-05-01,Foreign matter above sample tolerance
+L01842-G0Nac,L01842-G0N,S13,acknowledgement,2024-05-02,Supplier logged complaint
+L01842-G0Nre,L01842-G0N,S13,response,2024-05-04,Containment and lot trace initiated
+L01856-G0Nno,L01856-G0N,S13,notification,2024-05-04,Foreign matter above sample tolerance
+L01856-G0Nac,L01856-G0N,S13,acknowledgement,2024-05-05,Supplier logged complaint
+L01856-G0Nre,L01856-G0N,S13,response,2024-05-07,Containment and lot trace initiated
+L01876-G0Nno,L01876-G0N,S12,notification,2024-05-06,Foreign matter above sample tolerance
+L01876-G0Nac,L01876-G0N,S12,acknowledgement,2024-05-07,Supplier logged complaint
+L01876-G0Nre,L01876-G0N,S12,response,2024-05-09,Containment and lot trace initiated
+L01877-G0Nno,L01877-G0N,S12,notification,2024-05-14,Foreign matter above sample tolerance
+L01877-G0Nac,L01877-G0N,S12,acknowledgement,2024-05-15,Supplier logged complaint
+L01877-G0Nre,L01877-G0N,S12,response,2024-05-17,Containment and lot trace initiated
+L01891-G1Nno,L01891-G1N,S12,notification,2024-05-13,Foreign matter above sample tolerance
+L01891-G1Nac,L01891-G1N,S12,acknowledgement,2024-05-14,Supplier logged complaint
+L01891-G1Nre,L01891-G1N,S12,response,2024-05-16,Containment and lot trace initiated
+L01949-G0Nno,L01949-G0N,S12,notification,2024-05-18,Foreign matter above sample tolerance
+L01949-G0Nac,L01949-G0N,S12,acknowledgement,2024-05-19,Supplier logged complaint
+L01949-G0Nre,L01949-G0N,S12,response,2024-05-21,Containment and lot trace initiated
+L01955-G0Nno,L01955-G0N,S12,notification,2024-05-19,Foreign matter above sample tolerance
+L01955-G0Nac,L01955-G0N,S12,acknowledgement,2024-05-20,Supplier logged complaint
+L01955-G0Nre,L01955-G0N,S12,response,2024-05-22,Containment and lot trace initiated
+L01955-G1Nno,L01955-G1N,S12,notification,2024-05-22,Foreign matter above sample tolerance
+L01955-G1Nac,L01955-G1N,S12,acknowledgement,2024-05-23,Supplier logged complaint
+L01955-G1Nre,L01955-G1N,S12,response,2024-05-25,Containment and lot trace initiated
+L01974-G0Nno,L01974-G0N,S11,notification,2024-05-17,Foreign matter above sample tolerance
+L01974-G0Nac,L01974-G0N,S11,acknowledgement,2024-05-18,Supplier logged complaint
+L01974-G0Nre,L01974-G0N,S11,response,2024-05-20,Containment and lot trace initiated
+L01998-G0Nno,L01998-G0N,S22,notification,2024-05-22,Seal strength below sample specification
+L01998-G0Nac,L01998-G0N,S22,acknowledgement,2024-05-23,Supplier logged complaint
+L01998-G0Nre,L01998-G0N,S22,response,2024-05-25,Containment and lot trace initiated
+L02010-G0Nno,L02010-G0N,S22,notification,2024-05-27,Seal strength below sample specification
+L02010-G0Nac,L02010-G0N,S22,acknowledgement,2024-05-28,Supplier logged complaint
+L02010-G0Nre,L02010-G0N,S22,response,2024-05-30,Containment and lot trace initiated
+L02016-G0Nno,L02016-G0N,S22,notification,2024-05-28,Seal strength below sample specification
+L02016-G0Nac,L02016-G0N,S22,acknowledgement,2024-05-29,Supplier logged complaint
+L02016-G0Nre,L02016-G0N,S22,response,2024-05-31,Containment and lot trace initiated
+L02042-G0Nno,L02042-G0N,S12,notification,2024-05-23,Foreign matter above sample tolerance
+L02042-G0Nac,L02042-G0N,S12,acknowledgement,2024-05-24,Supplier logged complaint
+L02042-G0Nre,L02042-G0N,S12,response,2024-05-26,Containment and lot trace initiated
+L02055-G0Nno,L02055-G0N,S12,notification,2024-05-22,Foreign matter above sample tolerance
+L02055-G0Nac,L02055-G0N,S12,acknowledgement,2024-05-23,Supplier logged complaint
+L02055-G0Nre,L02055-G0N,S12,response,2024-05-25,Containment and lot trace initiated
+L02072-G1Nno,L02072-G1N,S11,notification,2024-05-27,Foreign matter above sample tolerance
+L02072-G1Nac,L02072-G1N,S11,acknowledgement,2024-05-28,Supplier logged complaint
+L02072-G1Nre,L02072-G1N,S11,response,2024-05-30,Containment and lot trace initiated
+L02090-G1Nno,L02090-G1N,S11,notification,2024-06-01,Foreign matter above sample tolerance
+L02090-G1Nac,L02090-G1N,S11,acknowledgement,2024-06-02,Supplier logged complaint
+L02090-G1Nre,L02090-G1N,S11,response,2024-06-04,Containment and lot trace initiated
+L02093-G0Nno,L02093-G0N,S11,notification,2024-05-31,Foreign matter above sample tolerance
+L02093-G0Nac,L02093-G0N,S11,acknowledgement,2024-06-01,Supplier logged complaint
+L02093-G0Nre,L02093-G0N,S11,response,2024-06-03,Containment and lot trace initiated
+L02113-G0Nno,L02113-G0N,S11,notification,2024-05-30,Foreign matter above sample tolerance
+L02113-G0Nac,L02113-G0N,S11,acknowledgement,2024-05-31,Supplier logged complaint
+L02113-G0Nre,L02113-G0N,S11,response,2024-06-02,Containment and lot trace initiated
+L02118-G0Nno,L02118-G0N,S11,notification,2024-05-31,Foreign matter above sample tolerance
+L02118-G0Nac,L02118-G0N,S11,acknowledgement,2024-06-01,Supplier logged complaint
+L02118-G0Nre,L02118-G0N,S11,response,2024-06-03,Containment and lot trace initiated
+L02135-G0Nno,L02135-G0N,S21,notification,2024-06-05,Seal strength below sample specification
+L02135-G0Nac,L02135-G0N,S21,acknowledgement,2024-06-06,Supplier logged complaint
+L02135-G0Nre,L02135-G0N,S21,response,2024-06-08,Containment and lot trace initiated
+L02136-G0Nno,L02136-G0N,S21,notification,2024-06-07,Seal strength below sample specification
+L02136-G0Nac,L02136-G0N,S21,acknowledgement,2024-06-08,Supplier logged complaint
+L02136-G0Nre,L02136-G0N,S21,response,2024-06-10,Containment and lot trace initiated
+L02140-G1Nno,L02140-G1N,S21,notification,2024-06-10,Seal strength below sample specification
+L02140-G1Nac,L02140-G1N,S21,acknowledgement,2024-06-11,Supplier logged complaint
+L02140-G1Nre,L02140-G1N,S21,response,2024-06-13,Containment and lot trace initiated
+L02204-G0Nno,L02204-G0N,S13,notification,2024-06-10,Foreign matter above sample tolerance
+L02204-G0Nac,L02204-G0N,S13,acknowledgement,2024-06-11,Supplier logged complaint
+L02204-G0Nre,L02204-G0N,S13,response,2024-06-13,Containment and lot trace initiated
+L02211-G0Nno,L02211-G0N,S13,notification,2024-06-11,Foreign matter above sample tolerance
+L02211-G0Nac,L02211-G0N,S13,acknowledgement,2024-06-12,Supplier logged complaint
+L02211-G0Nre,L02211-G0N,S13,response,2024-06-14,Containment and lot trace initiated
+L02240-G1Nno,L02240-G1N,S22,notification,2024-06-23,Seal strength below sample specification
+L02240-G1Nac,L02240-G1N,S22,acknowledgement,2024-06-24,Supplier logged complaint
+L02240-G1Nre,L02240-G1N,S22,response,2024-06-26,Containment and lot trace initiated
+L02242-G0Nno,L02242-G0N,S22,notification,2024-06-19,Seal strength below sample specification
+L02242-G0Nac,L02242-G0N,S22,acknowledgement,2024-06-20,Supplier logged complaint
+L02242-G0Nre,L02242-G0N,S22,response,2024-06-22,Containment and lot trace initiated
+L02270-G0Nno,L02270-G0N,S13,notification,2024-06-14,Foreign matter above sample tolerance
+L02270-G0Nac,L02270-G0N,S13,acknowledgement,2024-06-15,Supplier logged complaint
+L02270-G0Nre,L02270-G0N,S13,response,2024-06-17,Containment and lot trace initiated
+L02310-G0Nno,L02310-G0N,S11,notification,2024-06-19,Foreign matter above sample tolerance
+L02310-G0Nac,L02310-G0N,S11,acknowledgement,2024-06-20,Supplier logged complaint
+L02310-G0Nre,L02310-G0N,S11,response,2024-06-22,Containment and lot trace initiated
+L02326-G0Nno,L02326-G0N,S11,notification,2024-06-19,Foreign matter above sample tolerance
+L02326-G0Nac,L02326-G0N,S11,acknowledgement,2024-06-20,Supplier logged complaint
+L02326-G0Nre,L02326-G0N,S11,response,2024-06-22,Containment and lot trace initiated
+L02330-G0Nno,L02330-G0N,S11,notification,2024-06-24,Foreign matter above sample tolerance
+L02330-G0Nac,L02330-G0N,S11,acknowledgement,2024-06-25,Supplier logged complaint
+L02330-G0Nre,L02330-G0N,S11,response,2024-06-27,Containment and lot trace initiated
+L02337-G0Nno,L02337-G0N,S11,notification,2024-06-23,Foreign matter above sample tolerance
+L02337-G0Nac,L02337-G0N,S11,acknowledgement,2024-06-24,Supplier logged complaint
+L02337-G0Nre,L02337-G0N,S11,response,2024-06-26,Containment and lot trace initiated
+L02385-G0Nno,L02385-G0N,S21,notification,2024-07-02,Seal strength below sample specification
+L02385-G0Nac,L02385-G0N,S21,acknowledgement,2024-07-03,Supplier logged complaint
+L02385-G0Nre,L02385-G0N,S21,response,2024-07-05,Containment and lot trace initiated
+L02409-G1Nno,L02409-G1N,S11,notification,2024-07-05,Foreign matter above sample tolerance
+L02409-G1Nac,L02409-G1N,S11,acknowledgement,2024-07-06,Supplier logged complaint
+L02409-G1Nre,L02409-G1N,S11,response,2024-07-08,Containment and lot trace initiated
+L02416-G0Nno,L02416-G0N,S11,notification,2024-06-29,Foreign matter above sample tolerance
+L02416-G0Nac,L02416-G0N,S11,acknowledgement,2024-06-30,Supplier logged complaint
+L02416-G0Nre,L02416-G0N,S11,response,2024-07-02,Containment and lot trace initiated
+L02434-G1Nno,L02434-G1N,S11,notification,2024-07-06,Foreign matter above sample tolerance
+L02434-G1Nac,L02434-G1N,S11,acknowledgement,2024-07-07,Supplier logged complaint
+L02434-G1Nre,L02434-G1N,S11,response,2024-07-09,Containment and lot trace initiated
+L02448-G0Nno,L02448-G0N,S11,notification,2024-07-06,Foreign matter above sample tolerance
+L02448-G0Nac,L02448-G0N,S11,acknowledgement,2024-07-07,Supplier logged complaint
+L02448-G0Nre,L02448-G0N,S11,response,2024-07-09,Containment and lot trace initiated
+L02456-G1Nno,L02456-G1N,S21,notification,2024-07-12,Seal strength below sample specification
+L02456-G1Nac,L02456-G1N,S21,acknowledgement,2024-07-13,Supplier logged complaint
+L02456-G1Nre,L02456-G1N,S21,response,2024-07-15,Containment and lot trace initiated
+L02477-G0Nno,L02477-G0N,S21,notification,2024-07-13,Seal strength below sample specification
+L02477-G0Nac,L02477-G0N,S21,acknowledgement,2024-07-14,Supplier logged complaint
+L02477-G0Nre,L02477-G0N,S21,response,2024-07-16,Containment and lot trace initiated
+L02503-G0Nno,L02503-G0N,S11,notification,2024-07-13,Foreign matter above sample tolerance
+L02503-G0Nac,L02503-G0N,S11,acknowledgement,2024-07-14,Supplier logged complaint
+L02503-G0Nre,L02503-G0N,S11,response,2024-07-16,Containment and lot trace initiated
+L02506-G0Nno,L02506-G0N,S11,notification,2024-07-07,Foreign matter above sample tolerance
+L02506-G0Nac,L02506-G0N,S11,acknowledgement,2024-07-08,Supplier logged complaint
+L02506-G0Nre,L02506-G0N,S11,response,2024-07-10,Containment and lot trace initiated
+L02525-G0Nno,L02525-G0N,S11,notification,2024-07-10,Foreign matter above sample tolerance
+L02525-G0Nac,L02525-G0N,S11,acknowledgement,2024-07-11,Supplier logged complaint
+L02525-G0Nre,L02525-G0N,S11,response,2024-07-13,Containment and lot trace initiated
+L02539-G1Nno,L02539-G1N,S11,notification,2024-07-16,Foreign matter above sample tolerance
+L02539-G1Nac,L02539-G1N,S11,acknowledgement,2024-07-17,Supplier logged complaint
+L02539-G1Nre,L02539-G1N,S11,response,2024-07-19,Containment and lot trace initiated
+L02630-G0Nno,L02630-G0N,S11,notification,2024-07-23,Foreign matter above sample tolerance
+L02630-G0Nac,L02630-G0N,S11,acknowledgement,2024-07-24,Supplier logged complaint
+L02630-G0Nre,L02630-G0N,S11,response,2024-07-26,Containment and lot trace initiated
+L02646-G0Nno,L02646-G0N,S11,notification,2024-07-26,Foreign matter above sample tolerance
+L02646-G0Nac,L02646-G0N,S11,acknowledgement,2024-07-27,Supplier logged complaint
+L02646-G0Nre,L02646-G0N,S11,response,2024-07-29,Containment and lot trace initiated
+L02654-G0Nno,L02654-G0N,S13,notification,2024-07-26,Foreign matter above sample tolerance
+L02654-G0Nac,L02654-G0N,S13,acknowledgement,2024-07-27,Supplier logged complaint
+L02654-G0Nre,L02654-G0N,S13,response,2024-07-29,Containment and lot trace initiated
+L02673-G1Nno,L02673-G1N,S13,notification,2024-08-03,Foreign matter above sample tolerance
+L02673-G1Nac,L02673-G1N,S13,acknowledgement,2024-08-04,Supplier logged complaint
+L02673-G1Nre,L02673-G1N,S13,response,2024-08-06,Containment and lot trace initiated
+L02722-G0Nno,L02722-G0N,S21,notification,2024-08-15,Seal strength below sample specification
+L02722-G0Nac,L02722-G0N,S21,acknowledgement,2024-08-16,Supplier logged complaint
+L02722-G0Nre,L02722-G0N,S21,response,2024-08-18,Containment and lot trace initiated
+L02767-G0Nno,L02767-G0N,S11,notification,2024-08-08,Foreign matter above sample tolerance
+L02767-G0Nac,L02767-G0N,S11,acknowledgement,2024-08-09,Supplier logged complaint
+L02767-G0Nre,L02767-G0N,S11,response,2024-08-11,Containment and lot trace initiated
+L02783-G0Nno,L02783-G0N,S11,notification,2024-08-08,Foreign matter above sample tolerance
+L02783-G0Nac,L02783-G0N,S11,acknowledgement,2024-08-09,Supplier logged complaint
+L02783-G0Nre,L02783-G0N,S11,response,2024-08-11,Containment and lot trace initiated
+L02786-G0Nno,L02786-G0N,S11,notification,2024-08-08,Foreign matter above sample tolerance
+L02786-G0Nac,L02786-G0N,S11,acknowledgement,2024-08-09,Supplier logged complaint
+L02786-G0Nre,L02786-G0N,S11,response,2024-08-11,Containment and lot trace initiated
+L02809-G0Nno,L02809-G0N,S11,notification,2024-08-18,Foreign matter above sample tolerance
+L02809-G0Nac,L02809-G0N,S11,acknowledgement,2024-08-19,Supplier logged complaint
+L02809-G0Nre,L02809-G0N,S11,response,2024-08-21,Containment and lot trace initiated
+L02811-G0Nno,L02811-G0N,S11,notification,2024-08-15,Foreign matter above sample tolerance
+L02811-G0Nac,L02811-G0N,S11,acknowledgement,2024-08-16,Supplier logged complaint
+L02811-G0Nre,L02811-G0N,S11,response,2024-08-18,Containment and lot trace initiated
+L02817-G0Nno,L02817-G0N,S22,notification,2024-08-25,Seal strength below sample specification
+L02817-G0Nac,L02817-G0N,S22,acknowledgement,2024-08-26,Supplier logged complaint
+L02817-G0Nre,L02817-G0N,S22,response,2024-08-28,Containment and lot trace initiated
+L02832-G0Nno,L02832-G0N,S22,notification,2024-08-20,Seal strength below sample specification
+L02832-G0Nac,L02832-G0N,S22,acknowledgement,2024-08-21,Supplier logged complaint
+L02832-G0Nre,L02832-G0N,S22,response,2024-08-23,Containment and lot trace initiated
+L02843-G0Nno,L02843-G0N,S22,notification,2024-08-27,Seal strength below sample specification
+L02843-G0Nac,L02843-G0N,S22,acknowledgement,2024-08-28,Supplier logged complaint
+L02843-G0Nre,L02843-G0N,S22,response,2024-08-30,Containment and lot trace initiated
+L02844-G0Nno,L02844-G0N,S22,notification,2024-08-24,Seal strength below sample specification
+L02844-G0Nac,L02844-G0N,S22,acknowledgement,2024-08-25,Supplier logged complaint
+L02844-G0Nre,L02844-G0N,S22,response,2024-08-27,Containment and lot trace initiated
+L02845-G0Nno,L02845-G0N,S22,notification,2024-08-24,Seal strength below sample specification
+L02845-G0Nac,L02845-G0N,S22,acknowledgement,2024-08-25,Supplier logged complaint
+L02845-G0Nre,L02845-G0N,S22,response,2024-08-27,Containment and lot trace initiated
+L02847-G0Nno,L02847-G0N,S22,notification,2024-08-24,Seal strength below sample specification
+L02847-G0Nac,L02847-G0N,S22,acknowledgement,2024-08-25,Supplier logged complaint
+L02847-G0Nre,L02847-G0N,S22,response,2024-08-27,Containment and lot trace initiated
+L02926-G0Nno,L02926-G0N,S21,notification,2024-08-31,Seal strength below sample specification
+L02926-G0Nac,L02926-G0N,S21,acknowledgement,2024-09-01,Supplier logged complaint
+L02926-G0Nre,L02926-G0N,S21,response,2024-09-03,Containment and lot trace initiated
+L03022-G0Nno,L03022-G0N,S11,notification,2024-09-03,Foreign matter above sample tolerance
+L03022-G0Nac,L03022-G0N,S11,acknowledgement,2024-09-04,Supplier logged complaint
+L03022-G0Nre,L03022-G0N,S11,response,2024-09-06,Containment and lot trace initiated
+L03029-G0Nno,L03029-G0N,S11,notification,2024-09-11,Foreign matter above sample tolerance
+L03029-G0Nac,L03029-G0N,S11,acknowledgement,2024-09-12,Supplier logged complaint
+L03029-G0Nre,L03029-G0N,S11,response,2024-09-14,Containment and lot trace initiated
+L03047-G1Nno,L03047-G1N,S23,notification,2024-09-15,Seal strength below sample specification
+L03047-G1Nac,L03047-G1N,S23,acknowledgement,2024-09-16,Supplier logged complaint
+L03047-G1Nre,L03047-G1N,S23,response,2024-09-18,Containment and lot trace initiated
+L03052-G0Nno,L03052-G0N,S23,notification,2024-09-12,Seal strength below sample specification
+L03052-G0Nac,L03052-G0N,S23,acknowledgement,2024-09-13,Supplier logged complaint
+L03052-G0Nre,L03052-G0N,S23,response,2024-09-15,Containment and lot trace initiated
+L03053-G0Nno,L03053-G0N,S23,notification,2024-09-13,Seal strength below sample specification
+L03053-G0Nac,L03053-G0N,S23,acknowledgement,2024-09-14,Supplier logged complaint
+L03053-G0Nre,L03053-G0N,S23,response,2024-09-16,Containment and lot trace initiated
+L03054-G0Nno,L03054-G0N,S23,notification,2024-09-13,Seal strength below sample specification
+L03054-G0Nac,L03054-G0N,S23,acknowledgement,2024-09-14,Supplier logged complaint
+L03054-G0Nre,L03054-G0N,S23,response,2024-09-16,Containment and lot trace initiated
+L03073-G0Nno,L03073-G0N,S23,notification,2024-09-17,Seal strength below sample specification
+L03073-G0Nac,L03073-G0N,S23,acknowledgement,2024-09-18,Supplier logged complaint
+L03073-G0Nre,L03073-G0N,S23,response,2024-09-20,Containment and lot trace initiated
+L03082-G0Nno,L03082-G0N,S11,notification,2024-09-04,Foreign matter above sample tolerance
+L03082-G0Nac,L03082-G0N,S11,acknowledgement,2024-09-05,Supplier logged complaint
+L03082-G0Nre,L03082-G0N,S11,response,2024-09-07,Containment and lot trace initiated
+L03085-G0Nno,L03085-G0N,S11,notification,2024-09-07,Foreign matter above sample tolerance
+L03085-G0Nac,L03085-G0N,S11,acknowledgement,2024-09-08,Supplier logged complaint
+L03085-G0Nre,L03085-G0N,S11,response,2024-09-10,Containment and lot trace initiated
+L03090-G0Nno,L03090-G0N,S11,notification,2024-09-07,Foreign matter above sample tolerance
+L03090-G0Nac,L03090-G0N,S11,acknowledgement,2024-09-08,Supplier logged complaint
+L03090-G0Nre,L03090-G0N,S11,response,2024-09-10,Containment and lot trace initiated
+L03122-G0Nno,L03122-G0N,S11,notification,2024-09-09,Foreign matter above sample tolerance
+L03122-G0Nac,L03122-G0N,S11,acknowledgement,2024-09-10,Supplier logged complaint
+L03122-G0Nre,L03122-G0N,S11,response,2024-09-12,Containment and lot trace initiated
+L03150-G0Nno,L03150-G0N,S11,notification,2024-09-16,Foreign matter above sample tolerance
+L03150-G0Nac,L03150-G0N,S11,acknowledgement,2024-09-17,Supplier logged complaint
+L03150-G0Nre,L03150-G0N,S11,response,2024-09-19,Containment and lot trace initiated
+L03161-G0Nno,L03161-G0N,S11,notification,2024-09-19,Foreign matter above sample tolerance
+L03161-G0Nac,L03161-G0N,S11,acknowledgement,2024-09-20,Supplier logged complaint
+L03161-G0Nre,L03161-G0N,S11,response,2024-09-22,Containment and lot trace initiated
+L03177-G0Nno,L03177-G0N,S21,notification,2024-09-26,Seal strength below sample specification
+L03177-G0Nac,L03177-G0N,S21,acknowledgement,2024-09-27,Supplier logged complaint
+L03177-G0Nre,L03177-G0N,S21,response,2024-09-29,Containment and lot trace initiated
+L03178-G0Nno,L03178-G0N,S21,notification,2024-09-24,Seal strength below sample specification
+L03178-G0Nac,L03178-G0N,S21,acknowledgement,2024-09-25,Supplier logged complaint
+L03178-G0Nre,L03178-G0N,S21,response,2024-09-27,Containment and lot trace initiated
+L03191-G0Nno,L03191-G0N,S21,notification,2024-09-23,Seal strength below sample specification
+L03191-G0Nac,L03191-G0N,S21,acknowledgement,2024-09-24,Supplier logged complaint
+L03191-G0Nre,L03191-G0N,S21,response,2024-09-26,Containment and lot trace initiated
+L03201-G0Nno,L03201-G0N,S21,notification,2024-09-27,Seal strength below sample specification
+L03201-G0Nac,L03201-G0N,S21,acknowledgement,2024-09-28,Supplier logged complaint
+L03201-G0Nre,L03201-G0N,S21,response,2024-09-30,Containment and lot trace initiated
+L03208-G1Nno,L03208-G1N,S21,notification,2024-10-05,Seal strength below sample specification
+L03208-G1Nac,L03208-G1N,S21,acknowledgement,2024-10-06,Supplier logged complaint
+L03208-G1Nre,L03208-G1N,S21,response,2024-10-08,Containment and lot trace initiated
+L03241-G0Nno,L03241-G0N,S11,notification,2024-09-24,Foreign matter above sample tolerance
+L03241-G0Nac,L03241-G0N,S11,acknowledgement,2024-09-25,Supplier logged complaint
+L03241-G0Nre,L03241-G0N,S11,response,2024-09-27,Containment and lot trace initiated
+L03250-G0Nno,L03250-G0N,S11,notification,2024-09-28,Foreign matter above sample tolerance
+L03250-G0Nac,L03250-G0N,S11,acknowledgement,2024-09-29,Supplier logged complaint
+L03250-G0Nre,L03250-G0N,S11,response,2024-10-01,Containment and lot trace initiated
+L03256-G0Nno,L03256-G0N,S11,notification,2024-09-25,Foreign matter above sample tolerance
+L03256-G0Nac,L03256-G0N,S11,acknowledgement,2024-09-26,Supplier logged complaint
+L03256-G0Nre,L03256-G0N,S11,response,2024-09-28,Containment and lot trace initiated
+L03258-G0Nno,L03258-G0N,S11,notification,2024-09-25,Foreign matter above sample tolerance
+L03258-G0Nac,L03258-G0N,S11,acknowledgement,2024-09-26,Supplier logged complaint
+L03258-G0Nre,L03258-G0N,S11,response,2024-09-28,Containment and lot trace initiated
+L03271-G1Nno,L03271-G1N,S21,notification,2024-10-05,Seal strength below sample specification
+L03271-G1Nac,L03271-G1N,S21,acknowledgement,2024-10-06,Supplier logged complaint
+L03271-G1Nre,L03271-G1N,S21,response,2024-10-08,Containment and lot trace initiated
+L03308-G0Nno,L03308-G0N,S42,notification,2024-09-25,Element resistance outside specification
+L03308-G0Nac,L03308-G0N,S42,acknowledgement,2024-09-26,Supplier logged complaint
+L03308-G0Nre,L03308-G0N,S42,response,2024-09-28,Containment and lot trace initiated
+L03349-G0Nno,L03349-G0N,S11,notification,2024-10-10,Foreign matter above sample tolerance
+L03349-G0Nac,L03349-G0N,S11,acknowledgement,2024-10-11,Supplier logged complaint
+L03349-G0Nre,L03349-G0N,S11,response,2024-10-13,Containment and lot trace initiated
+L03357-G0Nno,L03357-G0N,S11,notification,2024-10-09,Foreign matter above sample tolerance
+L03357-G0Nac,L03357-G0N,S11,acknowledgement,2024-10-10,Supplier logged complaint
+L03357-G0Nre,L03357-G0N,S11,response,2024-10-12,Containment and lot trace initiated
+L03359-G0Nno,L03359-G0N,S11,notification,2024-10-07,Foreign matter above sample tolerance
+L03359-G0Nac,L03359-G0N,S11,acknowledgement,2024-10-08,Supplier logged complaint
+L03359-G0Nre,L03359-G0N,S11,response,2024-10-10,Containment and lot trace initiated
+L03369-G0Nno,L03369-G0N,S11,notification,2024-10-11,Foreign matter above sample tolerance
+L03369-G0Nac,L03369-G0N,S11,acknowledgement,2024-10-12,Supplier logged complaint
+L03369-G0Nre,L03369-G0N,S11,response,2024-10-14,Containment and lot trace initiated
+L03370-G0Nno,L03370-G0N,S11,notification,2024-10-11,Foreign matter above sample tolerance
+L03370-G0Nac,L03370-G0N,S11,acknowledgement,2024-10-12,Supplier logged complaint
+L03370-G0Nre,L03370-G0N,S11,response,2024-10-14,Containment and lot trace initiated
+L03384-G0Nno,L03384-G0N,S11,notification,2024-10-13,Foreign matter above sample tolerance
+L03384-G0Nac,L03384-G0N,S11,acknowledgement,2024-10-14,Supplier logged complaint
+L03384-G0Nre,L03384-G0N,S11,response,2024-10-16,Containment and lot trace initiated
+L03410-G0Nno,L03410-G0N,S21,notification,2024-10-19,Seal strength below sample specification
+L03410-G0Nac,L03410-G0N,S21,acknowledgement,2024-10-20,Supplier logged complaint
+L03410-G0Nre,L03410-G0N,S21,response,2024-10-22,Containment and lot trace initiated
+L03420-G0Nno,L03420-G0N,S21,notification,2024-10-21,Seal strength below sample specification
+L03420-G0Nac,L03420-G0N,S21,acknowledgement,2024-10-22,Supplier logged complaint
+L03420-G0Nre,L03420-G0N,S21,response,2024-10-24,Containment and lot trace initiated
+L03433-G1Nno,L03433-G1N,S21,notification,2024-10-28,Seal strength below sample specification
+L03433-G1Nac,L03433-G1N,S21,acknowledgement,2024-10-29,Supplier logged complaint
+L03433-G1Nre,L03433-G1N,S21,response,2024-10-31,Containment and lot trace initiated
+L03455-G0Nno,L03455-G0N,S11,notification,2024-10-17,Foreign matter above sample tolerance
+L03455-G0Nac,L03455-G0N,S11,acknowledgement,2024-10-18,Supplier logged complaint
+L03455-G0Nre,L03455-G0N,S11,response,2024-10-20,Containment and lot trace initiated
+L03516-G0Nno,L03516-G0N,S21,notification,2024-11-02,Seal strength below sample specification
+L03516-G0Nac,L03516-G0N,S21,acknowledgement,2024-11-03,Supplier logged complaint
+L03516-G0Nre,L03516-G0N,S21,response,2024-11-05,Containment and lot trace initiated
+L03517-G0Nno,L03517-G0N,S21,notification,2024-10-30,Seal strength below sample specification
+L03517-G0Nac,L03517-G0N,S21,acknowledgement,2024-10-31,Supplier logged complaint
+L03517-G0Nre,L03517-G0N,S21,response,2024-11-02,Containment and lot trace initiated
+L03547-G1Nno,L03547-G1N,S11,notification,2024-10-30,Foreign matter above sample tolerance
+L03547-G1Nac,L03547-G1N,S11,acknowledgement,2024-10-31,Supplier logged complaint
+L03547-G1Nre,L03547-G1N,S11,response,2024-11-02,Containment and lot trace initiated
+L03548-G0Nno,L03548-G0N,S11,notification,2024-10-26,Foreign matter above sample tolerance
+L03548-G0Nac,L03548-G0N,S11,acknowledgement,2024-10-27,Supplier logged complaint
+L03548-G0Nre,L03548-G0N,S11,response,2024-10-29,Containment and lot trace initiated
+L03572-G0Nno,L03572-G0N,S11,notification,2024-10-29,Foreign matter above sample tolerance
+L03572-G0Nac,L03572-G0N,S11,acknowledgement,2024-10-30,Supplier logged complaint
+L03572-G0Nre,L03572-G0N,S11,response,2024-11-01,Containment and lot trace initiated
+L03585-G0Nno,L03585-G0N,S11,notification,2024-10-31,Foreign matter above sample tolerance
+L03585-G0Nac,L03585-G0N,S11,acknowledgement,2024-11-01,Supplier logged complaint
+L03585-G0Nre,L03585-G0N,S11,response,2024-11-03,Containment and lot trace initiated
+L03587-G0Nno,L03587-G0N,S11,notification,2024-10-31,Foreign matter above sample tolerance
+L03587-G0Nac,L03587-G0N,S11,acknowledgement,2024-11-01,Supplier logged complaint
+L03587-G0Nre,L03587-G0N,S11,response,2024-11-03,Containment and lot trace initiated
+L03591-G0Nno,L03591-G0N,S11,notification,2024-10-30,Foreign matter above sample tolerance
+L03591-G0Nac,L03591-G0N,S11,acknowledgement,2024-10-31,Supplier logged complaint
+L03591-G0Nre,L03591-G0N,S11,response,2024-11-02,Containment and lot trace initiated
+L03597-G0Nno,L03597-G0N,S11,notification,2024-11-02,Foreign matter above sample tolerance
+L03597-G0Nac,L03597-G0N,S11,acknowledgement,2024-11-03,Supplier logged complaint
+L03597-G0Nre,L03597-G0N,S11,response,2024-11-05,Containment and lot trace initiated
+L03598-G1Nno,L03598-G1N,S11,notification,2024-11-05,Foreign matter above sample tolerance
+L03598-G1Nac,L03598-G1N,S11,acknowledgement,2024-11-06,Supplier logged complaint
+L03598-G1Nre,L03598-G1N,S11,response,2024-11-08,Containment and lot trace initiated
+L03625-G0Nno,L03625-G0N,S11,notification,2024-11-07,Foreign matter above sample tolerance
+L03625-G0Nac,L03625-G0N,S11,acknowledgement,2024-11-08,Supplier logged complaint
+L03625-G0Nre,L03625-G0N,S11,response,2024-11-10,Containment and lot trace initiated
+L03661-G1Nno,L03661-G1N,S23,notification,2024-11-19,Seal strength below sample specification
+L03661-G1Nac,L03661-G1N,S23,acknowledgement,2024-11-20,Supplier logged complaint
+L03661-G1Nre,L03661-G1N,S23,response,2024-11-22,Containment and lot trace initiated
+L03680-G0Nno,L03680-G0N,S11,notification,2024-11-17,Foreign matter above sample tolerance
+L03680-G0Nac,L03680-G0N,S11,acknowledgement,2024-11-18,Supplier logged complaint
+L03680-G0Nre,L03680-G0N,S11,response,2024-11-20,Containment and lot trace initiated
+L03683-G0Nno,L03683-G0N,S11,notification,2024-11-11,Foreign matter above sample tolerance
+L03683-G0Nac,L03683-G0N,S11,acknowledgement,2024-11-12,Supplier logged complaint
+L03683-G0Nre,L03683-G0N,S11,response,2024-11-14,Containment and lot trace initiated
+L03725-G0Nno,L03725-G0N,S13,notification,2024-11-17,Foreign matter above sample tolerance
+L03725-G0Nac,L03725-G0N,S13,acknowledgement,2024-11-18,Supplier logged complaint
+L03725-G0Nre,L03725-G0N,S13,response,2024-11-20,Containment and lot trace initiated
+L03734-G0Nno,L03734-G0N,S21,notification,2024-11-23,Seal strength below sample specification
+L03734-G0Nac,L03734-G0N,S21,acknowledgement,2024-11-24,Supplier logged complaint
+L03734-G0Nre,L03734-G0N,S21,response,2024-11-26,Containment and lot trace initiated
+L03750-G0Nno,L03750-G0N,S21,notification,2024-11-27,Seal strength below sample specification
+L03750-G0Nac,L03750-G0N,S21,acknowledgement,2024-11-28,Supplier logged complaint
+L03750-G0Nre,L03750-G0N,S21,response,2024-11-30,Containment and lot trace initiated
+L03756-G0Nno,L03756-G0N,S21,notification,2024-11-26,Seal strength below sample specification
+L03756-G0Nac,L03756-G0N,S21,acknowledgement,2024-11-27,Supplier logged complaint
+L03756-G0Nre,L03756-G0N,S21,response,2024-11-29,Containment and lot trace initiated
+L03768-G0Nno,L03768-G0N,S13,notification,2024-11-18,Foreign matter above sample tolerance
+L03768-G0Nac,L03768-G0N,S13,acknowledgement,2024-11-19,Supplier logged complaint
+L03768-G0Nre,L03768-G0N,S13,response,2024-11-21,Containment and lot trace initiated
+L03786-G0Nno,L03786-G0N,S13,notification,2024-11-19,Foreign matter above sample tolerance
+L03786-G0Nac,L03786-G0N,S13,acknowledgement,2024-11-20,Supplier logged complaint
+L03786-G0Nre,L03786-G0N,S13,response,2024-11-22,Containment and lot trace initiated
+L03788-G0Nno,L03788-G0N,S13,notification,2024-11-22,Foreign matter above sample tolerance
+L03788-G0Nac,L03788-G0N,S13,acknowledgement,2024-11-23,Supplier logged complaint
+L03788-G0Nre,L03788-G0N,S13,response,2024-11-25,Containment and lot trace initiated
+L03844-G0Nno,L03844-G0N,S12,notification,2024-11-28,Foreign matter above sample tolerance
+L03844-G0Nac,L03844-G0N,S12,acknowledgement,2024-11-29,Supplier logged complaint
+L03844-G0Nre,L03844-G0N,S12,response,2024-12-01,Containment and lot trace initiated
+L03858-G0Nno,L03858-G0N,S12,notification,2024-11-30,Foreign matter above sample tolerance
+L03858-G0Nac,L03858-G0N,S12,acknowledgement,2024-12-01,Supplier logged complaint
+L03858-G0Nre,L03858-G0N,S12,response,2024-12-03,Containment and lot trace initiated
+L03867-G0Nno,L03867-G0N,S22,notification,2024-12-03,Seal strength below sample specification
+L03867-G0Nac,L03867-G0N,S22,acknowledgement,2024-12-04,Supplier logged complaint
+L03867-G0Nre,L03867-G0N,S22,response,2024-12-06,Containment and lot trace initiated
+L03876-G0Nno,L03876-G0N,S22,notification,2024-12-05,Seal strength below sample specification
+L03876-G0Nac,L03876-G0N,S22,acknowledgement,2024-12-06,Supplier logged complaint
+L03876-G0Nre,L03876-G0N,S22,response,2024-12-08,Containment and lot trace initiated
+L03979-G1Nno,L03979-G1N,S21,notification,2024-12-20,Seal strength below sample specification
+L03979-G1Nac,L03979-G1N,S21,acknowledgement,2024-12-21,Supplier logged complaint
+L03979-G1Nre,L03979-G1N,S21,response,2024-12-23,Containment and lot trace initiated
+L03990-G0Nno,L03990-G0N,S21,notification,2024-12-17,Seal strength below sample specification
+L03990-G0Nac,L03990-G0N,S21,acknowledgement,2024-12-18,Supplier logged complaint
+L03990-G0Nre,L03990-G0N,S21,response,2024-12-20,Containment and lot trace initiated
+L04068-G0Nno,L04068-G0N,S11,notification,2024-12-22,Foreign matter above sample tolerance
+L04068-G0Nac,L04068-G0N,S11,acknowledgement,2024-12-23,Supplier logged complaint
+L04068-G0Nre,L04068-G0N,S11,response,2024-12-25,Containment and lot trace initiated
+L04081-G0Nno,L04081-G0N,S11,notification,2024-12-24,Foreign matter above sample tolerance
+L04081-G0Nac,L04081-G0N,S11,acknowledgement,2024-12-25,Supplier logged complaint
+L04081-G0Nre,L04081-G0N,S11,response,2024-12-27,Containment and lot trace initiated
+L04093-G0Nno,L04093-G0N,S21,notification,2024-12-26,Seal strength below sample specification
+L04093-G0Nac,L04093-G0N,S21,acknowledgement,2024-12-27,Supplier logged complaint
+L04093-G0Nre,L04093-G0N,S21,response,2024-12-29,Containment and lot trace initiated
+L04096-G1Nno,L04096-G1N,S21,notification,2025-01-07,Seal strength below sample specification
+L04096-G1Nac,L04096-G1N,S21,acknowledgement,2025-01-08,Supplier logged complaint
+L04096-G1Nre,L04096-G1N,S21,response,2025-01-10,Containment and lot trace initiated
+L04108-G0Nno,L04108-G0N,S21,notification,2024-12-29,Seal strength below sample specification
+L04108-G0Nac,L04108-G0N,S21,acknowledgement,2024-12-30,Supplier logged complaint
+L04108-G0Nre,L04108-G0N,S21,response,2025-01-01,Containment and lot trace initiated
+L04117-G0Nno,L04117-G0N,S21,notification,2025-01-01,Seal strength below sample specification
+L04117-G0Nac,L04117-G0N,S21,acknowledgement,2025-01-02,Supplier logged complaint
+L04117-G0Nre,L04117-G0N,S21,response,2025-01-04,Containment and lot trace initiated
+L04154-G0Nno,L04154-G0N,S11,notification,2024-12-26,Foreign matter above sample tolerance
+L04154-G0Nac,L04154-G0N,S11,acknowledgement,2024-12-27,Supplier logged complaint
+L04154-G0Nre,L04154-G0N,S11,response,2024-12-29,Containment and lot trace initiated
+L04211-G0Nno,L04211-G0N,S21,notification,2025-01-19,Seal strength below sample specification
+L04211-G0Nac,L04211-G0N,S21,acknowledgement,2025-01-20,Supplier logged complaint
+L04211-G0Nre,L04211-G0N,S21,response,2025-01-22,Containment and lot trace initiated
+L04251-G0Nno,L04251-G0N,S11,notification,2025-01-07,Foreign matter above sample tolerance
+L04251-G0Nac,L04251-G0N,S11,acknowledgement,2025-01-08,Supplier logged complaint
+L04251-G0Nre,L04251-G0N,S11,response,2025-01-10,Containment and lot trace initiated
+L04285-G0Nno,L04285-G0N,S12,notification,2025-01-10,Foreign matter above sample tolerance
+L04285-G0Nac,L04285-G0N,S12,acknowledgement,2025-01-11,Supplier logged complaint
+L04285-G0Nre,L04285-G0N,S12,response,2025-01-13,Containment and lot trace initiated
+L04295-G1Nno,L04295-G1N,S11,notification,2025-01-12,Foreign matter above sample tolerance
+L04295-G1Nac,L04295-G1N,S11,acknowledgement,2025-01-13,Supplier logged complaint
+L04295-G1Nre,L04295-G1N,S11,response,2025-01-15,Containment and lot trace initiated
+L04319-G0Nno,L04319-G0N,S22,notification,2025-01-17,Seal strength below sample specification
+L04319-G0Nac,L04319-G0N,S22,acknowledgement,2025-01-18,Supplier logged complaint
+L04319-G0Nre,L04319-G0N,S22,response,2025-01-20,Containment and lot trace initiated
+L04327-G0Nno,L04327-G0N,S22,notification,2025-01-18,Seal strength below sample specification
+L04327-G0Nac,L04327-G0N,S22,acknowledgement,2025-01-19,Supplier logged complaint
+L04327-G0Nre,L04327-G0N,S22,response,2025-01-21,Containment and lot trace initiated
+L04338-G0Nno,L04338-G0N,S22,notification,2025-01-20,Seal strength below sample specification
+L04338-G0Nac,L04338-G0N,S22,acknowledgement,2025-01-21,Supplier logged complaint
+L04338-G0Nre,L04338-G0N,S22,response,2025-01-23,Containment and lot trace initiated
+L04340-G0Nno,L04340-G0N,S22,notification,2025-01-28,Seal strength below sample specification
+L04340-G0Nac,L04340-G0N,S22,acknowledgement,2025-01-29,Supplier logged complaint
+L04340-G0Nre,L04340-G0N,S22,response,2025-01-31,Containment and lot trace initiated
+L04358-G0Nno,L04358-G0N,S11,notification,2025-01-21,Foreign matter above sample tolerance
+L04358-G0Nac,L04358-G0N,S11,acknowledgement,2025-01-22,Supplier logged complaint
+L04358-G0Nre,L04358-G0N,S11,response,2025-01-24,Containment and lot trace initiated
+L04377-G0Nno,L04377-G0N,S11,notification,2025-01-25,Foreign matter above sample tolerance
+L04377-G0Nac,L04377-G0N,S11,acknowledgement,2025-01-26,Supplier logged complaint
+L04377-G0Nre,L04377-G0N,S11,response,2025-01-28,Containment and lot trace initiated
+L04395-G0Nno,L04395-G0N,S11,notification,2025-01-24,Foreign matter above sample tolerance
+L04395-G0Nac,L04395-G0N,S11,acknowledgement,2025-01-25,Supplier logged complaint
+L04395-G0Nre,L04395-G0N,S11,response,2025-01-27,Containment and lot trace initiated
+L04431-G0Nno,L04431-G0N,S21,notification,2025-02-06,Seal strength below sample specification
+L04431-G0Nac,L04431-G0N,S21,acknowledgement,2025-02-07,Supplier logged complaint
+L04431-G0Nre,L04431-G0N,S21,response,2025-02-09,Containment and lot trace initiated
+L04441-G1Nno,L04441-G1N,S21,notification,2025-02-11,Seal strength below sample specification
+L04441-G1Nac,L04441-G1N,S21,acknowledgement,2025-02-12,Supplier logged complaint
+L04441-G1Nre,L04441-G1N,S21,response,2025-02-14,Containment and lot trace initiated
+L04445-G0Nno,L04445-G0N,S21,notification,2025-02-09,Seal strength below sample specification
+L04445-G0Nac,L04445-G0N,S21,acknowledgement,2025-02-10,Supplier logged complaint
+L04445-G0Nre,L04445-G0N,S21,response,2025-02-12,Containment and lot trace initiated
+L04463-G0Nno,L04463-G0N,S11,notification,2025-01-30,Foreign matter above sample tolerance
+L04463-G0Nac,L04463-G0N,S11,acknowledgement,2025-01-31,Supplier logged complaint
+L04463-G0Nre,L04463-G0N,S11,response,2025-02-02,Containment and lot trace initiated
+L04472-G0Nno,L04472-G0N,S11,notification,2025-02-08,Foreign matter above sample tolerance
+L04472-G0Nac,L04472-G0N,S11,acknowledgement,2025-02-09,Supplier logged complaint
+L04472-G0Nre,L04472-G0N,S11,response,2025-02-11,Containment and lot trace initiated
+L04474-G1Nno,L04474-G1N,S11,notification,2025-02-04,Foreign matter above sample tolerance
+L04474-G1Nac,L04474-G1N,S11,acknowledgement,2025-02-05,Supplier logged complaint
+L04474-G1Nre,L04474-G1N,S11,response,2025-02-07,Containment and lot trace initiated
+L04477-G1Nno,L04477-G1N,S11,notification,2025-02-04,Foreign matter above sample tolerance
+L04477-G1Nac,L04477-G1N,S11,acknowledgement,2025-02-05,Supplier logged complaint
+L04477-G1Nre,L04477-G1N,S11,response,2025-02-07,Containment and lot trace initiated
+L04485-G0Nno,L04485-G0N,S11,notification,2025-02-03,Foreign matter above sample tolerance
+L04485-G0Nac,L04485-G0N,S11,acknowledgement,2025-02-04,Supplier logged complaint
+L04485-G0Nre,L04485-G0N,S11,response,2025-02-06,Containment and lot trace initiated
+L04497-G0Nno,L04497-G0N,S11,notification,2025-02-03,Foreign matter above sample tolerance
+L04497-G0Nac,L04497-G0N,S11,acknowledgement,2025-02-04,Supplier logged complaint
+L04497-G0Nre,L04497-G0N,S11,response,2025-02-06,Containment and lot trace initiated
+L04568-G0Nno,L04568-G0N,S21,notification,2025-02-18,Seal strength below sample specification
+L04568-G0Nac,L04568-G0N,S21,acknowledgement,2025-02-19,Supplier logged complaint
+L04568-G0Nre,L04568-G0N,S21,response,2025-02-21,Containment and lot trace initiated
+L04621-G0Nno,L04621-G0N,S11,notification,2025-02-21,Foreign matter above sample tolerance
+L04621-G0Nac,L04621-G0N,S11,acknowledgement,2025-02-22,Supplier logged complaint
+L04621-G0Nre,L04621-G0N,S11,response,2025-02-24,Containment and lot trace initiated
+L04644-G0Nno,L04644-G0N,S11,notification,2025-02-26,Foreign matter above sample tolerance
+L04644-G0Nac,L04644-G0N,S11,acknowledgement,2025-02-27,Supplier logged complaint
+L04644-G0Nre,L04644-G0N,S11,response,2025-03-01,Containment and lot trace initiated
+L04654-G0Nno,L04654-G0N,S21,notification,2025-03-03,Seal strength below sample specification
+L04654-G0Nac,L04654-G0N,S21,acknowledgement,2025-03-04,Supplier logged complaint
+L04654-G0Nre,L04654-G0N,S21,response,2025-03-06,Containment and lot trace initiated
+L04665-G0Nno,L04665-G0N,S21,notification,2025-03-05,Seal strength below sample specification
+L04665-G0Nac,L04665-G0N,S21,acknowledgement,2025-03-06,Supplier logged complaint
+L04665-G0Nre,L04665-G0N,S21,response,2025-03-08,Containment and lot trace initiated
+L04675-G0Nno,L04675-G0N,S21,notification,2025-03-07,Seal strength below sample specification
+L04675-G0Nac,L04675-G0N,S21,acknowledgement,2025-03-08,Supplier logged complaint
+L04675-G0Nre,L04675-G0N,S21,response,2025-03-10,Containment and lot trace initiated
+L04681-G0Nno,L04681-G0N,S21,notification,2025-03-11,Seal strength below sample specification
+L04681-G0Nac,L04681-G0N,S21,acknowledgement,2025-03-12,Supplier logged complaint
+L04681-G0Nre,L04681-G0N,S21,response,2025-03-14,Containment and lot trace initiated
+L04697-G0Nno,L04697-G0N,S11,notification,2025-02-26,Foreign matter above sample tolerance
+L04697-G0Nac,L04697-G0N,S11,acknowledgement,2025-02-27,Supplier logged complaint
+L04697-G0Nre,L04697-G0N,S11,response,2025-03-01,Containment and lot trace initiated
+L04705-G0Nno,L04705-G0N,S11,notification,2025-03-01,Foreign matter above sample tolerance
+L04705-G0Nac,L04705-G0N,S11,acknowledgement,2025-03-02,Supplier logged complaint
+L04705-G0Nre,L04705-G0N,S11,response,2025-03-04,Containment and lot trace initiated
+L04714-G0Nno,L04714-G0N,S11,notification,2025-03-01,Foreign matter above sample tolerance
+L04714-G0Nac,L04714-G0N,S11,acknowledgement,2025-03-02,Supplier logged complaint
+L04714-G0Nre,L04714-G0N,S11,response,2025-03-04,Containment and lot trace initiated
+L04740-G0Nno,L04740-G0N,S11,notification,2025-03-03,Foreign matter above sample tolerance
+L04740-G0Nac,L04740-G0N,S11,acknowledgement,2025-03-04,Supplier logged complaint
+L04740-G0Nre,L04740-G0N,S11,response,2025-03-06,Containment and lot trace initiated
+L04776-G0Nno,L04776-G0N,S11,notification,2025-03-11,Foreign matter above sample tolerance
+L04776-G0Nac,L04776-G0N,S11,acknowledgement,2025-03-12,Supplier logged complaint
+L04776-G0Nre,L04776-G0N,S11,response,2025-03-14,Containment and lot trace initiated
+L04782-G0Nno,L04782-G0N,S21,notification,2025-03-13,Seal strength below sample specification
+L04782-G0Nac,L04782-G0N,S21,acknowledgement,2025-03-14,Supplier logged complaint
+L04782-G0Nre,L04782-G0N,S21,response,2025-03-16,Containment and lot trace initiated
+L04788-G0Nno,L04788-G0N,S21,notification,2025-03-15,Seal strength below sample specification
+L04788-G0Nac,L04788-G0N,S21,acknowledgement,2025-03-16,Supplier logged complaint
+L04788-G0Nre,L04788-G0N,S21,response,2025-03-18,Containment and lot trace initiated
+L04822-G0Nno,L04822-G0N,S11,notification,2025-03-09,Foreign matter above sample tolerance
+L04822-G0Nac,L04822-G0N,S11,acknowledgement,2025-03-10,Supplier logged complaint
+L04822-G0Nre,L04822-G0N,S11,response,2025-03-12,Containment and lot trace initiated
+L04835-G0Nno,L04835-G0N,S11,notification,2025-03-11,Foreign matter above sample tolerance
+L04835-G0Nac,L04835-G0N,S11,acknowledgement,2025-03-12,Supplier logged complaint
+L04835-G0Nre,L04835-G0N,S11,response,2025-03-14,Containment and lot trace initiated
+L04843-G0Nno,L04843-G0N,S11,notification,2025-03-14,Foreign matter above sample tolerance
+L04843-G0Nac,L04843-G0N,S11,acknowledgement,2025-03-15,Supplier logged complaint
+L04843-G0Nre,L04843-G0N,S11,response,2025-03-17,Containment and lot trace initiated
+L04847-G0Nno,L04847-G0N,S12,notification,2025-03-11,Foreign matter above sample tolerance
+L04847-G0Nac,L04847-G0N,S12,acknowledgement,2025-03-12,Supplier logged complaint
+L04847-G0Nre,L04847-G0N,S12,response,2025-03-14,Containment and lot trace initiated
+L04881-G0Nno,L04881-G0N,S23,notification,2025-03-25,Seal strength below sample specification
+L04881-G0Nac,L04881-G0N,S23,acknowledgement,2025-03-26,Supplier logged complaint
+L04881-G0Nre,L04881-G0N,S23,response,2025-03-28,Containment and lot trace initiated
+L04889-G1Nno,L04889-G1N,S23,notification,2025-03-28,Seal strength below sample specification
+L04889-G1Nac,L04889-G1N,S23,acknowledgement,2025-03-29,Supplier logged complaint
+L04889-G1Nre,L04889-G1N,S23,response,2025-03-31,Containment and lot trace initiated
+L04898-G0Nno,L04898-G0N,S23,notification,2025-03-28,Seal strength below sample specification
+L04898-G0Nac,L04898-G0N,S23,acknowledgement,2025-03-29,Supplier logged complaint
+L04898-G0Nre,L04898-G0N,S23,response,2025-03-31,Containment and lot trace initiated
+L04908-G0Nno,L04908-G0N,S23,notification,2025-03-29,Seal strength below sample specification
+L04908-G0Nac,L04908-G0N,S23,acknowledgement,2025-03-30,Supplier logged complaint
+L04908-G0Nre,L04908-G0N,S23,response,2025-04-01,Containment and lot trace initiated
+L04924-G0Nno,L04924-G0N,S13,notification,2025-03-31,Foreign matter above sample tolerance
+L04924-G0Nac,L04924-G0N,S13,acknowledgement,2025-04-01,Supplier logged complaint
+L04924-G0Nre,L04924-G0N,S13,response,2025-04-03,Containment and lot trace initiated
+L04933-G0Nno,L04933-G0N,S13,notification,2025-03-24,Foreign matter above sample tolerance
+L04933-G0Nac,L04933-G0N,S13,acknowledgement,2025-03-25,Supplier logged complaint
+L04933-G0Nre,L04933-G0N,S13,response,2025-03-27,Containment and lot trace initiated
+L04972-G0Nno,L04972-G0N,S11,notification,2025-03-29,Foreign matter above sample tolerance
+L04972-G0Nac,L04972-G0N,S11,acknowledgement,2025-03-30,Supplier logged complaint
+L04972-G0Nre,L04972-G0N,S11,response,2025-04-01,Containment and lot trace initiated
+L04985-G1Nno,L04985-G1N,S11,notification,2025-04-03,Foreign matter above sample tolerance
+L04985-G1Nac,L04985-G1N,S11,acknowledgement,2025-04-04,Supplier logged complaint
+L04985-G1Nre,L04985-G1N,S11,response,2025-04-06,Containment and lot trace initiated
+L04988-G0Nno,L04988-G0N,S11,notification,2025-04-01,Foreign matter above sample tolerance
+L04988-G0Nac,L04988-G0N,S11,acknowledgement,2025-04-02,Supplier logged complaint
+L04988-G0Nre,L04988-G0N,S11,response,2025-04-04,Containment and lot trace initiated
+L04990-G0Nno,L04990-G0N,S11,notification,2025-04-01,Foreign matter above sample tolerance
+L04990-G0Nac,L04990-G0N,S11,acknowledgement,2025-04-02,Supplier logged complaint
+L04990-G0Nre,L04990-G0N,S11,response,2025-04-04,Containment and lot trace initiated
+L05000-G0Nno,L05000-G0N,S11,notification,2025-04-03,Foreign matter above sample tolerance
+L05000-G0Nac,L05000-G0N,S11,acknowledgement,2025-04-04,Supplier logged complaint
+L05000-G0Nre,L05000-G0N,S11,response,2025-04-06,Containment and lot trace initiated
+L05012-G0Nno,L05012-G0N,S22,notification,2025-04-08,Seal strength below sample specification
+L05012-G0Nac,L05012-G0N,S22,acknowledgement,2025-04-09,Supplier logged complaint
+L05012-G0Nre,L05012-G0N,S22,response,2025-04-11,Containment and lot trace initiated
+L05016-G0Nno,L05016-G0N,S22,notification,2025-04-08,Seal strength below sample specification
+L05016-G0Nac,L05016-G0N,S22,acknowledgement,2025-04-09,Supplier logged complaint
+L05016-G0Nre,L05016-G0N,S22,response,2025-04-11,Containment and lot trace initiated
+L05030-G0Nno,L05030-G0N,S22,notification,2025-04-14,Seal strength below sample specification
+L05030-G0Nac,L05030-G0N,S22,acknowledgement,2025-04-15,Supplier logged complaint
+L05030-G0Nre,L05030-G0N,S22,response,2025-04-17,Containment and lot trace initiated
+L05043-G0Nno,L05043-G0N,S22,notification,2025-04-14,Seal strength below sample specification
+L05043-G0Nac,L05043-G0N,S22,acknowledgement,2025-04-15,Supplier logged complaint
+L05043-G0Nre,L05043-G0N,S22,response,2025-04-17,Containment and lot trace initiated
+L05055-G0Nno,L05055-G0N,S12,notification,2025-04-04,Foreign matter above sample tolerance
+L05055-G0Nac,L05055-G0N,S12,acknowledgement,2025-04-05,Supplier logged complaint
+L05055-G0Nre,L05055-G0N,S12,response,2025-04-07,Containment and lot trace initiated
+L05065-G0Nno,L05065-G0N,S12,notification,2025-04-05,Foreign matter above sample tolerance
+L05065-G0Nac,L05065-G0N,S12,acknowledgement,2025-04-06,Supplier logged complaint
+L05065-G0Nre,L05065-G0N,S12,response,2025-04-08,Containment and lot trace initiated
+L05066-G0Nno,L05066-G0N,S12,notification,2025-04-08,Foreign matter above sample tolerance
+L05066-G0Nac,L05066-G0N,S12,acknowledgement,2025-04-09,Supplier logged complaint
+L05066-G0Nre,L05066-G0N,S12,response,2025-04-11,Containment and lot trace initiated
+L05081-G0Nno,L05081-G0N,S11,notification,2025-04-06,Foreign matter above sample tolerance
+L05081-G0Nac,L05081-G0N,S11,acknowledgement,2025-04-07,Supplier logged complaint
+L05081-G0Nre,L05081-G0N,S11,response,2025-04-09,Containment and lot trace initiated
+L05115-G0Nno,L05115-G0N,S11,notification,2025-04-10,Foreign matter above sample tolerance
+L05115-G0Nac,L05115-G0N,S11,acknowledgement,2025-04-11,Supplier logged complaint
+L05115-G0Nre,L05115-G0N,S11,response,2025-04-13,Containment and lot trace initiated
+L05182-G0Nno,L05182-G0N,S11,notification,2025-04-18,Foreign matter above sample tolerance
+L05182-G0Nac,L05182-G0N,S11,acknowledgement,2025-04-19,Supplier logged complaint
+L05182-G0Nre,L05182-G0N,S11,response,2025-04-21,Containment and lot trace initiated
+L05194-G0Nno,L05194-G0N,S11,notification,2025-04-19,Foreign matter above sample tolerance
+L05194-G0Nac,L05194-G0N,S11,acknowledgement,2025-04-20,Supplier logged complaint
+L05194-G0Nre,L05194-G0N,S11,response,2025-04-22,Containment and lot trace initiated
+L05194-G1Nno,L05194-G1N,S11,notification,2025-04-22,Foreign matter above sample tolerance
+L05194-G1Nac,L05194-G1N,S11,acknowledgement,2025-04-23,Supplier logged complaint
+L05194-G1Nre,L05194-G1N,S11,response,2025-04-25,Containment and lot trace initiated
+L05205-G0Nno,L05205-G0N,S11,notification,2025-04-18,Foreign matter above sample tolerance
+L05205-G0Nac,L05205-G0N,S11,acknowledgement,2025-04-19,Supplier logged complaint
+L05205-G0Nre,L05205-G0N,S11,response,2025-04-21,Containment and lot trace initiated
+L05220-G0Nno,L05220-G0N,S11,notification,2025-04-28,Foreign matter above sample tolerance
+L05220-G0Nac,L05220-G0N,S11,acknowledgement,2025-04-29,Supplier logged complaint
+L05220-G0Nre,L05220-G0N,S11,response,2025-05-01,Containment and lot trace initiated
+L05232-G0Nno,L05232-G0N,S11,notification,2025-04-23,Foreign matter above sample tolerance
+L05232-G0Nac,L05232-G0N,S11,acknowledgement,2025-04-24,Supplier logged complaint
+L05232-G0Nre,L05232-G0N,S11,response,2025-04-26,Containment and lot trace initiated
+L05256-G0Nno,L05256-G0N,S21,notification,2025-04-30,Seal strength below sample specification
+L05256-G0Nac,L05256-G0N,S21,acknowledgement,2025-05-01,Supplier logged complaint
+L05256-G0Nre,L05256-G0N,S21,response,2025-05-03,Containment and lot trace initiated
+L05259-G0Nno,L05259-G0N,S21,notification,2025-04-30,Seal strength below sample specification
+L05259-G0Nac,L05259-G0N,S21,acknowledgement,2025-05-01,Supplier logged complaint
+L05259-G0Nre,L05259-G0N,S21,response,2025-05-03,Containment and lot trace initiated
+L05285-G0Nno,L05285-G0N,S11,notification,2025-04-27,Foreign matter above sample tolerance
+L05285-G0Nac,L05285-G0N,S11,acknowledgement,2025-04-28,Supplier logged complaint
+L05285-G0Nre,L05285-G0N,S11,response,2025-04-30,Containment and lot trace initiated
+L05286-G0Nno,L05286-G0N,S11,notification,2025-04-28,Foreign matter above sample tolerance
+L05286-G0Nac,L05286-G0N,S11,acknowledgement,2025-04-29,Supplier logged complaint
+L05286-G0Nre,L05286-G0N,S11,response,2025-05-01,Containment and lot trace initiated
+L05305-G0Nno,L05305-G0N,S11,notification,2025-05-02,Foreign matter above sample tolerance
+L05305-G0Nac,L05305-G0N,S11,acknowledgement,2025-05-03,Supplier logged complaint
+L05305-G0Nre,L05305-G0N,S11,response,2025-05-05,Containment and lot trace initiated
+L05355-G0Nno,L05355-G0N,S21,notification,2025-05-13,Seal strength below sample specification
+L05355-G0Nac,L05355-G0N,S21,acknowledgement,2025-05-14,Supplier logged complaint
+L05355-G0Nre,L05355-G0N,S21,response,2025-05-16,Containment and lot trace initiated
+L05376-G0Nno,L05376-G0N,S11,notification,2025-05-07,Foreign matter above sample tolerance
+L05376-G0Nac,L05376-G0N,S11,acknowledgement,2025-05-08,Supplier logged complaint
+L05376-G0Nre,L05376-G0N,S11,response,2025-05-10,Containment and lot trace initiated
+L05428-G0Nno,L05428-G0N,S11,notification,2025-05-13,Foreign matter above sample tolerance
+L05428-G0Nac,L05428-G0N,S11,acknowledgement,2025-05-14,Supplier logged complaint
+L05428-G0Nre,L05428-G0N,S11,response,2025-05-16,Containment and lot trace initiated
+L05434-G0Nno,L05434-G0N,S11,notification,2025-05-14,Foreign matter above sample tolerance
+L05434-G0Nac,L05434-G0N,S11,acknowledgement,2025-05-15,Supplier logged complaint
+L05434-G0Nre,L05434-G0N,S11,response,2025-05-17,Containment and lot trace initiated
+L05460-G0Nno,L05460-G0N,S11,notification,2025-05-20,Foreign matter above sample tolerance
+L05460-G0Nac,L05460-G0N,S11,acknowledgement,2025-05-21,Supplier logged complaint
+L05460-G0Nre,L05460-G0N,S11,response,2025-05-23,Containment and lot trace initiated
+L05471-G0Nno,L05471-G0N,S21,notification,2025-05-25,Seal strength below sample specification
+L05471-G0Nac,L05471-G0N,S21,acknowledgement,2025-05-26,Supplier logged complaint
+L05471-G0Nre,L05471-G0N,S21,response,2025-05-28,Containment and lot trace initiated
+L05475-G0Nno,L05475-G0N,S21,notification,2025-05-24,Seal strength below sample specification
+L05475-G0Nac,L05475-G0N,S21,acknowledgement,2025-05-25,Supplier logged complaint
+L05475-G0Nre,L05475-G0N,S21,response,2025-05-27,Containment and lot trace initiated
+L05490-G0Nno,L05490-G0N,S21,notification,2025-05-29,Seal strength below sample specification
+L05490-G0Nac,L05490-G0N,S21,acknowledgement,2025-05-30,Supplier logged complaint
+L05490-G0Nre,L05490-G0N,S21,response,2025-06-01,Containment and lot trace initiated
+L05535-G0Nno,L05535-G0N,S11,notification,2025-05-22,Foreign matter above sample tolerance
+L05535-G0Nac,L05535-G0N,S11,acknowledgement,2025-05-23,Supplier logged complaint
+L05535-G0Nre,L05535-G0N,S11,response,2025-05-25,Containment and lot trace initiated
+L05555-G0Nno,L05555-G0N,S11,notification,2025-05-27,Foreign matter above sample tolerance
+L05555-G0Nac,L05555-G0N,S11,acknowledgement,2025-05-28,Supplier logged complaint
+L05555-G0Nre,L05555-G0N,S11,response,2025-05-30,Containment and lot trace initiated
+L05559-G0Nno,L05559-G0N,S11,notification,2025-05-26,Foreign matter above sample tolerance
+L05559-G0Nac,L05559-G0N,S11,acknowledgement,2025-05-27,Supplier logged complaint
+L05559-G0Nre,L05559-G0N,S11,response,2025-05-29,Containment and lot trace initiated
+L05571-G0Nno,L05571-G0N,S22,notification,2025-06-04,Seal strength below sample specification
+L05571-G0Nac,L05571-G0N,S22,acknowledgement,2025-06-05,Supplier logged complaint
+L05571-G0Nre,L05571-G0N,S22,response,2025-06-07,Containment and lot trace initiated
+L05574-G0Nno,L05574-G0N,S22,notification,2025-06-07,Seal strength below sample specification
+L05574-G0Nac,L05574-G0N,S22,acknowledgement,2025-06-08,Supplier logged complaint
+L05574-G0Nre,L05574-G0N,S22,response,2025-06-10,Containment and lot trace initiated
+L05591-G0Nno,L05591-G0N,S22,notification,2025-06-05,Seal strength below sample specification
+L05591-G0Nac,L05591-G0N,S22,acknowledgement,2025-06-06,Supplier logged complaint
+L05591-G0Nre,L05591-G0N,S22,response,2025-06-08,Containment and lot trace initiated
+L05610-G0Nno,L05610-G0N,S11,notification,2025-06-04,Foreign matter above sample tolerance
+L05610-G0Nac,L05610-G0N,S11,acknowledgement,2025-06-05,Supplier logged complaint
+L05610-G0Nre,L05610-G0N,S11,response,2025-06-07,Containment and lot trace initiated
+L05628-G1Nno,L05628-G1N,S11,notification,2025-06-11,Foreign matter above sample tolerance
+L05628-G1Nac,L05628-G1N,S11,acknowledgement,2025-06-12,Supplier logged complaint
+L05628-G1Nre,L05628-G1N,S11,response,2025-06-14,Containment and lot trace initiated
+L05632-G0Nno,L05632-G0N,S11,notification,2025-06-06,Foreign matter above sample tolerance
+L05632-G0Nac,L05632-G0N,S11,acknowledgement,2025-06-07,Supplier logged complaint
+L05632-G0Nre,L05632-G0N,S11,response,2025-06-09,Containment and lot trace initiated
+L05643-G0Nno,L05643-G0N,S12,notification,2025-06-04,Foreign matter above sample tolerance
+L05643-G0Nac,L05643-G0N,S12,acknowledgement,2025-06-05,Supplier logged complaint
+L05643-G0Nre,L05643-G0N,S12,response,2025-06-07,Containment and lot trace initiated
+L05662-G0Nno,L05662-G0N,S12,notification,2025-06-06,Foreign matter above sample tolerance
+L05662-G0Nac,L05662-G0N,S12,acknowledgement,2025-06-07,Supplier logged complaint
+L05662-G0Nre,L05662-G0N,S12,response,2025-06-09,Containment and lot trace initiated
+L05675-G0Nno,L05675-G0N,S11,notification,2025-06-09,Foreign matter above sample tolerance
+L05675-G0Nac,L05675-G0N,S11,acknowledgement,2025-06-10,Supplier logged complaint
+L05675-G0Nre,L05675-G0N,S11,response,2025-06-12,Containment and lot trace initiated
+L05676-G0Nno,L05676-G0N,S11,notification,2025-06-11,Foreign matter above sample tolerance
+L05676-G0Nac,L05676-G0N,S11,acknowledgement,2025-06-12,Supplier logged complaint
+L05676-G0Nre,L05676-G0N,S11,response,2025-06-14,Containment and lot trace initiated
+L05725-G0Nno,L05725-G0N,S21,notification,2025-06-21,Seal strength below sample specification
+L05725-G0Nac,L05725-G0N,S21,acknowledgement,2025-06-22,Supplier logged complaint
+L05725-G0Nre,L05725-G0N,S21,response,2025-06-24,Containment and lot trace initiated
+L05734-G0Nno,L05734-G0N,S11,notification,2025-06-12,Foreign matter above sample tolerance
+L05734-G0Nac,L05734-G0N,S11,acknowledgement,2025-06-13,Supplier logged complaint
+L05734-G0Nre,L05734-G0N,S11,response,2025-06-15,Containment and lot trace initiated
+L05751-G0Nno,L05751-G0N,S11,notification,2025-06-14,Foreign matter above sample tolerance
+L05751-G0Nac,L05751-G0N,S11,acknowledgement,2025-06-15,Supplier logged complaint
+L05751-G0Nre,L05751-G0N,S11,response,2025-06-17,Containment and lot trace initiated
+L05752-G0Nno,L05752-G0N,S11,notification,2025-06-14,Foreign matter above sample tolerance
+L05752-G0Nac,L05752-G0N,S11,acknowledgement,2025-06-15,Supplier logged complaint
+L05752-G0Nre,L05752-G0N,S11,response,2025-06-17,Containment and lot trace initiated
+L05759-G1Nno,L05759-G1N,S11,notification,2025-06-20,Foreign matter above sample tolerance
+L05759-G1Nac,L05759-G1N,S11,acknowledgement,2025-06-21,Supplier logged complaint
+L05759-G1Nre,L05759-G1N,S11,response,2025-06-23,Containment and lot trace initiated
+L05764-G0Nno,L05764-G0N,S11,notification,2025-06-24,Foreign matter above sample tolerance
+L05764-G0Nac,L05764-G0N,S11,acknowledgement,2025-06-25,Supplier logged complaint
+L05764-G0Nre,L05764-G0N,S11,response,2025-06-27,Containment and lot trace initiated
+L05774-G0Nno,L05774-G0N,S11,notification,2025-06-19,Foreign matter above sample tolerance
+L05774-G0Nac,L05774-G0N,S11,acknowledgement,2025-06-20,Supplier logged complaint
+L05774-G0Nre,L05774-G0N,S11,response,2025-06-22,Containment and lot trace initiated
+L05793-G0Nno,L05793-G0N,S11,notification,2025-06-23,Foreign matter above sample tolerance
+L05793-G0Nac,L05793-G0N,S11,acknowledgement,2025-06-24,Supplier logged complaint
+L05793-G0Nre,L05793-G0N,S11,response,2025-06-26,Containment and lot trace initiated
+L05820-G0Nno,L05820-G0N,S12,notification,2025-06-28,Foreign matter above sample tolerance
+L05820-G0Nac,L05820-G0N,S12,acknowledgement,2025-06-29,Supplier logged complaint
+L05820-G0Nre,L05820-G0N,S12,response,2025-07-01,Containment and lot trace initiated
+L05858-G0Nno,L05858-G0N,S21,notification,2025-07-04,Seal strength below sample specification
+L05858-G0Nac,L05858-G0N,S21,acknowledgement,2025-07-05,Supplier logged complaint
+L05858-G0Nre,L05858-G0N,S21,response,2025-07-07,Containment and lot trace initiated
+L05902-G1Nno,L05902-G1N,S11,notification,2025-07-14,Foreign matter above sample tolerance
+L05902-G1Nac,L05902-G1N,S11,acknowledgement,2025-07-15,Supplier logged complaint
+L05902-G1Nre,L05902-G1N,S11,response,2025-07-17,Containment and lot trace initiated
+L05936-G0Nno,L05936-G0N,S23,notification,2025-07-20,Seal strength below sample specification
+L05936-G0Nac,L05936-G0N,S23,acknowledgement,2025-07-21,Supplier logged complaint
+L05936-G0Nre,L05936-G0N,S23,response,2025-07-23,Containment and lot trace initiated
+L05942-G0Nno,L05942-G0N,S23,notification,2025-07-23,Seal strength below sample specification
+L05942-G0Nac,L05942-G0N,S23,acknowledgement,2025-07-24,Supplier logged complaint
+L05942-G0Nre,L05942-G0N,S23,response,2025-07-26,Containment and lot trace initiated
+L05947-G0Nno,L05947-G0N,S23,notification,2025-07-25,Seal strength below sample specification
+L05947-G0Nac,L05947-G0N,S23,acknowledgement,2025-07-26,Supplier logged complaint
+L05947-G0Nre,L05947-G0N,S23,response,2025-07-28,Containment and lot trace initiated
+L05966-G0Nno,L05966-G0N,S12,notification,2025-07-12,Foreign matter above sample tolerance
+L05966-G0Nac,L05966-G0N,S12,acknowledgement,2025-07-13,Supplier logged complaint
+L05966-G0Nre,L05966-G0N,S12,response,2025-07-15,Containment and lot trace initiated
+L05968-G0Nno,L05968-G0N,S12,notification,2025-07-14,Foreign matter above sample tolerance
+L05968-G0Nac,L05968-G0N,S12,acknowledgement,2025-07-15,Supplier logged complaint
+L05968-G0Nre,L05968-G0N,S12,response,2025-07-17,Containment and lot trace initiated
+L05971-G0Nno,L05971-G0N,S12,notification,2025-07-14,Foreign matter above sample tolerance
+L05971-G0Nac,L05971-G0N,S12,acknowledgement,2025-07-15,Supplier logged complaint
+L05971-G0Nre,L05971-G0N,S12,response,2025-07-17,Containment and lot trace initiated
+L05977-G0Nno,L05977-G0N,S12,notification,2025-07-16,Foreign matter above sample tolerance
+L05977-G0Nac,L05977-G0N,S12,acknowledgement,2025-07-17,Supplier logged complaint
+L05977-G0Nre,L05977-G0N,S12,response,2025-07-19,Containment and lot trace initiated
+L05983-G0Nno,L05983-G0N,S12,notification,2025-07-20,Foreign matter above sample tolerance
+L05983-G0Nac,L05983-G0N,S12,acknowledgement,2025-07-21,Supplier logged complaint
+L05983-G0Nre,L05983-G0N,S12,response,2025-07-23,Containment and lot trace initiated
+L05987-G0Nno,L05987-G0N,S12,notification,2025-07-21,Foreign matter above sample tolerance
+L05987-G0Nac,L05987-G0N,S12,acknowledgement,2025-07-22,Supplier logged complaint
+L05987-G0Nre,L05987-G0N,S12,response,2025-07-24,Containment and lot trace initiated
+L05997-G0Nno,L05997-G0N,S13,notification,2025-07-18,Foreign matter above sample tolerance
+L05997-G0Nac,L05997-G0N,S13,acknowledgement,2025-07-19,Supplier logged complaint
+L05997-G0Nre,L05997-G0N,S13,response,2025-07-21,Containment and lot trace initiated
+L06008-G0Nno,L06008-G0N,S13,notification,2025-07-22,Foreign matter above sample tolerance
+L06008-G0Nac,L06008-G0N,S13,acknowledgement,2025-07-23,Supplier logged complaint
+L06008-G0Nre,L06008-G0N,S13,response,2025-07-25,Containment and lot trace initiated
+L06029-G1Nno,L06029-G1N,S13,notification,2025-07-29,Foreign matter above sample tolerance
+L06029-G1Nac,L06029-G1N,S13,acknowledgement,2025-07-30,Supplier logged complaint
+L06029-G1Nre,L06029-G1N,S13,response,2025-08-01,Containment and lot trace initiated
+L06033-G0Nno,L06033-G0N,S13,notification,2025-07-23,Foreign matter above sample tolerance
+L06033-G0Nac,L06033-G0N,S13,acknowledgement,2025-07-24,Supplier logged complaint
+L06033-G0Nre,L06033-G0N,S13,response,2025-07-26,Containment and lot trace initiated
+L06041-G0Nno,L06041-G0N,S13,notification,2025-07-23,Foreign matter above sample tolerance
+L06041-G0Nac,L06041-G0N,S13,acknowledgement,2025-07-24,Supplier logged complaint
+L06041-G0Nre,L06041-G0N,S13,response,2025-07-26,Containment and lot trace initiated
+L06051-G0Nno,L06051-G0N,S13,notification,2025-07-30,Foreign matter above sample tolerance
+L06051-G0Nac,L06051-G0N,S13,acknowledgement,2025-07-31,Supplier logged complaint
+L06051-G0Nre,L06051-G0N,S13,response,2025-08-02,Containment and lot trace initiated
+L06065-G0Nno,L06065-G0N,S21,notification,2025-07-29,Seal strength below sample specification
+L06065-G0Nac,L06065-G0N,S21,acknowledgement,2025-07-30,Supplier logged complaint
+L06065-G0Nre,L06065-G0N,S21,response,2025-08-01,Containment and lot trace initiated
+L06116-G0Nno,L06116-G0N,S11,notification,2025-07-30,Foreign matter above sample tolerance
+L06116-G0Nac,L06116-G0N,S11,acknowledgement,2025-07-31,Supplier logged complaint
+L06116-G0Nre,L06116-G0N,S11,response,2025-08-02,Containment and lot trace initiated
+L06146-G0Nno,L06146-G0N,S11,notification,2025-08-02,Foreign matter above sample tolerance
+L06146-G0Nac,L06146-G0N,S11,acknowledgement,2025-08-03,Supplier logged complaint
+L06146-G0Nre,L06146-G0N,S11,response,2025-08-05,Containment and lot trace initiated
+L06160-G0Nno,L06160-G0N,S21,notification,2025-08-14,Seal strength below sample specification
+L06160-G0Nac,L06160-G0N,S21,acknowledgement,2025-08-15,Supplier logged complaint
+L06160-G0Nre,L06160-G0N,S21,response,2025-08-17,Containment and lot trace initiated
+L06164-G0Nno,L06164-G0N,S21,notification,2025-08-15,Seal strength below sample specification
+L06164-G0Nac,L06164-G0N,S21,acknowledgement,2025-08-16,Supplier logged complaint
+L06164-G0Nre,L06164-G0N,S21,response,2025-08-18,Containment and lot trace initiated
+L06169-G0Nno,L06169-G0N,S21,notification,2025-08-11,Seal strength below sample specification
+L06169-G0Nac,L06169-G0N,S21,acknowledgement,2025-08-12,Supplier logged complaint
+L06169-G0Nre,L06169-G0N,S21,response,2025-08-14,Containment and lot trace initiated
+L06200-G0Nno,L06200-G0N,S11,notification,2025-08-07,Foreign matter above sample tolerance
+L06200-G0Nac,L06200-G0N,S11,acknowledgement,2025-08-08,Supplier logged complaint
+L06200-G0Nre,L06200-G0N,S11,response,2025-08-10,Containment and lot trace initiated
+L06218-G0Nno,L06218-G0N,S11,notification,2025-08-10,Foreign matter above sample tolerance
+L06218-G0Nac,L06218-G0N,S11,acknowledgement,2025-08-11,Supplier logged complaint
+L06218-G0Nre,L06218-G0N,S11,response,2025-08-13,Containment and lot trace initiated
+L06248-G0Nno,L06248-G0N,S11,notification,2025-08-16,Foreign matter above sample tolerance
+L06248-G0Nac,L06248-G0N,S11,acknowledgement,2025-08-17,Supplier logged complaint
+L06248-G0Nre,L06248-G0N,S11,response,2025-08-19,Containment and lot trace initiated
+L06256-G0Nno,L06256-G0N,S13,notification,2025-08-17,Foreign matter above sample tolerance
+L06256-G0Nac,L06256-G0N,S13,acknowledgement,2025-08-18,Supplier logged complaint
+L06256-G0Nre,L06256-G0N,S13,response,2025-08-20,Containment and lot trace initiated
+L06276-G0Nno,L06276-G0N,S13,notification,2025-08-21,Foreign matter above sample tolerance
+L06276-G0Nac,L06276-G0N,S13,acknowledgement,2025-08-22,Supplier logged complaint
+L06276-G0Nre,L06276-G0N,S13,response,2025-08-24,Containment and lot trace initiated
+L06281-G0Nno,L06281-G0N,S13,notification,2025-08-22,Foreign matter above sample tolerance
+L06281-G0Nac,L06281-G0N,S13,acknowledgement,2025-08-23,Supplier logged complaint
+L06281-G0Nre,L06281-G0N,S13,response,2025-08-25,Containment and lot trace initiated
+L06284-G0Nno,L06284-G0N,S21,notification,2025-08-23,Seal strength below sample specification
+L06284-G0Nac,L06284-G0N,S21,acknowledgement,2025-08-24,Supplier logged complaint
+L06284-G0Nre,L06284-G0N,S21,response,2025-08-26,Containment and lot trace initiated
+L06325-G0Nno,L06325-G0N,S12,notification,2025-08-23,Foreign matter above sample tolerance
+L06325-G0Nac,L06325-G0N,S12,acknowledgement,2025-08-24,Supplier logged complaint
+L06325-G0Nre,L06325-G0N,S12,response,2025-08-26,Containment and lot trace initiated
+L06336-G0Nno,L06336-G0N,S12,notification,2025-08-27,Foreign matter above sample tolerance
+L06336-G0Nac,L06336-G0N,S12,acknowledgement,2025-08-28,Supplier logged complaint
+L06336-G0Nre,L06336-G0N,S12,response,2025-08-30,Containment and lot trace initiated
+L06393-G1Nno,L06393-G1N,S22,notification,2025-09-11,Seal strength below sample specification
+L06393-G1Nac,L06393-G1N,S22,acknowledgement,2025-09-12,Supplier logged complaint
+L06393-G1Nre,L06393-G1N,S22,response,2025-09-14,Containment and lot trace initiated
+L06416-G0Nno,L06416-G0N,S22,notification,2025-09-13,Seal strength below sample specification
+L06416-G0Nac,L06416-G0N,S22,acknowledgement,2025-09-14,Supplier logged complaint
+L06416-G0Nre,L06416-G0N,S22,response,2025-09-16,Containment and lot trace initiated
+L06445-G1Nno,L06445-G1N,S11,notification,2025-09-07,Foreign matter above sample tolerance
+L06445-G1Nac,L06445-G1N,S11,acknowledgement,2025-09-08,Supplier logged complaint
+L06445-G1Nre,L06445-G1N,S11,response,2025-09-10,Containment and lot trace initiated
+L06464-G0Nno,L06464-G0N,S12,notification,2025-09-09,Foreign matter above sample tolerance
+L06464-G0Nac,L06464-G0N,S12,acknowledgement,2025-09-10,Supplier logged complaint
+L06464-G0Nre,L06464-G0N,S12,response,2025-09-12,Containment and lot trace initiated
+L06472-G0Nno,L06472-G0N,S12,notification,2025-09-11,Foreign matter above sample tolerance
+L06472-G0Nac,L06472-G0N,S12,acknowledgement,2025-09-12,Supplier logged complaint
+L06472-G0Nre,L06472-G0N,S12,response,2025-09-14,Containment and lot trace initiated
+L06483-G0Nno,L06483-G0N,S13,notification,2025-09-13,Foreign matter above sample tolerance
+L06483-G0Nac,L06483-G0N,S13,acknowledgement,2025-09-14,Supplier logged complaint
+L06483-G0Nre,L06483-G0N,S13,response,2025-09-16,Containment and lot trace initiated
+L06484-G0Nno,L06484-G0N,S13,notification,2025-09-10,Foreign matter above sample tolerance
+L06484-G0Nac,L06484-G0N,S13,acknowledgement,2025-09-11,Supplier logged complaint
+L06484-G0Nre,L06484-G0N,S13,response,2025-09-13,Containment and lot trace initiated
+L06508-G0Nno,L06508-G0N,S13,notification,2025-09-15,Foreign matter above sample tolerance
+L06508-G0Nac,L06508-G0N,S13,acknowledgement,2025-09-16,Supplier logged complaint
+L06508-G0Nre,L06508-G0N,S13,response,2025-09-18,Containment and lot trace initiated
+L06522-G0Nno,L06522-G0N,S22,notification,2025-09-17,Seal strength below sample specification
+L06522-G0Nac,L06522-G0N,S22,acknowledgement,2025-09-18,Supplier logged complaint
+L06522-G0Nre,L06522-G0N,S22,response,2025-09-20,Containment and lot trace initiated
+L06530-G0Nno,L06530-G0N,S22,notification,2025-09-20,Seal strength below sample specification
+L06530-G0Nac,L06530-G0N,S22,acknowledgement,2025-09-21,Supplier logged complaint
+L06530-G0Nre,L06530-G0N,S22,response,2025-09-23,Containment and lot trace initiated
+L06531-G0Nno,L06531-G0N,S22,notification,2025-09-19,Seal strength below sample specification
+L06531-G0Nac,L06531-G0N,S22,acknowledgement,2025-09-20,Supplier logged complaint
+L06531-G0Nre,L06531-G0N,S22,response,2025-09-22,Containment and lot trace initiated
+L06558-G1Nno,L06558-G1N,S11,notification,2025-09-15,Foreign matter above sample tolerance
+L06558-G1Nac,L06558-G1N,S11,acknowledgement,2025-09-16,Supplier logged complaint
+L06558-G1Nre,L06558-G1N,S11,response,2025-09-18,Containment and lot trace initiated
+L06577-G0Nno,L06577-G0N,S11,notification,2025-09-18,Foreign matter above sample tolerance
+L06577-G0Nac,L06577-G0N,S11,acknowledgement,2025-09-19,Supplier logged complaint
+L06577-G0Nre,L06577-G0N,S11,response,2025-09-21,Containment and lot trace initiated
+L06578-G0Nno,L06578-G0N,S11,notification,2025-09-18,Foreign matter above sample tolerance
+L06578-G0Nac,L06578-G0N,S11,acknowledgement,2025-09-19,Supplier logged complaint
+L06578-G0Nre,L06578-G0N,S11,response,2025-09-21,Containment and lot trace initiated
+L06584-G0Nno,L06584-G0N,S11,notification,2025-09-18,Foreign matter above sample tolerance
+L06584-G0Nac,L06584-G0N,S11,acknowledgement,2025-09-19,Supplier logged complaint
+L06584-G0Nre,L06584-G0N,S11,response,2025-09-21,Containment and lot trace initiated
+L06632-G0Nno,L06632-G0N,S21,notification,2025-09-30,Seal strength below sample specification
+L06632-G0Nac,L06632-G0N,S21,acknowledgement,2025-10-01,Supplier logged complaint
+L06632-G0Nre,L06632-G0N,S21,response,2025-10-03,Containment and lot trace initiated
+L06634-G0Nno,L06634-G0N,S21,notification,2025-10-04,Seal strength below sample specification
+L06634-G0Nac,L06634-G0N,S21,acknowledgement,2025-10-05,Supplier logged complaint
+L06634-G0Nre,L06634-G0N,S21,response,2025-10-07,Containment and lot trace initiated
+L06651-G0Nno,L06651-G0N,S11,notification,2025-09-27,Foreign matter above sample tolerance
+L06651-G0Nac,L06651-G0N,S11,acknowledgement,2025-09-28,Supplier logged complaint
+L06651-G0Nre,L06651-G0N,S11,response,2025-09-30,Containment and lot trace initiated
+L06661-G0Nno,L06661-G0N,S11,notification,2025-09-28,Foreign matter above sample tolerance
+L06661-G0Nac,L06661-G0N,S11,acknowledgement,2025-09-29,Supplier logged complaint
+L06661-G0Nre,L06661-G0N,S11,response,2025-10-01,Containment and lot trace initiated
+L06684-G0Nno,L06684-G0N,S11,notification,2025-09-30,Foreign matter above sample tolerance
+L06684-G0Nac,L06684-G0N,S11,acknowledgement,2025-10-01,Supplier logged complaint
+L06684-G0Nre,L06684-G0N,S11,response,2025-10-03,Containment and lot trace initiated
+L06716-G0Nno,L06716-G0N,S11,notification,2025-10-01,Foreign matter above sample tolerance
+L06716-G0Nac,L06716-G0N,S11,acknowledgement,2025-10-02,Supplier logged complaint
+L06716-G0Nre,L06716-G0N,S11,response,2025-10-04,Containment and lot trace initiated
+L06720-G0Nno,L06720-G0N,S11,notification,2025-10-04,Foreign matter above sample tolerance
+L06720-G0Nac,L06720-G0N,S11,acknowledgement,2025-10-05,Supplier logged complaint
+L06720-G0Nre,L06720-G0N,S11,response,2025-10-07,Containment and lot trace initiated
+L06728-G0Nno,L06728-G0N,S11,notification,2025-10-09,Foreign matter above sample tolerance
+L06728-G0Nac,L06728-G0N,S11,acknowledgement,2025-10-10,Supplier logged complaint
+L06728-G0Nre,L06728-G0N,S11,response,2025-10-12,Containment and lot trace initiated
+L06749-G0Nno,L06749-G0N,S21,notification,2025-10-12,Seal strength below sample specification
+L06749-G0Nac,L06749-G0N,S21,acknowledgement,2025-10-13,Supplier logged complaint
+L06749-G0Nre,L06749-G0N,S21,response,2025-10-15,Containment and lot trace initiated
+L06795-G0Nno,L06795-G0N,S11,notification,2025-10-10,Foreign matter above sample tolerance
+L06795-G0Nac,L06795-G0N,S11,acknowledgement,2025-10-11,Supplier logged complaint
+L06795-G0Nre,L06795-G0N,S11,response,2025-10-13,Containment and lot trace initiated
+L06829-G0Nno,L06829-G0N,S11,notification,2025-10-18,Foreign matter above sample tolerance
+L06829-G0Nac,L06829-G0N,S11,acknowledgement,2025-10-19,Supplier logged complaint
+L06829-G0Nre,L06829-G0N,S11,response,2025-10-21,Containment and lot trace initiated
+L06832-G0Nno,L06832-G0N,S11,notification,2025-10-16,Foreign matter above sample tolerance
+L06832-G0Nac,L06832-G0N,S11,acknowledgement,2025-10-17,Supplier logged complaint
+L06832-G0Nre,L06832-G0N,S11,response,2025-10-19,Containment and lot trace initiated
+L06833-G0Nno,L06833-G0N,S11,notification,2025-10-16,Foreign matter above sample tolerance
+L06833-G0Nac,L06833-G0N,S11,acknowledgement,2025-10-17,Supplier logged complaint
+L06833-G0Nre,L06833-G0N,S11,response,2025-10-19,Containment and lot trace initiated
+L06848-G0Nno,L06848-G0N,S23,notification,2025-10-26,Seal strength below sample specification
+L06848-G0Nac,L06848-G0N,S23,acknowledgement,2025-10-27,Supplier logged complaint
+L06848-G0Nre,L06848-G0N,S23,response,2025-10-29,Containment and lot trace initiated
+L06852-G0Nno,L06852-G0N,S23,notification,2025-10-26,Seal strength below sample specification
+L06852-G0Nac,L06852-G0N,S23,acknowledgement,2025-10-27,Supplier logged complaint
+L06852-G0Nre,L06852-G0N,S23,response,2025-10-29,Containment and lot trace initiated
+L06867-G0Nno,L06867-G0N,S23,notification,2025-10-31,Seal strength below sample specification
+L06867-G0Nac,L06867-G0N,S23,acknowledgement,2025-11-01,Supplier logged complaint
+L06867-G0Nre,L06867-G0N,S23,response,2025-11-03,Containment and lot trace initiated
+L06925-G0Nno,L06925-G0N,S11,notification,2025-10-22,Foreign matter above sample tolerance
+L06925-G0Nac,L06925-G0N,S11,acknowledgement,2025-10-23,Supplier logged complaint
+L06925-G0Nre,L06925-G0N,S11,response,2025-10-25,Containment and lot trace initiated
+L06930-G1Nno,L06930-G1N,S11,notification,2025-10-27,Foreign matter above sample tolerance
+L06930-G1Nac,L06930-G1N,S11,acknowledgement,2025-10-28,Supplier logged complaint
+L06930-G1Nre,L06930-G1N,S11,response,2025-10-30,Containment and lot trace initiated
+L06972-G0Nno,L06972-G0N,S21,notification,2025-11-04,Seal strength below sample specification
+L06972-G0Nac,L06972-G0N,S21,acknowledgement,2025-11-05,Supplier logged complaint
+L06972-G0Nre,L06972-G0N,S21,response,2025-11-07,Containment and lot trace initiated
+L06984-G1Nno,L06984-G1N,S21,notification,2025-11-10,Seal strength below sample specification
+L06984-G1Nac,L06984-G1N,S21,acknowledgement,2025-11-11,Supplier logged complaint
+L06984-G1Nre,L06984-G1N,S21,response,2025-11-13,Containment and lot trace initiated
+L06998-G0Nno,L06998-G0N,S21,notification,2025-11-09,Seal strength below sample specification
+L06998-G0Nac,L06998-G0N,S21,acknowledgement,2025-11-10,Supplier logged complaint
+L06998-G0Nre,L06998-G0N,S21,response,2025-11-12,Containment and lot trace initiated
+L07058-G0Nno,L07058-G0N,S11,notification,2025-11-08,Foreign matter above sample tolerance
+L07058-G0Nac,L07058-G0N,S11,acknowledgement,2025-11-09,Supplier logged complaint
+L07058-G0Nre,L07058-G0N,S11,response,2025-11-11,Containment and lot trace initiated
+L07068-G0Nno,L07068-G0N,S11,notification,2025-11-11,Foreign matter above sample tolerance
+L07068-G0Nac,L07068-G0N,S11,acknowledgement,2025-11-12,Supplier logged complaint
+L07068-G0Nre,L07068-G0N,S11,response,2025-11-14,Containment and lot trace initiated
+L07110-G0Nno,L07110-G0N,S12,notification,2025-11-09,Foreign matter above sample tolerance
+L07110-G0Nac,L07110-G0N,S12,acknowledgement,2025-11-10,Supplier logged complaint
+L07110-G0Nre,L07110-G0N,S12,response,2025-11-12,Containment and lot trace initiated
+L07117-G0Nno,L07117-G0N,S12,notification,2025-11-11,Foreign matter above sample tolerance
+L07117-G0Nac,L07117-G0N,S12,acknowledgement,2025-11-12,Supplier logged complaint
+L07117-G0Nre,L07117-G0N,S12,response,2025-11-14,Containment and lot trace initiated
+L07124-G1Nno,L07124-G1N,S12,notification,2025-11-17,Foreign matter above sample tolerance
+L07124-G1Nac,L07124-G1N,S12,acknowledgement,2025-11-18,Supplier logged complaint
+L07124-G1Nre,L07124-G1N,S12,response,2025-11-20,Containment and lot trace initiated
+L07151-G0Nno,L07151-G0N,S11,notification,2025-11-18,Foreign matter above sample tolerance
+L07151-G0Nac,L07151-G0N,S11,acknowledgement,2025-11-19,Supplier logged complaint
+L07151-G0Nre,L07151-G0N,S11,response,2025-11-21,Containment and lot trace initiated
+L07180-G0Nno,L07180-G0N,S11,notification,2025-11-19,Foreign matter above sample tolerance
+L07180-G0Nac,L07180-G0N,S11,acknowledgement,2025-11-20,Supplier logged complaint
+L07180-G0Nre,L07180-G0N,S11,response,2025-11-22,Containment and lot trace initiated
+L07227-G0Nno,L07227-G0N,S22,notification,2025-11-30,Seal strength below sample specification
+L07227-G0Nac,L07227-G0N,S22,acknowledgement,2025-12-01,Supplier logged complaint
+L07227-G0Nre,L07227-G0N,S22,response,2025-12-03,Containment and lot trace initiated
+L07229-G0Nno,L07229-G0N,S22,notification,2025-11-30,Seal strength below sample specification
+L07229-G0Nac,L07229-G0N,S22,acknowledgement,2025-12-01,Supplier logged complaint
+L07229-G0Nre,L07229-G0N,S22,response,2025-12-03,Containment and lot trace initiated
+L07233-G1Nno,L07233-G1N,S22,notification,2025-12-05,Seal strength below sample specification
+L07233-G1Nac,L07233-G1N,S22,acknowledgement,2025-12-06,Supplier logged complaint
+L07233-G1Nre,L07233-G1N,S22,response,2025-12-08,Containment and lot trace initiated
+L07238-G1Nno,L07238-G1N,S22,notification,2025-12-06,Seal strength below sample specification
+L07238-G1Nac,L07238-G1N,S22,acknowledgement,2025-12-07,Supplier logged complaint
+L07238-G1Nre,L07238-G1N,S22,response,2025-12-09,Containment and lot trace initiated
+L07246-G1Nno,L07246-G1N,S11,notification,2025-11-24,Foreign matter above sample tolerance
+L07246-G1Nac,L07246-G1N,S11,acknowledgement,2025-11-25,Supplier logged complaint
+L07246-G1Nre,L07246-G1N,S11,response,2025-11-27,Containment and lot trace initiated
+L07248-G1Nno,L07248-G1N,S11,notification,2025-11-24,Foreign matter above sample tolerance
+L07248-G1Nac,L07248-G1N,S11,acknowledgement,2025-11-25,Supplier logged complaint
+L07248-G1Nre,L07248-G1N,S11,response,2025-11-27,Containment and lot trace initiated
+L07252-G0Nno,L07252-G0N,S11,notification,2025-11-21,Foreign matter above sample tolerance
+L07252-G0Nac,L07252-G0N,S11,acknowledgement,2025-11-22,Supplier logged complaint
+L07252-G0Nre,L07252-G0N,S11,response,2025-11-24,Containment and lot trace initiated
+L07255-G0Nno,L07255-G0N,S11,notification,2025-11-24,Foreign matter above sample tolerance
+L07255-G0Nac,L07255-G0N,S11,acknowledgement,2025-11-25,Supplier logged complaint
+L07255-G0Nre,L07255-G0N,S11,response,2025-11-27,Containment and lot trace initiated
+L07273-G0Nno,L07273-G0N,S11,notification,2025-11-27,Foreign matter above sample tolerance
+L07273-G0Nac,L07273-G0N,S11,acknowledgement,2025-11-28,Supplier logged complaint
+L07273-G0Nre,L07273-G0N,S11,response,2025-11-30,Containment and lot trace initiated
+L07274-G1Nno,L07274-G1N,S11,notification,2025-11-30,Foreign matter above sample tolerance
+L07274-G1Nac,L07274-G1N,S11,acknowledgement,2025-12-01,Supplier logged complaint
+L07274-G1Nre,L07274-G1N,S11,response,2025-12-03,Containment and lot trace initiated
+L07319-G0Nno,L07319-G0N,S21,notification,2025-12-16,Seal strength below sample specification
+L07319-G0Nac,L07319-G0N,S21,acknowledgement,2025-12-17,Supplier logged complaint
+L07319-G0Nre,L07319-G0N,S21,response,2025-12-19,Containment and lot trace initiated
+L07357-G0Nno,L07357-G0N,S11,notification,2025-12-06,Foreign matter above sample tolerance
+L07357-G0Nac,L07357-G0N,S11,acknowledgement,2025-12-07,Supplier logged complaint
+L07357-G0Nre,L07357-G0N,S11,response,2025-12-09,Containment and lot trace initiated
+L07430-G0Nno,L07430-G0N,S12,notification,2025-12-16,Foreign matter above sample tolerance
+L07430-G0Nac,L07430-G0N,S12,acknowledgement,2025-12-17,Supplier logged complaint
+L07430-G0Nre,L07430-G0N,S12,response,2025-12-19,Containment and lot trace initiated
+L07475-G0Nno,L07475-G0N,S13,notification,2025-12-17,Foreign matter above sample tolerance
+L07475-G0Nac,L07475-G0N,S13,acknowledgement,2025-12-18,Supplier logged complaint
+L07475-G0Nre,L07475-G0N,S13,response,2025-12-20,Containment and lot trace initiated
+L07477-G0Nno,L07477-G0N,S13,notification,2025-12-18,Foreign matter above sample tolerance
+L07477-G0Nac,L07477-G0N,S13,acknowledgement,2025-12-19,Supplier logged complaint
+L07477-G0Nre,L07477-G0N,S13,response,2025-12-21,Containment and lot trace initiated
+L07511-G1Nno,L07511-G1N,S11,notification,2025-12-25,Foreign matter above sample tolerance
+L07511-G1Nac,L07511-G1N,S11,acknowledgement,2025-12-26,Supplier logged complaint
+L07511-G1Nre,L07511-G1N,S11,response,2025-12-28,Containment and lot trace initiated
+L07562-G0Nno,L07562-G0N,S21,notification,2026-01-02,Seal strength below sample specification
+L07562-G0Nac,L07562-G0N,S21,acknowledgement,2026-01-03,Supplier logged complaint
+L07562-G0Nre,L07562-G0N,S21,response,2026-01-05,Containment and lot trace initiated
+L07627-G0Nno,L07627-G0N,S11,notification,2026-01-06,Foreign matter above sample tolerance
+L07627-G0Nac,L07627-G0N,S11,acknowledgement,2026-01-07,Supplier logged complaint
+L07627-G0Nre,L07627-G0N,S11,response,2026-01-09,Containment and lot trace initiated
+L07632-G0Nno,L07632-G0N,S12,notification,2026-01-01,Foreign matter above sample tolerance
+L07632-G0Nac,L07632-G0N,S12,acknowledgement,2026-01-02,Supplier logged complaint
+L07632-G0Nre,L07632-G0N,S12,response,2026-01-04,Containment and lot trace initiated
+L07652-G0Nno,L07652-G0N,S12,notification,2026-01-05,Foreign matter above sample tolerance
+L07652-G0Nac,L07652-G0N,S12,acknowledgement,2026-01-06,Supplier logged complaint
+L07652-G0Nre,L07652-G0N,S12,response,2026-01-08,Containment and lot trace initiated
+L07663-G0Nno,L07663-G0N,S21,notification,2026-01-09,Seal strength below sample specification
+L07663-G0Nac,L07663-G0N,S21,acknowledgement,2026-01-10,Supplier logged complaint
+L07663-G0Nre,L07663-G0N,S21,response,2026-01-12,Containment and lot trace initiated
+L07675-G1Nno,L07675-G1N,S21,notification,2026-01-14,Seal strength below sample specification
+L07675-G1Nac,L07675-G1N,S21,acknowledgement,2026-01-15,Supplier logged complaint
+L07675-G1Nre,L07675-G1N,S21,response,2026-01-17,Containment and lot trace initiated
+L07676-G0Nno,L07676-G0N,S21,notification,2026-01-11,Seal strength below sample specification
+L07676-G0Nac,L07676-G0N,S21,acknowledgement,2026-01-12,Supplier logged complaint
+L07676-G0Nre,L07676-G0N,S21,response,2026-01-14,Containment and lot trace initiated
+L07686-G0Nno,L07686-G0N,S21,notification,2026-01-21,Seal strength below sample specification
+L07686-G0Nac,L07686-G0N,S21,acknowledgement,2026-01-22,Supplier logged complaint
+L07686-G0Nre,L07686-G0N,S21,response,2026-01-24,Containment and lot trace initiated
+L07688-G0Nno,L07688-G0N,S21,notification,2026-01-12,Seal strength below sample specification
+L07688-G0Nac,L07688-G0N,S21,acknowledgement,2026-01-13,Supplier logged complaint
+L07688-G0Nre,L07688-G0N,S21,response,2026-01-15,Containment and lot trace initiated
+L07693-G0Nno,L07693-G0N,S21,notification,2026-01-15,Seal strength below sample specification
+L07693-G0Nac,L07693-G0N,S21,acknowledgement,2026-01-16,Supplier logged complaint
+L07693-G0Nre,L07693-G0N,S21,response,2026-01-18,Containment and lot trace initiated
+L07713-G0Nno,L07713-G0N,S12,notification,2026-01-21,Foreign matter above sample tolerance
+L07713-G0Nac,L07713-G0N,S12,acknowledgement,2026-01-22,Supplier logged complaint
+L07713-G0Nre,L07713-G0N,S12,response,2026-01-24,Containment and lot trace initiated
+L07724-G0Nno,L07724-G0N,S12,notification,2026-01-21,Foreign matter above sample tolerance
+L07724-G0Nac,L07724-G0N,S12,acknowledgement,2026-01-22,Supplier logged complaint
+L07724-G0Nre,L07724-G0N,S12,response,2026-01-24,Containment and lot trace initiated
+L07736-G1Nno,L07736-G1N,S11,notification,2026-01-23,Foreign matter above sample tolerance
+L07736-G1Nac,L07736-G1N,S11,acknowledgement,2026-01-24,Supplier logged complaint
+L07736-G1Nre,L07736-G1N,S11,response,2026-01-26,Containment and lot trace initiated
+L07758-G0Nno,L07758-G0N,S11,notification,2026-01-24,Foreign matter above sample tolerance
+L07758-G0Nac,L07758-G0N,S11,acknowledgement,2026-01-25,Supplier logged complaint
+L07758-G0Nre,L07758-G0N,S11,response,2026-01-27,Containment and lot trace initiated
+L07782-G0Nno,L07782-G0N,S11,notification,2026-02-05,Foreign matter above sample tolerance
+L07782-G0Nac,L07782-G0N,S11,acknowledgement,2026-02-06,Supplier logged complaint
+L07782-G0Nre,L07782-G0N,S11,response,2026-02-08,Containment and lot trace initiated
+L07819-G1Nno,L07819-G1N,S21,notification,2026-02-10,Seal strength below sample specification
+L07819-G1Nac,L07819-G1N,S21,acknowledgement,2026-02-11,Supplier logged complaint
+L07819-G1Nre,L07819-G1N,S21,response,2026-02-13,Containment and lot trace initiated
+L07827-G0Nno,L07827-G0N,S11,notification,2026-01-28,Foreign matter above sample tolerance
+L07827-G0Nac,L07827-G0N,S11,acknowledgement,2026-01-29,Supplier logged complaint
+L07827-G0Nre,L07827-G0N,S11,response,2026-01-31,Containment and lot trace initiated
+L07847-G0Nno,L07847-G0N,S11,notification,2026-01-31,Foreign matter above sample tolerance
+L07847-G0Nac,L07847-G0N,S11,acknowledgement,2026-02-01,Supplier logged complaint
+L07847-G0Nre,L07847-G0N,S11,response,2026-02-03,Containment and lot trace initiated
+L07879-G1Nno,L07879-G1N,S11,notification,2026-02-08,Foreign matter above sample tolerance
+L07879-G1Nac,L07879-G1N,S11,acknowledgement,2026-02-09,Supplier logged complaint
+L07879-G1Nre,L07879-G1N,S11,response,2026-02-11,Containment and lot trace initiated
+L07899-G0Nno,L07899-G0N,S21,notification,2026-02-09,Seal strength below sample specification
+L07899-G0Nac,L07899-G0N,S21,acknowledgement,2026-02-10,Supplier logged complaint
+L07899-G0Nre,L07899-G0N,S21,response,2026-02-12,Containment and lot trace initiated
+L07938-G0Nno,L07938-G0N,S11,notification,2026-02-10,Foreign matter above sample tolerance
+L07938-G0Nac,L07938-G0N,S11,acknowledgement,2026-02-11,Supplier logged complaint
+L07938-G0Nre,L07938-G0N,S11,response,2026-02-13,Containment and lot trace initiated
+L07957-G1Nno,L07957-G1N,S12,notification,2026-02-14,Foreign matter above sample tolerance
+L07957-G1Nac,L07957-G1N,S12,acknowledgement,2026-02-15,Supplier logged complaint
+L07957-G1Nre,L07957-G1N,S12,response,2026-02-17,Containment and lot trace initiated
+L07987-G0Nno,L07987-G0N,S21,notification,2026-02-22,Seal strength below sample specification
+L07987-G0Nac,L07987-G0N,S21,acknowledgement,2026-02-23,Supplier logged complaint
+L07987-G0Nre,L07987-G0N,S21,response,2026-02-25,Containment and lot trace initiated
+L08001-G0Nno,L08001-G0N,S21,notification,2026-02-26,Seal strength below sample specification
+L08001-G0Nac,L08001-G0N,S21,acknowledgement,2026-02-27,Supplier logged complaint
+L08001-G0Nre,L08001-G0N,S21,response,2026-03-01,Containment and lot trace initiated
+L08020-G0Nno,L08020-G0N,S21,notification,2026-02-28,Seal strength below sample specification
+L08020-G0Nac,L08020-G0N,S21,acknowledgement,2026-03-01,Supplier logged complaint
+L08020-G0Nre,L08020-G0N,S21,response,2026-03-03,Containment and lot trace initiated
+L08021-G0Nno,L08021-G0N,S21,notification,2026-03-01,Seal strength below sample specification
+L08021-G0Nac,L08021-G0N,S21,acknowledgement,2026-03-02,Supplier logged complaint
+L08021-G0Nre,L08021-G0N,S21,response,2026-03-04,Containment and lot trace initiated
+L08024-G0Nno,L08024-G0N,S11,notification,2026-02-24,Foreign matter above sample tolerance
+L08024-G0Nac,L08024-G0N,S11,acknowledgement,2026-02-25,Supplier logged complaint
+L08024-G0Nre,L08024-G0N,S11,response,2026-02-27,Containment and lot trace initiated
+L08032-G0Nno,L08032-G0N,S11,notification,2026-02-26,Foreign matter above sample tolerance
+L08032-G0Nac,L08032-G0N,S11,acknowledgement,2026-02-27,Supplier logged complaint
+L08032-G0Nre,L08032-G0N,S11,response,2026-03-01,Containment and lot trace initiated
+L08044-G0Nno,L08044-G0N,S11,notification,2026-02-24,Foreign matter above sample tolerance
+L08044-G0Nac,L08044-G0N,S11,acknowledgement,2026-02-25,Supplier logged complaint
+L08044-G0Nre,L08044-G0N,S11,response,2026-02-27,Containment and lot trace initiated
+L08048-G1Nno,L08048-G1N,S11,notification,2026-02-24,Foreign matter above sample tolerance
+L08048-G1Nac,L08048-G1N,S11,acknowledgement,2026-02-25,Supplier logged complaint
+L08048-G1Nre,L08048-G1N,S11,response,2026-02-27,Containment and lot trace initiated
+L08067-G0Nno,L08067-G0N,S12,notification,2026-02-21,Foreign matter above sample tolerance
+L08067-G0Nac,L08067-G0N,S12,acknowledgement,2026-02-22,Supplier logged complaint
+L08067-G0Nre,L08067-G0N,S12,response,2026-02-24,Containment and lot trace initiated
+L08078-G0Nno,L08078-G0N,S12,notification,2026-02-24,Foreign matter above sample tolerance
+L08078-G0Nac,L08078-G0N,S12,acknowledgement,2026-02-25,Supplier logged complaint
+L08078-G0Nre,L08078-G0N,S12,response,2026-02-27,Containment and lot trace initiated
+L08088-G0Nno,L08088-G0N,S11,notification,2026-02-25,Foreign matter above sample tolerance
+L08088-G0Nac,L08088-G0N,S11,acknowledgement,2026-02-26,Supplier logged complaint
+L08088-G0Nre,L08088-G0N,S11,response,2026-02-28,Containment and lot trace initiated
+L08100-G0Nno,L08100-G0N,S11,notification,2026-03-02,Foreign matter above sample tolerance
+L08100-G0Nac,L08100-G0N,S11,acknowledgement,2026-03-03,Supplier logged complaint
+L08100-G0Nre,L08100-G0N,S11,response,2026-03-05,Containment and lot trace initiated
+L08114-G0Nno,L08114-G0N,S11,notification,2026-03-05,Foreign matter above sample tolerance
+L08114-G0Nac,L08114-G0N,S11,acknowledgement,2026-03-06,Supplier logged complaint
+L08114-G0Nre,L08114-G0N,S11,response,2026-03-08,Containment and lot trace initiated
+L08121-G0Nno,L08121-G0N,S22,notification,2026-03-10,Seal strength below sample specification
+L08121-G0Nac,L08121-G0N,S22,acknowledgement,2026-03-11,Supplier logged complaint
+L08121-G0Nre,L08121-G0N,S22,response,2026-03-13,Containment and lot trace initiated
+L08125-G0Nno,L08125-G0N,S22,notification,2026-03-10,Seal strength below sample specification
+L08125-G0Nac,L08125-G0N,S22,acknowledgement,2026-03-11,Supplier logged complaint
+L08125-G0Nre,L08125-G0N,S22,response,2026-03-13,Containment and lot trace initiated
+L08130-G0Nno,L08130-G0N,S22,notification,2026-03-11,Seal strength below sample specification
+L08130-G0Nac,L08130-G0N,S22,acknowledgement,2026-03-12,Supplier logged complaint
+L08130-G0Nre,L08130-G0N,S22,response,2026-03-14,Containment and lot trace initiated
+L08150-G0Nno,L08150-G0N,S22,notification,2026-03-13,Seal strength below sample specification
+L08150-G0Nac,L08150-G0N,S22,acknowledgement,2026-03-14,Supplier logged complaint
+L08150-G0Nre,L08150-G0N,S22,response,2026-03-16,Containment and lot trace initiated
+L08176-G1Nno,L08176-G1N,S11,notification,2026-03-13,Foreign matter above sample tolerance
+L08176-G1Nac,L08176-G1N,S11,acknowledgement,2026-03-14,Supplier logged complaint
+L08176-G1Nre,L08176-G1N,S11,response,2026-03-16,Containment and lot trace initiated
+L08195-G0Nno,L08195-G0N,S11,notification,2026-03-10,Foreign matter above sample tolerance
+L08195-G0Nac,L08195-G0N,S11,acknowledgement,2026-03-11,Supplier logged complaint
+L08195-G0Nre,L08195-G0N,S11,response,2026-03-13,Containment and lot trace initiated
+L08254-G0Nno,L08254-G0N,S21,notification,2026-03-23,Seal strength below sample specification
+L08254-G0Nac,L08254-G0N,S21,acknowledgement,2026-03-24,Supplier logged complaint
+L08254-G0Nre,L08254-G0N,S21,response,2026-03-26,Containment and lot trace initiated
+L08259-G0Nno,L08259-G0N,S21,notification,2026-03-26,Seal strength below sample specification
+L08259-G0Nac,L08259-G0N,S21,acknowledgement,2026-03-27,Supplier logged complaint
+L08259-G0Nre,L08259-G0N,S21,response,2026-03-29,Containment and lot trace initiated
+L08296-G0Nno,L08296-G0N,S12,notification,2026-03-28,Foreign matter above sample tolerance
+L08296-G0Nac,L08296-G0N,S12,acknowledgement,2026-03-29,Supplier logged complaint
+L08296-G0Nre,L08296-G0N,S12,response,2026-03-31,Containment and lot trace initiated
+L08318-G0Nno,L08318-G0N,S13,notification,2026-03-23,Foreign matter above sample tolerance
+L08318-G0Nac,L08318-G0N,S13,acknowledgement,2026-03-24,Supplier logged complaint
+L08318-G0Nre,L08318-G0N,S13,response,2026-03-26,Containment and lot trace initiated
+L08322-G0Nno,L08322-G0N,S13,notification,2026-03-23,Foreign matter above sample tolerance
+L08322-G0Nac,L08322-G0N,S13,acknowledgement,2026-03-24,Supplier logged complaint
+L08322-G0Nre,L08322-G0N,S13,response,2026-03-26,Containment and lot trace initiated
+L08331-G0Nno,L08331-G0N,S13,notification,2026-03-25,Foreign matter above sample tolerance
+L08331-G0Nac,L08331-G0N,S13,acknowledgement,2026-03-26,Supplier logged complaint
+L08331-G0Nre,L08331-G0N,S13,response,2026-03-28,Containment and lot trace initiated
+L08373-G0Nno,L08373-G0N,S21,notification,2026-04-10,Seal strength below sample specification
+L08373-G0Nac,L08373-G0N,S21,acknowledgement,2026-04-11,Supplier logged complaint
+L08373-G0Nre,L08373-G0N,S21,response,2026-04-13,Containment and lot trace initiated
+L08406-G0Nno,L08406-G0N,S11,notification,2026-04-03,Foreign matter above sample tolerance
+L08406-G0Nac,L08406-G0N,S11,acknowledgement,2026-04-04,Supplier logged complaint
+L08406-G0Nre,L08406-G0N,S11,response,2026-04-06,Containment and lot trace initiated
+L08409-G0Nno,L08409-G0N,S11,notification,2026-04-04,Foreign matter above sample tolerance
+L08409-G0Nac,L08409-G0N,S11,acknowledgement,2026-04-05,Supplier logged complaint
+L08409-G0Nre,L08409-G0N,S11,response,2026-04-07,Containment and lot trace initiated
+L08418-G1Nno,L08418-G1N,S11,notification,2026-04-03,Foreign matter above sample tolerance
+L08418-G1Nac,L08418-G1N,S11,acknowledgement,2026-04-04,Supplier logged complaint
+L08418-G1Nre,L08418-G1N,S11,response,2026-04-06,Containment and lot trace initiated
+L08445-G0Nno,L08445-G0N,S11,notification,2026-04-13,Foreign matter above sample tolerance
+L08445-G0Nac,L08445-G0N,S11,acknowledgement,2026-04-14,Supplier logged complaint
+L08445-G0Nre,L08445-G0N,S11,response,2026-04-16,Containment and lot trace initiated
+L08461-G0Nno,L08461-G0N,S11,notification,2026-04-10,Foreign matter above sample tolerance
+L08461-G0Nac,L08461-G0N,S11,acknowledgement,2026-04-11,Supplier logged complaint
+L08461-G0Nre,L08461-G0N,S11,response,2026-04-13,Containment and lot trace initiated
+L08480-G0Nno,L08480-G0N,S22,notification,2026-04-13,Seal strength below sample specification
+L08480-G0Nac,L08480-G0N,S22,acknowledgement,2026-04-14,Supplier logged complaint
+L08480-G0Nre,L08480-G0N,S22,response,2026-04-16,Containment and lot trace initiated
+L08484-G0Nno,L08484-G0N,S22,notification,2026-04-15,Seal strength below sample specification
+L08484-G0Nac,L08484-G0N,S22,acknowledgement,2026-04-16,Supplier logged complaint
+L08484-G0Nre,L08484-G0N,S22,response,2026-04-18,Containment and lot trace initiated
+L08491-G0Nno,L08491-G0N,S22,notification,2026-04-15,Seal strength below sample specification
+L08491-G0Nac,L08491-G0N,S22,acknowledgement,2026-04-16,Supplier logged complaint
+L08491-G0Nre,L08491-G0N,S22,response,2026-04-18,Containment and lot trace initiated
+L08514-G0Nno,L08514-G0N,S11,notification,2026-04-18,Foreign matter above sample tolerance
+L08514-G0Nac,L08514-G0N,S11,acknowledgement,2026-04-19,Supplier logged complaint
+L08514-G0Nre,L08514-G0N,S11,response,2026-04-21,Containment and lot trace initiated
+L08548-G0Nno,L08548-G0N,S12,notification,2026-04-23,Foreign matter above sample tolerance
+L08548-G0Nac,L08548-G0N,S12,acknowledgement,2026-04-24,Supplier logged complaint
+L08548-G0Nre,L08548-G0N,S12,response,2026-04-26,Containment and lot trace initiated
+L08559-G1Nno,L08559-G1N,S12,notification,2026-05-01,Foreign matter above sample tolerance
+L08559-G1Nac,L08559-G1N,S12,acknowledgement,2026-05-02,Supplier logged complaint
+L08559-G1Nre,L08559-G1N,S12,response,2026-05-04,Containment and lot trace initiated
+L08563-G0Nno,L08563-G0N,S12,notification,2026-04-26,Foreign matter above sample tolerance
+L08563-G0Nac,L08563-G0N,S12,acknowledgement,2026-04-27,Supplier logged complaint
+L08563-G0Nre,L08563-G0N,S12,response,2026-04-29,Containment and lot trace initiated
+L08567-G0Nno,L08567-G0N,S12,notification,2026-04-27,Foreign matter above sample tolerance
+L08567-G0Nac,L08567-G0N,S12,acknowledgement,2026-04-28,Supplier logged complaint
+L08567-G0Nre,L08567-G0N,S12,response,2026-04-30,Containment and lot trace initiated
+L08588-G0Nno,L08588-G0N,S21,notification,2026-05-09,Seal strength below sample specification
+L08588-G0Nac,L08588-G0N,S21,acknowledgement,2026-05-10,Supplier logged complaint
+L08588-G0Nre,L08588-G0N,S21,response,2026-05-12,Containment and lot trace initiated
+L08589-G0Nno,L08589-G0N,S21,notification,2026-05-10,Seal strength below sample specification
+L08589-G0Nac,L08589-G0N,S21,acknowledgement,2026-05-11,Supplier logged complaint
+L08589-G0Nre,L08589-G0N,S21,response,2026-05-13,Containment and lot trace initiated
+L08591-G1Nno,L08591-G1N,S21,notification,2026-05-15,Seal strength below sample specification
+L08591-G1Nac,L08591-G1N,S21,acknowledgement,2026-05-16,Supplier logged complaint
+L08591-G1Nre,L08591-G1N,S21,response,2026-05-18,Containment and lot trace initiated
+L08601-G0Nno,L08601-G0N,S21,notification,2026-05-14,Seal strength below sample specification
+L08601-G0Nac,L08601-G0N,S21,acknowledgement,2026-05-15,Supplier logged complaint
+L08601-G0Nre,L08601-G0N,S21,response,2026-05-17,Containment and lot trace initiated
+L08608-G1Nno,L08608-G1N,S11,notification,2026-05-05,Foreign matter above sample tolerance
+L08608-G1Nac,L08608-G1N,S11,acknowledgement,2026-05-06,Supplier logged complaint
+L08608-G1Nre,L08608-G1N,S11,response,2026-05-08,Containment and lot trace initiated
+L08611-G0Nno,L08611-G0N,S11,notification,2026-05-02,Foreign matter above sample tolerance
+L08611-G0Nac,L08611-G0N,S11,acknowledgement,2026-05-03,Supplier logged complaint
+L08611-G0Nre,L08611-G0N,S11,response,2026-05-05,Containment and lot trace initiated
+L08623-G1Nno,L08623-G1N,S11,notification,2026-05-06,Foreign matter above sample tolerance
+L08623-G1Nac,L08623-G1N,S11,acknowledgement,2026-05-07,Supplier logged complaint
+L08623-G1Nre,L08623-G1N,S11,response,2026-05-09,Containment and lot trace initiated
+L08650-G0Nno,L08650-G0N,S11,notification,2026-05-07,Foreign matter above sample tolerance
+L08650-G0Nac,L08650-G0N,S11,acknowledgement,2026-05-08,Supplier logged complaint
+L08650-G0Nre,L08650-G0N,S11,response,2026-05-10,Containment and lot trace initiated
+L08655-G0Nno,L08655-G0N,S11,notification,2026-05-07,Foreign matter above sample tolerance
+L08655-G0Nac,L08655-G0N,S11,acknowledgement,2026-05-08,Supplier logged complaint
+L08655-G0Nre,L08655-G0N,S11,response,2026-05-10,Containment and lot trace initiated
+L08661-G0Nno,L08661-G0N,S11,notification,2026-05-10,Foreign matter above sample tolerance
+L08661-G0Nac,L08661-G0N,S11,acknowledgement,2026-05-11,Supplier logged complaint
+L08661-G0Nre,L08661-G0N,S11,response,2026-05-13,Containment and lot trace initiated
+L08689-G0Nno,L08689-G0N,S12,notification,2026-05-16,Foreign matter above sample tolerance
+L08689-G0Nac,L08689-G0N,S12,acknowledgement,2026-05-17,Supplier logged complaint
+L08689-G0Nre,L08689-G0N,S12,response,2026-05-19,Containment and lot trace initiated
+L08690-G0Nno,L08690-G0N,S12,notification,2026-05-16,Foreign matter above sample tolerance
+L08690-G0Nac,L08690-G0N,S12,acknowledgement,2026-05-17,Supplier logged complaint
+L08690-G0Nre,L08690-G0N,S12,response,2026-05-19,Containment and lot trace initiated
+L08700-G0Nno,L08700-G0N,S21,notification,2026-05-18,Seal strength below sample specification
+L08700-G0Nac,L08700-G0N,S21,acknowledgement,2026-05-19,Supplier logged complaint
+L08700-G0Nre,L08700-G0N,S21,response,2026-05-21,Containment and lot trace initiated
+L08713-G0Nno,L08713-G0N,S21,notification,2026-05-20,Seal strength below sample specification
+L08713-G0Nac,L08713-G0N,S21,acknowledgement,2026-05-21,Supplier logged complaint
+L08713-G0Nre,L08713-G0N,S21,response,2026-05-23,Containment and lot trace initiated
+L08719-G0Nno,L08719-G0N,S21,notification,2026-05-21,Seal strength below sample specification
+L08719-G0Nac,L08719-G0N,S21,acknowledgement,2026-05-22,Supplier logged complaint
+L08719-G0Nre,L08719-G0N,S21,response,2026-05-24,Containment and lot trace initiated
+L08735-G1Nno,L08735-G1N,S21,notification,2026-05-26,Seal strength below sample specification
+L08735-G1Nac,L08735-G1N,S21,acknowledgement,2026-05-27,Supplier logged complaint
+L08735-G1Nre,L08735-G1N,S21,response,2026-05-29,Containment and lot trace initiated
+L08763-G0Nno,L08763-G0N,S12,notification,2026-05-29,Foreign matter above sample tolerance
+L08763-G0Nac,L08763-G0N,S12,acknowledgement,2026-05-30,Supplier logged complaint
+L08763-G0Nre,L08763-G0N,S12,response,2026-06-01,Containment and lot trace initiated
+L08765-G0Nno,L08765-G0N,S12,notification,2026-05-21,Foreign matter above sample tolerance
+L08765-G0Nac,L08765-G0N,S12,acknowledgement,2026-05-22,Supplier logged complaint
+L08765-G0Nre,L08765-G0N,S12,response,2026-05-24,Containment and lot trace initiated
+L08777-G0Nno,L08777-G0N,S13,notification,2026-05-29,Foreign matter above sample tolerance
+L08777-G0Nac,L08777-G0N,S13,acknowledgement,2026-05-30,Supplier logged complaint
+L08777-G0Nre,L08777-G0N,S13,response,2026-06-01,Containment and lot trace initiated
+L08779-G0Nno,L08779-G0N,S13,notification,2026-05-22,Foreign matter above sample tolerance
+L08779-G0Nac,L08779-G0N,S13,acknowledgement,2026-05-23,Supplier logged complaint
+L08779-G0Nre,L08779-G0N,S13,response,2026-05-25,Containment and lot trace initiated
+L08780-G0Nno,L08780-G0N,S13,notification,2026-05-20,Foreign matter above sample tolerance
+L08780-G0Nac,L08780-G0N,S13,acknowledgement,2026-05-21,Supplier logged complaint
+L08780-G0Nre,L08780-G0N,S13,response,2026-05-23,Containment and lot trace initiated
+L08782-G0Nno,L08782-G0N,S13,notification,2026-05-23,Foreign matter above sample tolerance
+L08782-G0Nac,L08782-G0N,S13,acknowledgement,2026-05-24,Supplier logged complaint
+L08782-G0Nre,L08782-G0N,S13,response,2026-05-26,Containment and lot trace initiated
+L08793-G0Nno,L08793-G0N,S13,notification,2026-05-25,Foreign matter above sample tolerance
+L08793-G0Nac,L08793-G0N,S13,acknowledgement,2026-05-26,Supplier logged complaint
+L08793-G0Nre,L08793-G0N,S13,response,2026-05-28,Containment and lot trace initiated
+L08827-G0Nno,L08827-G0N,S21,notification,2026-06-05,Seal strength below sample specification
+L08827-G0Nac,L08827-G0N,S21,acknowledgement,2026-06-06,Supplier logged complaint
+L08827-G0Nre,L08827-G0N,S21,response,2026-06-08,Containment and lot trace initiated
+L08850-G0Nno,L08850-G0N,S12,notification,2026-05-28,Foreign matter above sample tolerance
+L08850-G0Nac,L08850-G0N,S12,acknowledgement,2026-05-29,Supplier logged complaint
+L08850-G0Nre,L08850-G0N,S12,response,2026-05-31,Containment and lot trace initiated
+L08855-G0Nno,L08855-G0N,S12,notification,2026-05-27,Foreign matter above sample tolerance
+L08855-G0Nac,L08855-G0N,S12,acknowledgement,2026-05-28,Supplier logged complaint
+L08855-G0Nre,L08855-G0N,S12,response,2026-05-30,Containment and lot trace initiated
+L08861-G0Nno,L08861-G0N,S12,notification,2026-06-02,Foreign matter above sample tolerance
+L08861-G0Nac,L08861-G0N,S12,acknowledgement,2026-06-03,Supplier logged complaint
+L08861-G0Nre,L08861-G0N,S12,response,2026-06-05,Containment and lot trace initiated
+L08864-G0Nno,L08864-G0N,S12,notification,2026-05-31,Foreign matter above sample tolerance
+L08864-G0Nac,L08864-G0N,S12,acknowledgement,2026-06-01,Supplier logged complaint
+L08864-G0Nre,L08864-G0N,S12,response,2026-06-03,Containment and lot trace initiated
+L08865-G1Nno,L08865-G1N,S11,notification,2026-05-31,Foreign matter above sample tolerance
+L08865-G1Nac,L08865-G1N,S11,acknowledgement,2026-06-01,Supplier logged complaint
+L08865-G1Nre,L08865-G1N,S11,response,2026-06-03,Containment and lot trace initiated
+L08873-G0Nno,L08873-G0N,S11,notification,2026-05-28,Foreign matter above sample tolerance
+L08873-G0Nac,L08873-G0N,S11,acknowledgement,2026-05-29,Supplier logged complaint
+L08873-G0Nre,L08873-G0N,S11,response,2026-05-31,Containment and lot trace initiated
+L08896-G0Nno,L08896-G0N,S11,notification,2026-06-02,Foreign matter above sample tolerance
+L08896-G0Nac,L08896-G0N,S11,acknowledgement,2026-06-03,Supplier logged complaint
+L08896-G0Nre,L08896-G0N,S11,response,2026-06-05,Containment and lot trace initiated
+L08901-G0Nno,L08901-G0N,S11,notification,2026-06-02,Foreign matter above sample tolerance
+L08901-G0Nac,L08901-G0N,S11,acknowledgement,2026-06-03,Supplier logged complaint
+L08901-G0Nre,L08901-G0N,S11,response,2026-06-05,Containment and lot trace initiated
+L08932-G0Nno,L08932-G0N,S21,notification,2026-06-13,Seal strength below sample specification
+L08932-G0Nac,L08932-G0N,S21,acknowledgement,2026-06-14,Supplier logged complaint
+L08932-G0Nre,L08932-G0N,S21,response,2026-06-16,Containment and lot trace initiated
+L08953-G0Nno,L08953-G0N,S21,notification,2026-06-14,Seal strength below sample specification
+L08953-G0Nac,L08953-G0N,S21,acknowledgement,2026-06-15,Supplier logged complaint
+L08953-G0Nre,L08953-G0N,S21,response,2026-06-17,Containment and lot trace initiated
+L08967-G0Nno,L08967-G0N,S11,notification,2026-06-13,Foreign matter above sample tolerance
+L08967-G0Nac,L08967-G0N,S11,acknowledgement,2026-06-14,Supplier logged complaint
+L08967-G0Nre,L08967-G0N,S11,response,2026-06-16,Containment and lot trace initiated
+L08986-G0Nno,L08986-G0N,S11,notification,2026-06-17,Foreign matter above sample tolerance
+L08986-G0Nac,L08986-G0N,S11,acknowledgement,2026-06-18,Supplier logged complaint
+L08986-G0Nre,L08986-G0N,S11,response,2026-06-20,Containment and lot trace initiated
+L08989-G0Nno,L08989-G0N,S11,notification,2026-06-18,Foreign matter above sample tolerance
+L08989-G0Nac,L08989-G0N,S11,acknowledgement,2026-06-19,Supplier logged complaint
+L08989-G0Nre,L08989-G0N,S11,response,2026-06-21,Containment and lot trace initiated
+L08999-G0Nno,L08999-G0N,S12,notification,2026-06-20,Foreign matter above sample tolerance
+L08999-G0Nac,L08999-G0N,S12,acknowledgement,2026-06-21,Supplier logged complaint
+L08999-G0Nre,L08999-G0N,S12,response,2026-06-23,Containment and lot trace initiated
+L09006-G1Nno,L09006-G1N,S12,notification,2026-06-21,Foreign matter above sample tolerance
+L09006-G1Nac,L09006-G1N,S12,acknowledgement,2026-06-22,Supplier logged complaint
+L09006-G1Nre,L09006-G1N,S12,response,2026-06-24,Containment and lot trace initiated
+L09014-G0Nno,L09014-G0N,S12,notification,2026-06-19,Foreign matter above sample tolerance
+L09014-G0Nac,L09014-G0N,S12,acknowledgement,2026-06-20,Supplier logged complaint
+L09014-G0Nre,L09014-G0N,S12,response,2026-06-22,Containment and lot trace initiated
+L09017-G0Nno,L09017-G0N,S12,notification,2026-06-20,Foreign matter above sample tolerance
+L09017-G0Nac,L09017-G0N,S12,acknowledgement,2026-06-21,Supplier logged complaint
+L09017-G0Nre,L09017-G0N,S12,response,2026-06-23,Containment and lot trace initiated
+L09029-G0Nno,L09029-G0N,S21,notification,2026-06-27,Seal strength below sample specification
+L09029-G0Nac,L09029-G0N,S21,acknowledgement,2026-06-28,Supplier logged complaint
+L09029-G0Nre,L09029-G0N,S21,response,2026-06-30,Containment and lot trace initiated
+L09054-G0Nno,L09054-G0N,S21,notification,2026-07-02,Seal strength below sample specification
+L09054-G0Nac,L09054-G0N,S21,acknowledgement,2026-07-03,Supplier logged complaint
+L09054-G0Nre,L09054-G0N,S21,response,2026-07-05,Containment and lot trace initiated
+L09055-G0Nno,L09055-G0N,S21,notification,2026-07-02,Seal strength below sample specification
+L09055-G0Nac,L09055-G0N,S21,acknowledgement,2026-07-03,Supplier logged complaint
+L09055-G0Nre,L09055-G0N,S21,response,2026-07-05,Containment and lot trace initiated
+L09102-G0Nno,L09102-G0N,S11,notification,2026-06-28,Foreign matter above sample tolerance
+L09102-G0Nac,L09102-G0N,S11,acknowledgement,2026-06-29,Supplier logged complaint
+L09102-G0Nre,L09102-G0N,S11,response,2026-07-01,Containment and lot trace initiated
+L09110-G0Nno,L09110-G0N,S11,notification,2026-06-29,Foreign matter above sample tolerance
+L09110-G0Nac,L09110-G0N,S11,acknowledgement,2026-06-30,Supplier logged complaint
+L09110-G0Nre,L09110-G0N,S11,response,2026-07-02,Containment and lot trace initiated
+L09126-G0Nno,L09126-G0N,S11,notification,2026-07-01,Foreign matter above sample tolerance
+L09126-G0Nac,L09126-G0N,S11,acknowledgement,2026-07-02,Supplier logged complaint
+L09126-G0Nre,L09126-G0N,S11,response,2026-07-04,Containment and lot trace initiated
+L09136-G0Nno,L09136-G0N,S11,notification,2026-07-05,Foreign matter above sample tolerance
+L09136-G0Nac,L09136-G0N,S11,acknowledgement,2026-07-06,Supplier logged complaint
+L09136-G0Nre,L09136-G0N,S11,response,2026-07-08,Containment and lot trace initiated
+L09137-G0Nno,L09137-G0N,S11,notification,2026-07-05,Foreign matter above sample tolerance
+L09137-G0Nac,L09137-G0N,S11,acknowledgement,2026-07-06,Supplier logged complaint
+L09137-G0Nre,L09137-G0N,S11,response,2026-07-08,Containment and lot trace initiated
+L09139-G0Nno,L09139-G0N,S11,notification,2026-07-05,Foreign matter above sample tolerance
+L09139-G0Nac,L09139-G0N,S11,acknowledgement,2026-07-06,Supplier logged complaint
+L09139-G0Nre,L09139-G0N,S11,response,2026-07-08,Containment and lot trace initiated
+L09158-G0Nno,L09158-G0N,S21,notification,2026-07-17,Seal strength below sample specification
+L09158-G0Nac,L09158-G0N,S21,acknowledgement,2026-07-18,Supplier logged complaint
+L09158-G0Nre,L09158-G0N,S21,response,2026-07-20,Containment and lot trace initiated
+L09165-G0Nno,L09165-G0N,S21,notification,2026-07-11,Seal strength below sample specification
+L09165-G0Nac,L09165-G0N,S21,acknowledgement,2026-07-12,Supplier logged complaint
+L09165-G0Nre,L09165-G0N,S21,response,2026-07-14,Containment and lot trace initiated
+L09217-G0Nno,L09217-G0N,S12,notification,2026-07-12,Foreign matter above sample tolerance
+L09217-G0Nac,L09217-G0N,S12,acknowledgement,2026-07-13,Supplier logged complaint
+L09217-G0Nre,L09217-G0N,S12,response,2026-07-15,Containment and lot trace initiated
+L09250-G0Nno,L09250-G0N,S11,notification,2026-07-17,Foreign matter above sample tolerance
+L09250-G0Nac,L09250-G0N,S11,acknowledgement,2026-07-18,Supplier logged complaint
+L09250-G0Nre,L09250-G0N,S11,response,2026-07-20,Containment and lot trace initiated
+L09263-G1Nno,L09263-G1N,S21,notification,2026-07-28,Seal strength below sample specification
+L09263-G1Nac,L09263-G1N,S21,acknowledgement,2026-07-29,Supplier logged complaint
+L09263-G1Nre,L09263-G1N,S21,response,2026-07-31,Containment and lot trace initiated
+L09270-G0Nno,L09270-G0N,S21,notification,2026-07-24,Seal strength below sample specification
+L09270-G0Nac,L09270-G0N,S21,acknowledgement,2026-07-25,Supplier logged complaint
+L09270-G0Nre,L09270-G0N,S21,response,2026-07-27,Containment and lot trace initiated
+L09271-G0Nno,L09271-G0N,S21,notification,2026-07-26,Seal strength below sample specification
+L09271-G0Nac,L09271-G0N,S21,acknowledgement,2026-07-27,Supplier logged complaint
+L09271-G0Nre,L09271-G0N,S21,response,2026-07-29,Containment and lot trace initiated
+L09273-G1Nno,L09273-G1N,S21,notification,2026-07-30,Seal strength below sample specification
+L09273-G1Nac,L09273-G1N,S21,acknowledgement,2026-07-31,Supplier logged complaint
+L09273-G1Nre,L09273-G1N,S21,response,2026-08-02,Containment and lot trace initiated
+L09298-G1Nno,L09298-G1N,S12,notification,2026-07-20,Foreign matter above sample tolerance
+L09298-G1Nac,L09298-G1N,S12,acknowledgement,2026-07-21,Supplier logged complaint
+L09298-G1Nre,L09298-G1N,S12,response,2026-07-23,Containment and lot trace initiated
+L09315-G0Nno,L09315-G0N,S12,notification,2026-07-22,Foreign matter above sample tolerance
+L09315-G0Nac,L09315-G0N,S12,acknowledgement,2026-07-23,Supplier logged complaint
+L09315-G0Nre,L09315-G0N,S12,response,2026-07-25,Containment and lot trace initiated
+L09316-G1Nno,L09316-G1N,S12,notification,2026-07-25,Foreign matter above sample tolerance
+L09316-G1Nac,L09316-G1N,S12,acknowledgement,2026-07-26,Supplier logged complaint
+L09316-G1Nre,L09316-G1N,S12,response,2026-07-28,Containment and lot trace initiated
+L09337-G0Nno,L09337-G0N,S12,notification,2026-07-25,Foreign matter above sample tolerance
+L09337-G0Nac,L09337-G0N,S12,acknowledgement,2026-07-26,Supplier logged complaint
+L09337-G0Nre,L09337-G0N,S12,response,2026-07-28,Containment and lot trace initiated
+L09342-G0Nno,L09342-G0N,S12,notification,2026-07-26,Foreign matter above sample tolerance
+L09342-G0Nac,L09342-G0N,S12,acknowledgement,2026-07-27,Supplier logged complaint
+L09342-G0Nre,L09342-G0N,S12,response,2026-07-29,Containment and lot trace initiated
+L09359-G0Nno,L09359-G0N,S13,notification,2026-07-29,Foreign matter above sample tolerance
+L09359-G0Nac,L09359-G0N,S13,acknowledgement,2026-07-30,Supplier logged complaint
+L09359-G0Nre,L09359-G0N,S13,response,2026-08-01,Containment and lot trace initiated
+L09368-G0Nno,L09368-G0N,S13,notification,2026-07-29,Foreign matter above sample tolerance
+L09368-G0Nac,L09368-G0N,S13,acknowledgement,2026-07-30,Supplier logged complaint
+L09368-G0Nre,L09368-G0N,S13,response,2026-08-01,Containment and lot trace initiated
+L09394-G0Nno,L09394-G0N,S22,notification,2026-08-04,Seal strength below sample specification
+L09394-G0Nac,L09394-G0N,S22,acknowledgement,2026-08-05,Supplier logged complaint
+L09394-G0Nre,L09394-G0N,S22,response,2026-08-07,Containment and lot trace initiated
+L09413-G0Nno,L09413-G0N,S22,notification,2026-08-09,Seal strength below sample specification
+L09413-G0Nac,L09413-G0N,S22,acknowledgement,2026-08-10,Supplier logged complaint
+L09413-G0Nre,L09413-G0N,S22,response,2026-08-12,Containment and lot trace initiated
+L09413-G1Nno,L09413-G1N,S22,notification,2026-08-12,Seal strength below sample specification
+L09413-G1Nac,L09413-G1N,S22,acknowledgement,2026-08-13,Supplier logged complaint
+L09413-G1Nre,L09413-G1N,S22,response,2026-08-15,Containment and lot trace initiated
+L09425-G1Nno,L09425-G1N,S13,notification,2026-08-06,Foreign matter above sample tolerance
+L09425-G1Nac,L09425-G1N,S13,acknowledgement,2026-08-07,Supplier logged complaint
+L09425-G1Nre,L09425-G1N,S13,response,2026-08-09,Containment and lot trace initiated
+L09434-G1Nno,L09434-G1N,S13,notification,2026-08-07,Foreign matter above sample tolerance
+L09434-G1Nac,L09434-G1N,S13,acknowledgement,2026-08-08,Supplier logged complaint
+L09434-G1Nre,L09434-G1N,S13,response,2026-08-10,Containment and lot trace initiated
+L09457-G0Nno,L09457-G0N,S11,notification,2026-08-06,Foreign matter above sample tolerance
+L09457-G0Nac,L09457-G0N,S11,acknowledgement,2026-08-07,Supplier logged complaint
+L09457-G0Nre,L09457-G0N,S11,response,2026-08-09,Containment and lot trace initiated
+L09483-G0Nno,L09483-G0N,S23,notification,2026-08-16,Seal strength below sample specification
+L09483-G0Nac,L09483-G0N,S23,acknowledgement,2026-08-17,Supplier logged complaint
+L09483-G0Nre,L09483-G0N,S23,response,2026-08-19,Containment and lot trace initiated
+L09488-G0Nno,L09488-G0N,S23,notification,2026-08-17,Seal strength below sample specification
+L09488-G0Nac,L09488-G0N,S23,acknowledgement,2026-08-18,Supplier logged complaint
+L09488-G0Nre,L09488-G0N,S23,response,2026-08-20,Containment and lot trace initiated
+L09514-G0Nno,L09514-G0N,S23,notification,2026-08-23,Seal strength below sample specification
+L09514-G0Nac,L09514-G0N,S23,acknowledgement,2026-08-24,Supplier logged complaint
+L09514-G0Nre,L09514-G0N,S23,response,2026-08-26,Containment and lot trace initiated
+L09518-G0Nno,L09518-G0N,S11,notification,2026-08-17,Foreign matter above sample tolerance
+L09518-G0Nac,L09518-G0N,S11,acknowledgement,2026-08-18,Supplier logged complaint
+L09518-G0Nre,L09518-G0N,S11,response,2026-08-20,Containment and lot trace initiated
+L09519-G1Nno,L09519-G1N,S11,notification,2026-08-20,Foreign matter above sample tolerance
+L09519-G1Nac,L09519-G1N,S11,acknowledgement,2026-08-21,Supplier logged complaint
+L09519-G1Nre,L09519-G1N,S11,response,2026-08-23,Containment and lot trace initiated
+L09525-G0Nno,L09525-G0N,S11,notification,2026-08-19,Foreign matter above sample tolerance
+L09525-G0Nac,L09525-G0N,S11,acknowledgement,2026-08-20,Supplier logged complaint
+L09525-G0Nre,L09525-G0N,S11,response,2026-08-22,Containment and lot trace initiated
+L09545-G1Nno,L09545-G1N,S11,notification,2026-08-27,Foreign matter above sample tolerance
+L09545-G1Nac,L09545-G1N,S11,acknowledgement,2026-08-28,Supplier logged complaint
+L09545-G1Nre,L09545-G1N,S11,response,2026-08-30,Containment and lot trace initiated
+L09567-G0Nno,L09567-G0N,S11,notification,2026-08-31,Foreign matter above sample tolerance
+L09567-G0Nac,L09567-G0N,S11,acknowledgement,2026-09-01,Supplier logged complaint
+L09567-G0Nre,L09567-G0N,S11,response,2026-09-03,Containment and lot trace initiated
+L09568-G1Nno,L09568-G1N,S11,notification,2026-08-27,Foreign matter above sample tolerance
+L09568-G1Nac,L09568-G1N,S11,acknowledgement,2026-08-28,Supplier logged complaint
+L09568-G1Nre,L09568-G1N,S11,response,2026-08-30,Containment and lot trace initiated
+L09580-G1Nno,L09580-G1N,S11,notification,2026-08-27,Foreign matter above sample tolerance
+L09580-G1Nac,L09580-G1N,S11,acknowledgement,2026-08-28,Supplier logged complaint
+L09580-G1Nre,L09580-G1N,S11,response,2026-08-30,Containment and lot trace initiated
+L09593-G1Nno,L09593-G1N,S11,notification,2026-09-08,Foreign matter above sample tolerance
+L09593-G1Nac,L09593-G1N,S11,acknowledgement,2026-09-09,Supplier logged complaint
+L09593-G1Nre,L09593-G1N,S11,response,2026-09-11,Containment and lot trace initiated
+L09609-G0Nno,L09609-G0N,S21,notification,2026-09-01,Seal strength below sample specification
+L09609-G0Nac,L09609-G0N,S21,acknowledgement,2026-09-02,Supplier logged complaint
+L09609-G0Nre,L09609-G0N,S21,response,2026-09-04,Containment and lot trace initiated
+L09610-G0Nno,L09610-G0N,S21,notification,2026-09-03,Seal strength below sample specification
+L09610-G0Nac,L09610-G0N,S21,acknowledgement,2026-09-04,Supplier logged complaint
+L09610-G0Nre,L09610-G0N,S21,response,2026-09-06,Containment and lot trace initiated
+L09631-G1Nno,L09631-G1N,S21,notification,2026-09-10,Seal strength below sample specification
+L09631-G1Nac,L09631-G1N,S21,acknowledgement,2026-09-11,Supplier logged complaint
+L09631-G1Nre,L09631-G1N,S21,response,2026-09-13,Containment and lot trace initiated
+L09673-G0Nno,L09673-G0N,S11,notification,2026-09-04,Foreign matter above sample tolerance
+L09673-G0Nac,L09673-G0N,S11,acknowledgement,2026-09-05,Supplier logged complaint
+L09673-G0Nre,L09673-G0N,S11,response,2026-09-07,Containment and lot trace initiated
+L09696-G0Nno,L09696-G0N,S11,notification,2026-09-09,Foreign matter above sample tolerance
+L09696-G0Nac,L09696-G0N,S11,acknowledgement,2026-09-10,Supplier logged complaint
+L09696-G0Nre,L09696-G0N,S11,response,2026-09-12,Containment and lot trace initiated
+L09708-G0Nno,L09708-G0N,S21,notification,2026-09-15,Seal strength below sample specification
+L09708-G0Nac,L09708-G0N,S21,acknowledgement,2026-09-16,Supplier logged complaint
+L09708-G0Nre,L09708-G0N,S21,response,2026-09-18,Containment and lot trace initiated
+L09717-G0Nno,L09717-G0N,S21,notification,2026-09-16,Seal strength below sample specification
+L09717-G0Nac,L09717-G0N,S21,acknowledgement,2026-09-17,Supplier logged complaint
+L09717-G0Nre,L09717-G0N,S21,response,2026-09-19,Containment and lot trace initiated
+L09755-G0Nno,L09755-G0N,S11,notification,2026-09-14,Foreign matter above sample tolerance
+L09755-G0Nac,L09755-G0N,S11,acknowledgement,2026-09-15,Supplier logged complaint
+L09755-G0Nre,L09755-G0N,S11,response,2026-09-17,Containment and lot trace initiated
+L09768-G1Nno,L09768-G1N,S11,notification,2026-09-19,Foreign matter above sample tolerance
+L09768-G1Nac,L09768-G1N,S11,acknowledgement,2026-09-20,Supplier logged complaint
+L09768-G1Nre,L09768-G1N,S11,response,2026-09-22,Containment and lot trace initiated
+L09775-G0Nno,L09775-G0N,S11,notification,2026-09-15,Foreign matter above sample tolerance
+L09775-G0Nac,L09775-G0N,S11,acknowledgement,2026-09-16,Supplier logged complaint
+L09775-G0Nre,L09775-G0N,S11,response,2026-09-18,Containment and lot trace initiated
+L09782-G0Nno,L09782-G0N,S11,notification,2026-09-16,Foreign matter above sample tolerance
+L09782-G0Nac,L09782-G0N,S11,acknowledgement,2026-09-17,Supplier logged complaint
+L09782-G0Nre,L09782-G0N,S11,response,2026-09-19,Containment and lot trace initiated
+L09790-G0Nno,L09790-G0N,S11,notification,2026-09-19,Foreign matter above sample tolerance
+L09790-G0Nac,L09790-G0N,S11,acknowledgement,2026-09-20,Supplier logged complaint
+L09790-G0Nre,L09790-G0N,S11,response,2026-09-22,Containment and lot trace initiated
+L09806-G1Nno,L09806-G1N,S11,notification,2026-09-23,Foreign matter above sample tolerance
+L09806-G1Nac,L09806-G1N,S11,acknowledgement,2026-09-24,Supplier logged complaint
+L09806-G1Nre,L09806-G1N,S11,response,2026-09-26,Containment and lot trace initiated
+L09822-G0Nno,L09822-G0N,S11,notification,2026-09-24,Foreign matter above sample tolerance
+L09822-G0Nac,L09822-G0N,S11,acknowledgement,2026-09-25,Supplier logged complaint
+L09822-G0Nre,L09822-G0N,S11,response,2026-09-27,Containment and lot trace initiated
+L09824-G0Nno,L09824-G0N,S11,notification,2026-09-24,Foreign matter above sample tolerance
+L09824-G0Nac,L09824-G0N,S11,acknowledgement,2026-09-25,Supplier logged complaint
+L09824-G0Nre,L09824-G0N,S11,response,2026-09-27,Containment and lot trace initiated
+L09825-G0Nno,L09825-G0N,S11,notification,2026-09-25,Foreign matter above sample tolerance
+L09825-G0Nac,L09825-G0N,S11,acknowledgement,2026-09-26,Supplier logged complaint

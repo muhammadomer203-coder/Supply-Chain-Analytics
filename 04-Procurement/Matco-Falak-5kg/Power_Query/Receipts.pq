@@ -1,0 +1,1 @@
+Excel.CurrentWorkbook(){[Name="T_Receipts"]}[Content]

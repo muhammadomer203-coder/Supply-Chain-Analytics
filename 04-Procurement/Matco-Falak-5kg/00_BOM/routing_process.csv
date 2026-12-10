@@ -1,0 +1,5 @@
+"sequence","input","operation","output","equipment","scope"
+"10","RICE","Accept bulk milled rice and check lot","Released lot","Receiving scales","Purchase or internal transfer at assumed transfer price"
+"20","Released lot","Grade and sort","READY","GRADER","Rejects leave saleable stream; zero salvage credit assumed"
+"30","READY + BAG","Weigh 5 kg, fill and seal","FX5","PACKER","Reject empty defective bags before filling"
+"40","FX5","Inspect, release and dispatch","FX5","Check scale","Reusable transport handling outside unit BOM"

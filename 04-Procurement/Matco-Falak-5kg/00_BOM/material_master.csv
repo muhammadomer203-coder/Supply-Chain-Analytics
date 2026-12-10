@@ -1,0 +1,6 @@
+"id","description","uom","class","assumed_PKR_per_unit","assumed_lead_days","MOQ","valuation_note"
+"READY","Packing-ready rice","kg","WIP","0","0","0","Roll up child cost"
+"RICE","Milled basmati input","kg","direct rice","300","7","1000","Illustrative purchase cost"
+"BAG","Printed 5 kg bag","each","direct packaging","42","14","1000","Illustrative purchase cost"
+"BELT","Grading drive belt","each","MRO","4500","18","1","Illustrative purchase cost"
+"SEAL","Sealing element","each","MRO","1800","10","2","Illustrative purchase cost"

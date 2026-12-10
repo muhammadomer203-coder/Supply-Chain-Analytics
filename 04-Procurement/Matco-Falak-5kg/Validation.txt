@@ -1,0 +1,15 @@
+PASS 10,000 unique PO lines; all 318 parent quantities reconcile
+PASS Receipt disposition and PO overreceipt
+PASS Receipt, invoice and payment line foreign keys
+PASS PO value recalculated from quantity and net unit price
+PASS Payables independently reconstructed from invoices, notes and bank headers
+PASS Payment allocations reconcile to payments
+PASS Nonnegative outstanding and overdue within unpaid
+PASS Leakage equals quantity and discount excess less ex-tax credits
+PASS Seen open PO and unpaid invoice cases
+PASS BOM rice consumption and integer bag explosion
+PASS All PO lines use approved material IDs and BOM version
+RICE: M2 gross requirements actually issued 3,951,525.51; procurement committed 3,942,000.00. Timing, opening stock and open orders explain why totals differ.
+BAG: M2 gross requirements actually issued 782,638.00; procurement committed 783,000.00. Timing, opening stock and open orders explain why totals differ.
+BELT: M2 gross requirements actually issued 13.00; procurement committed 12.00. Timing, opening stock and open orders explain why totals differ.
+SEAL: M2 gross requirements actually issued 27.00; procurement committed 24.00. Timing, opening stock and open orders explain why totals differ.

@@ -1,0 +1,477 @@
+{
+  "assumptions.csv": [
+    [
+      "parameter",
+      "low",
+      "base",
+      "high",
+      "unit",
+      "reason"
+    ],
+    [
+      "Sorting yield",
+      "97",
+      "98",
+      "99",
+      "%",
+      "Allowance for rejects"
+    ],
+    [
+      "Bag acceptance",
+      "98",
+      "99",
+      "99.5",
+      "%",
+      "Defective empty bags screened before fill"
+    ],
+    [
+      "Rice transfer cost",
+      "260",
+      "300",
+      "340",
+      "PKR/kg",
+      "Sensitivity band; no quotation"
+    ],
+    [
+      "Bag cost",
+      "32",
+      "42",
+      "52",
+      "PKR/each",
+      "Printed bag estimate"
+    ],
+    [
+      "Rice lead time",
+      "4",
+      "7",
+      "12",
+      "days",
+      "Bulk replenishment uncertainty"
+    ],
+    [
+      "Bag lead time",
+      "8",
+      "14",
+      "21",
+      "days",
+      "Time required for printed order"
+    ],
+    [
+      "Holding cost rate",
+      "15",
+      "20",
+      "25",
+      "%/year",
+      "Teaching carrying charge"
+    ],
+    [
+      "Retail stocking locations",
+      "12",
+      "24",
+      "30",
+      "locations",
+      "Constructed distributor/outlet nodes; each stocks the one finished SKU"
+    ],
+    [
+      "Weekly network demand",
+      "4000",
+      "5691",
+      "9000",
+      "packs",
+      "Scale anchored to M1 synthetic history, not actual orders"
+    ]
+  ],
+  "bom_header.csv": [
+    [
+      "bom_id",
+      "version",
+      "status",
+      "effective_from",
+      "root",
+      "output_basis"
+    ],
+    [
+      "FX-B01",
+      "1.0",
+      "Approved by student",
+      "2023-10-02",
+      "FX5",
+      "1 saleable pack"
+    ]
+  ],
+  "bom_lines.csv": [
+    [
+      "bom_id",
+      "version",
+      "effective_from",
+      "parent_sku",
+      "component_id",
+      "component_name",
+      "level",
+      "component_type",
+      "quantity_per_parent",
+      "parent_output_uom",
+      "component_uom",
+      "conversion_factor",
+      "gross_usage",
+      "scrap_yield_percent",
+      "net_requirement",
+      "sourcing_type",
+      "lead_time_days",
+      "unit_cost_PKR",
+      "MOQ",
+      "criticality",
+      "provenance_tag",
+      "source_or_assumption",
+      "low_base_high_range"
+    ],
+    [
+      "FX-B01",
+      "1.0",
+      "2023-10-02",
+      "FX5",
+      "READY",
+      "Packing-ready rice",
+      "1",
+      "WIP",
+      "5",
+      "pack",
+      "kg",
+      "1",
+      "5",
+      "100",
+      "5",
+      "make",
+      "0",
+      "306.12244897959187",
+      "0",
+      "high",
+      "ASSUMED / DERIVED",
+      "Gross = embedded net divided by stage yield; READY weight from E2",
+      "5/5/5 kg finished content"
+    ],
+    [
+      "FX-B01",
+      "1.0",
+      "2023-10-02",
+      "READY",
+      "RICE",
+      "Milled basmati input",
+      "2",
+      "direct rice",
+      "1",
+      "kg",
+      "kg",
+      "1",
+      "1.0204081632653061",
+      "98",
+      "1",
+      "buy",
+      "7",
+      "300",
+      "1000",
+      "high",
+      "ASSUMED / DERIVED",
+      "Gross = embedded net divided by stage yield; READY weight from E2",
+      "97/98/99 percent grading yield"
+    ],
+    [
+      "FX-B01",
+      "1.0",
+      "2023-10-02",
+      "FX5",
+      "BAG",
+      "Printed 5 kg bag",
+      "1",
+      "direct packaging",
+      "1",
+      "pack",
+      "each",
+      "1",
+      "1.0101010101010102",
+      "99",
+      "1",
+      "buy",
+      "14",
+      "42",
+      "1000",
+      "high",
+      "ASSUMED / DERIVED",
+      "Gross = embedded net divided by stage yield; READY weight from E2",
+      "98/99/99.5 percent usable bags"
+    ]
+  ],
+  "equipment_master.csv": [
+    [
+      "id",
+      "description",
+      "process",
+      "provenance"
+    ],
+    [
+      "GRADER",
+      "Grading equipment",
+      "20",
+      "ASSUMED configuration; E3 process context"
+    ],
+    [
+      "PACKER",
+      "Weigh-fill and sealing equipment",
+      "30",
+      "ASSUMED configuration; E3 process context"
+    ]
+  ],
+  "equipment_material_links.csv": [
+    [
+      "equipment_id",
+      "material_id",
+      "use",
+      "trigger"
+    ],
+    [
+      "GRADER",
+      "BELT",
+      "Drive belt replacement",
+      "Condition or failure"
+    ],
+    [
+      "PACKER",
+      "SEAL",
+      "Sealer element replacement",
+      "Intermittent repair"
+    ]
+  ],
+  "evidence.csv": [
+    [
+      "id",
+      "tag",
+      "supported_claim",
+      "source_locator"
+    ],
+    [
+      "E1",
+      "REAL",
+      "Company and ticker MFL",
+      "https://dps.psx.com.pk/company/MFL"
+    ],
+    [
+      "E2",
+      "REAL",
+      "Extreme Basmati Rice sold in 5 kg pack",
+      "https://estore.falakrice.com/collections/featured-products"
+    ],
+    [
+      "E3",
+      "REAL",
+      "Historical description of Karachi grading, sorting and packing operations",
+      "https://disclosures.ifc.org/project-detail/ESRS/31481/matco-rice ; production activity description"
+    ],
+    [
+      "E4",
+      "Course record",
+      "Same SKU as M1",
+      "MGT353 Forecasting M1 Executive Decision Memo, p.1"
+    ],
+    [
+      "E5",
+      "Course record",
+      "156 synthetic weeks averaging 5,691.0192 packs",
+      "M1 Validation Note, p.4"
+    ]
+  ],
+  "material_master.csv": [
+    [
+      "id",
+      "description",
+      "uom",
+      "class",
+      "assumed_PKR_per_unit",
+      "assumed_lead_days",
+      "MOQ",
+      "valuation_note"
+    ],
+    [
+      "READY",
+      "Packing-ready rice",
+      "kg",
+      "WIP",
+      "0",
+      "0",
+      "0",
+      "Roll up child cost"
+    ],
+    [
+      "RICE",
+      "Milled basmati input",
+      "kg",
+      "direct rice",
+      "300",
+      "7",
+      "1000",
+      "Illustrative purchase cost"
+    ],
+    [
+      "BAG",
+      "Printed 5 kg bag",
+      "each",
+      "direct packaging",
+      "42",
+      "14",
+      "1000",
+      "Illustrative purchase cost"
+    ],
+    [
+      "BELT",
+      "Grading drive belt",
+      "each",
+      "MRO",
+      "4500",
+      "18",
+      "1",
+      "Illustrative purchase cost"
+    ],
+    [
+      "SEAL",
+      "Sealing element",
+      "each",
+      "MRO",
+      "1800",
+      "10",
+      "2",
+      "Illustrative purchase cost"
+    ]
+  ],
+  "product_master.csv": [
+    [
+      "sku",
+      "name",
+      "family",
+      "uom",
+      "kg_per_pack",
+      "source"
+    ],
+    [
+      "FX5",
+      "Falak Extreme Basmati Rice 5 kg",
+      "Falak Extreme",
+      "pack",
+      "5",
+      "E2"
+    ]
+  ],
+  "requirements.csv": [
+    [
+      "period",
+      "demand_packs",
+      "opening_FG",
+      "target_FG",
+      "planned_packs",
+      "usable_rice_kg",
+      "gross_input_kg",
+      "whole_bags_to_issue",
+      "rice_cost_PKR",
+      "bags_cost_PKR",
+      "total_direct_PKR"
+    ],
+    [
+      "1,000-pack run",
+      "1000",
+      "0",
+      "0",
+      "1000",
+      "5000",
+      "5102.040816326531",
+      "1011",
+      "1530612.2448979593",
+      "42462",
+      "1573074.2448979593"
+    ],
+    [
+      "Illustrative month",
+      "24000",
+      "1000",
+      "1500",
+      "24500",
+      "122500",
+      "125000",
+      "24748",
+      "37500000",
+      "1039416",
+      "38539416"
+    ]
+  ],
+  "routing_process.csv": [
+    [
+      "sequence",
+      "input",
+      "operation",
+      "output",
+      "equipment",
+      "scope"
+    ],
+    [
+      "10",
+      "RICE",
+      "Accept bulk milled rice and check lot",
+      "Released lot",
+      "Receiving scales",
+      "Purchase or internal transfer at assumed transfer price"
+    ],
+    [
+      "20",
+      "Released lot",
+      "Grade and sort",
+      "READY",
+      "GRADER",
+      "Rejects leave saleable stream; zero salvage credit assumed"
+    ],
+    [
+      "30",
+      "READY + BAG",
+      "Weigh 5 kg, fill and seal",
+      "FX5",
+      "PACKER",
+      "Reject empty defective bags before filling"
+    ],
+    [
+      "40",
+      "FX5",
+      "Inspect, release and dispatch",
+      "FX5",
+      "Check scale",
+      "Reusable transport handling outside unit BOM"
+    ]
+  ],
+  "supplier_category_map.csv": [
+    [
+      "supplier_category",
+      "material",
+      "alternate",
+      "qualification"
+    ],
+    [
+      "Bulk rice source",
+      "RICE",
+      "Second approved mill",
+      "Match grade and cooking specification"
+    ],
+    [
+      "Bag converter",
+      "BAG",
+      "Second converter",
+      "Approve artwork and sealing trial"
+    ],
+    [
+      "Maintenance supplier",
+      "BELT",
+      "Compatible belt",
+      "Match dimensions and load"
+    ],
+    [
+      "Maintenance supplier",
+      "SEAL",
+      "Compatible element",
+      "Match voltage and sealing specification"
+    ]
+  ]
+}
